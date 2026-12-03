@@ -12,4 +12,5 @@ What we changed:
 - simplified (Douglas-Peucker) with every shared border simplified once, so neighbours never gap or overlap; clipped to the coastline as in the source
 - dropped islets smaller than about one pixel, keeping each municipality's largest shape
 - rounded coordinates to whole map units and wrote them as SVG path data
-- joined to our status rows by code_dicofre only; the source has no DICOFRE tag, so code_dicofre is null and nothing is joined yet
+- added code_dicofre to 308 outlines by route B: Municipality codes joined using Who's On First label points derived from DGT CAOP (Data from Who's On First, whosonfirst-data/whosonfirst-data-admin-pt, commit e25055b6ebf9cc1ee9b17e2c5c01b4d96f4167b9, read 2026-12-03, licence https://github.com/whosonfirst-data/whosonfirst-data-admin-pt/blob/e25055b6ebf9cc1ee9b17e2c5c01b4d96f4167b9/LICENSE.md); per outline, join gives how many parish points voted, whether they agreed and the outcome; no point or WOF geometry is kept
+- joined to our status rows by code_dicofre only, never by name

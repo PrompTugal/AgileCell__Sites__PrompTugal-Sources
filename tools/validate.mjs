@@ -66,7 +66,7 @@ export function validate (siteDir) {
   for (const f of files.filter(f => f.endsWith('.html'))) for (const m of fs.readFileSync(f, 'utf8').matchAll(/public read key <code>([^<]*)<\/code>/g)) if (!keys.has(m[1])) fail(path.relative(siteDir, f), 'a read key not from the registry')
   for (const i of I.inputs) {
     if (!/^[0-9a-f]{40}$/.test(i.commit)) fail('build/inputs.json', `${i.repo} not pinned to a 40-hex commit`)
-    else if (i.kind === 'third_party' ? !/^third_party: /.test(i.trust || '') || Object.keys(i.files).length !== 1 : !i.signed_by || !i.signers_pin) fail('build/inputs.json', `${i.repo} is neither a signed input nor a single-file third_party pin`)
+    else if (i.kind === 'transient' ? Object.keys(i.files).length !== 0 : i.kind === 'third_party' ? !/^third_party: /.test(i.trust || '') || Object.keys(i.files).length !== 1 : !i.signed_by || !i.signers_pin) fail('build/inputs.json', `${i.repo} is neither a signed input nor a single-file third_party pin`)
   }
   // the map: placeholder, or outlines from a ruled source, in their own ODbL file beside the licence text, attributed on the page
   if (M.map.status !== 'pending') {
@@ -81,6 +81,16 @@ export function validate (siteDir) {
       need(O.features?.length === 308, 'data/boundaries.odbl.json', `${O.features?.length} outlines, not 308`)
       need(/OpenStreetMap/.test(O.notice || '') && O.licence === 'ODbL-1.0' && Array.isArray(O.changes) && O.changes.length && O.source?.commit, 'data/boundaries.odbl.json', 'notice, licence, source or changes missing')
     }
+    // route B (Addendum 5): only code and OSM id leave the join; no point or parish data; notice everywhere; nothing of WOF left behind
+    if (fs.existsSync(bf)) {
+      const O = JSON.parse(fs.readFileSync(bf, 'utf8')), allowed = 'code_dicofre,d,group,join,name,osm_relation,point'
+      for (const f of O.features || []) { const k = Object.keys(f).sort().join(','); if (k !== allowed) { fail('data/boundaries.odbl.json', `outline fields ${k}`); break } }
+      if (M.map.codes?.enabled) need(O.notice.startsWith(M.map.codes.notice), 'data/boundaries.odbl.json', 'route B notice missing')
+    }
+    for (const f of files) if (/"?lbl:(latitude|longitude)|pt-dgt:id|wof:id/.test(fs.readFileSync(f, 'utf8'))) fail(path.relative(siteDir, f), 'WOF point or record data')
+    const cache = path.join(siteDir, '..', '.cache')
+    if (fs.existsSync(cache) && fs.readdirSync(cache).some(d => /whosonfirst/i.test(d))) fail('.cache', 'WOF data kept')
+    if (M.map.codes?.enabled) for (const f of files.filter(f => f.endsWith('.html'))) need(fs.readFileSync(f, 'utf8').includes(M.map.codes.notice.replace(/'/g, '&#39;')), path.relative(siteDir, f), 'route B notice missing from footer')
     const idx = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8')
     need(idx.includes(`<figcaption class="attrib">${M.map.attribution}</figcaption>`), 'index.html', 'map attribution missing from under the map')
     for (const f of files.filter(f => f.endsWith('.html'))) {

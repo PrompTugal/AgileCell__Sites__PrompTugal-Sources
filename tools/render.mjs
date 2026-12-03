@@ -19,7 +19,8 @@ function page (depth, title, body, M) {
   const pins = M.inputs.map(i => `<li><code>${esc(i.repo)}</code> at <code>${esc(i.commit.slice(0, 12))}</code>, ${i.signed_by ? `signed by ${esc(i.signed_by)} (${esc(i.signers_pin)})` : esc(i.trust)}</li>`).join('')
   const geo = B.status === 'drawn' ? `<p>Boundaries: ${esc(B.source.name)} (${esc(B.source.repo)}, commit ${esc(B.source.commit.slice(0, 7))}), derived from OpenStreetMap, read ${esc(B.source.read)} UTC.
 The map outlines are available under the ODbL: <a href="${up}data/boundaries.odbl.json">our outline file</a>, <a href="${up}data/LICENSE-ODbL.txt">its licence notice</a> and <a href="https://opendatacommons.org/licenses/odbl/1-0/" ${REL}>the Open Database License (ODbL) v1.0</a>. © OpenStreetMap contributors, <a href="https://www.openstreetmap.org/copyright" ${REL}>openstreetmap.org/copyright</a>.
-We changed them: simplified, clipped to the coastline, joined to our status rows.</p>` : ''
+We changed them: simplified, clipped to the coastline, joined to our status rows.</p>${B.codes?.enabled ? `
+<p>${esc(B.codes.notice)}. ${esc(B.codes.credit)} (${esc(B.codes.repo)}, commit ${esc(B.codes.commit.slice(0, 7))}, read ${esc(B.codes.read)} UTC), <a href="${esc(B.codes.licence_url)}" ${REL}>licence</a>.</p>` : ''}` : ''
   return `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · PrompTugal sources</title><link rel="stylesheet" href="${up}style.css"></head>

@@ -8,6 +8,7 @@
 // simplified once, so neighbours never gap or overlap); islets smaller than about a pixel dropped; coordinates rounded to whole map units.
 // Joined to our status rows only by code_dicofre taken from tags in the file; the file carries no such tag, so no outline is joined yet.
 import zlib from 'node:zlib'
+import { joinCodes } from './wofjoin.mjs'
 
 const Q = 1e6                                  // the file has 7 decimals; 1e-6 degree keeps shared vertices identical
 const UNIT = 4                                 // map units per pixel of the drawn map at its full width
@@ -40,13 +41,17 @@ function dp (pts, tol) {                       // Douglas-Peucker on an open pol
 }
 const area = r => { let s = 0; for (let i = 0, n = r.length; i < n; i++) { const [x1, y1] = r[i], [x2, y2] = r[(i + 1) % n]; s += x1 * y2 - x2 * y1 } return Math.abs(s) / 2 }
 
-export function boundaries (P, rows) {
+export function boundaries (P, rows, WOF) {
   const all = zlib.gunzipSync(P.bytes(P.pin.file)).toString('utf8').split('\n').filter(Boolean).map(l => JSON.parse(l))
   const munis = all.filter(f => f.properties.admin_level === 7)
   // the designer's build stop: exactly 308 outlines and 308 rows, or no build
   if (munis.length !== 308) throw new Error(`geo: ${munis.length} municipality outlines, not 308`)
   if (rows.length !== 308) throw new Error(`geo: ${rows.length} coverage rows, not 308`)
 
+  // route B: codes by WOF label-point votes into the full source outlines (transient points; see wofjoin.mjs)
+  const rowCodes = rows.some(r => r.code_dicofre) ? new Set(rows.map(r => r.code_dicofre).filter(Boolean)) : null
+  const J = WOF ? joinCodes(munis, WOF, rowCodes) : null
+  if (J && J.failed > Math.floor(0.05 * munis.length)) throw new Error(`geo: ${J.failed} of ${munis.length} outlines failed the code join, over 5%`)
   // rings as quantised point keys, with projected coordinates per key
   const xy = new Map(), rings = []           // rings: {f, pts:[key]}
   let dropped = 0
@@ -114,8 +119,9 @@ export function boundaries (P, rows) {
     const d = rs.map(r => 'M' + r.map(([x, y], i) => i ? `${x - r[i - 1][0]} ${y - r[i - 1][1]}` : `${x} ${y}`).join('l') + 'z').join('')
     const name = (f.properties.names.find(n => n.language === 'pt') || f.properties.names[0] || {}).name || null
     const rp = proj(groupOf(f), ...f.properties.rep_point.coordinates)
-    // code_dicofre only from a tag present in the file; this file has none, so it stays null and nothing is joined by name
-    return { osm_relation: f.properties.external_id, name, group: groupOf(f), code_dicofre: null, point: rp.map(Math.round), d }
+    // code_dicofre only from the route B join (never by name); null when the route is off or this outline failed its checks
+    const j = J ? J.result[fi] : null
+    return { osm_relation: f.properties.external_id, name, group: groupOf(f), code_dicofre: j ? j.code : null, join: j ? { votes: j.votes, agreed: j.agreed, status: j.status } : null, point: rp.map(Math.round), d }
   })
   if (features.some(f => !f.d)) throw new Error('geo: a municipality lost its outline in simplification')
   let mx = 0, my = 0
@@ -126,7 +132,7 @@ export function boundaries (P, rows) {
   const frames = Object.fromEntries(['mainland', 'acores', 'madeira'].map(g => { const [x0, y0, x1, y1] = box[g]; return [g, [x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad].map(Math.round)] }))
   const W = Math.ceil(mx / UNIT + 8) * UNIT, H = Math.ceil(my / UNIT + 8) * UNIT
   return {
-    features, frames, viewBox: `0 0 ${W} ${H}`, width: W / UNIT, height: H / UNIT, unit: UNIT, dropped_selvagens_polygons: dropped,
+    join: J ? { joined: J.joined, failed: J.failed, points_outside: J.outside, codes_seen: J.codes_seen, matched_to_rows: !!rowCodes } : null, features, frames, viewBox: `0 0 ${W} ${H}`, width: W / UNIT, height: H / UNIT, unit: UNIT, dropped_selvagens_polygons: dropped,
     insets: Object.fromEntries(['acores', 'madeira'].map(g => { const ps = features.filter(f => f.group === g); return [g, ps.length] }))
   }
 }

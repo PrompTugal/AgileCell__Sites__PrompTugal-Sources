@@ -52,7 +52,8 @@ function checkSigned (name, pin, dir) {
 }
 
 export function openPin (name, pin, cacheDir) {
-  if (pin.optional && !pin.commit) return null   // an optional input not yet pinned: the site says so, never guesses
+  if (pin.optional && !pin.commit) return null
+  if (pin.kind === 'transient') return null       // read only by wofjoin.mjs, into a temporary directory, never through .cache   // an optional input not yet pinned: the site says so, never guesses
   if (!REPO.test(pin.repo) || !COMMIT.test(pin.commit)) throw new Error(`pins: ${name} needs owner/repo and a 40-hex commit`)
   const third = pin.kind === 'third_party'
   if (third && (!pin.file || !SHA.test(pin.sha256 || ''))) throw new Error(`pins: ${name} is third_party and needs file and sha256`)

@@ -67,6 +67,16 @@
         "fingerprint": "c05f6fbce5f803eb"
       },
       "note": "cl-6.vault's public registry. Not committed yet: while commit is null the site says 'no vault listed' on every source. When pinned, signer.ssh is taken from site/keys/cl-6.vault.json at that commit and must match the fingerprint."
+    },
+    "wof_codes": {
+      "enabled": true,
+      "repo": "whosonfirst-data/whosonfirst-data-admin-pt",
+      "commit": "e25055b6ebf9cc1ee9b17e2c5c01b4d96f4167b9",
+      "kind": "transient",
+      "read": "2026-12-03",
+      "licence_url": "https://github.com/whosonfirst-data/whosonfirst-data-admin-pt/blob/e25055b6ebf9cc1ee9b17e2c5c01b4d96f4167b9/LICENSE.md",
+      "ruling": "cl-6.rights 1c90c5b (Addendum 4) and 466e761 (Addendum 5): transient use of label points only",
+      "note": "The switch for route B. Set enabled to false to turn the code join off at once; the map then shows every outline as join pending."
     }
   }
 }
