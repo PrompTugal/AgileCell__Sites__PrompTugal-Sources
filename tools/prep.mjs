@@ -44,6 +44,7 @@ function collection (P, regions) {
   const M = P.json('municipalities.json')
   need(Array.isArray(M.municipalities), 'collection municipalities')
   const known = new Set(regions.map(r => r.id))
+  need(M.municipalities.length === 308, `collection has ${M.municipalities.length} rows, not 308`)   // the designer's build stop
   const rows = M.municipalities.map((r, i) => {
     need(STATUS.includes(r.status), `collection row ${i} status ${r.status}`)
     need(known.has(r.region), `collection row ${i} region ${r.region}`)
@@ -161,7 +162,7 @@ export function prep (pins, regions, built) {
     reader: reader(pins.reader, regions),
     rights: { rulings_ref: R.rulings_ref, robots_ref: R.robots_ref, prose: R.prose, hosts_ruled: Object.keys(R.rulings).length },
     editor: editor(pins.editor, regions, R),
-    map: { status: 'pending', note: "Boundaries wait for a ruling on the terms of DGT's CAOP; until then the coverage is shown as a table." }
+    map: { status: 'pending' }
   }
   return model
 }

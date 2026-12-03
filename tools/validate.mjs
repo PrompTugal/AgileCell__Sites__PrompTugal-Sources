@@ -59,12 +59,29 @@ export function validate (siteDir) {
     if (k !== 'date,date_kind,id,source_type,tech,topics') fail('data/model.json', `sample of ${s.id} has fields ${k}`)
   }
   const I = JSON.parse(fs.readFileSync(path.join(siteDir, 'build/inputs.json'), 'utf8'))
-  for (const i of I.inputs) if (!/^[0-9a-f]{40}$/.test(i.commit) || !i.signed_by) fail('build/inputs.json', `${i.repo} not pinned to a signed 40-hex commit`)
-  // the map: placeholder, or geometry with a cleared source and its attribution on the page
+  for (const i of I.inputs) {
+    if (!/^[0-9a-f]{40}$/.test(i.commit)) fail('build/inputs.json', `${i.repo} not pinned to a 40-hex commit`)
+    else if (i.kind === 'third_party' ? !/^third_party: /.test(i.trust || '') || Object.keys(i.files).length !== 1 : !i.signed_by || !i.signers_pin) fail('build/inputs.json', `${i.repo} is neither a signed input nor a single-file third_party pin`)
+  }
+  // the map: placeholder, or outlines from a ruled source, in their own ODbL file beside the licence text, attributed on the page
   if (M.map.status !== 'pending') {
-    if (!M.map.source || !M.map.licence || !M.map.attribution || !M.map.ruling) fail('data/model.json', 'map without source, licence, attribution and ruling')
+    const need = (ok, f, m) => { if (!ok) fail(f, m) }
+    need(M.map.source && M.map.licence && M.map.attribution && M.map.ruling, 'data/model.json', 'map without source, licence, attribution and ruling')
+    need(!('features' in M.map) && !JSON.stringify(M).includes('"d":'), 'data/model.json', 'outline geometry merged into the model')
+    const bf = path.join(siteDir, M.map.file || 'data/boundaries.odbl.json'), lf = path.join(siteDir, M.map.licence_file || 'data/LICENSE-ODbL.txt')
+    need(fs.existsSync(lf) && /Open Database License/.test(fs.readFileSync(lf, 'utf8')), 'data/LICENSE-ODbL.txt', 'ODbL text missing')
+    if (!fs.existsSync(bf)) fail('data/boundaries.odbl.json', 'missing')
+    else {
+      const O = JSON.parse(fs.readFileSync(bf, 'utf8'))
+      need(O.features?.length === 308, 'data/boundaries.odbl.json', `${O.features?.length} outlines, not 308`)
+      need(/OpenStreetMap/.test(O.notice || '') && O.licence === 'ODbL-1.0' && Array.isArray(O.changes) && O.changes.length && O.source?.commit, 'data/boundaries.odbl.json', 'notice, licence, source or changes missing')
+    }
     const idx = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8')
-    if (!idx.includes(M.map.attribution)) fail('index.html', 'map attribution missing')
+    need(idx.includes(M.map.attribution.replace(/&/g, '&amp;')) && /<text class="attrib"/.test(idx), 'index.html', 'map attribution missing from the map')
+    for (const f of files.filter(f => f.endsWith('.html'))) {
+      const s = fs.readFileSync(f, 'utf8'), rel = path.relative(siteDir, f)
+      need(/href="(\.\.\/)*data\/boundaries\.odbl\.json"/.test(s) && /href="(\.\.\/)*data\/LICENSE-ODbL\.txt"/.test(s) && s.includes('© OpenStreetMap contributors'), rel, 'footer lacks the outline file, the ODbL text or the OpenStreetMap credit')
+    }
   }
   return errors
 }

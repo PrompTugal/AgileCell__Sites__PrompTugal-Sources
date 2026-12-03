@@ -1,5 +1,5 @@
 {
-  "about": "The inputs of the sources site, each read by git at the named commit. Change a commit here to move the site forward; nothing else is fetched. Each commit must carry a good SSH signature by the key pinned in signer, and an Agent trailer naming that agent; the build fails otherwise.",
+  "about": "The inputs of the sources site, each read by git at the named commit; nothing else is fetched. A PrompTugal input must carry a good SSH signature by the key pinned in signer and an Agent trailer naming that agent, and where its repository has .github/ci/signers-pin.json that agent must be in it; a third_party input is trusted by its commit id and the sha256 of its one file. The build fails otherwise.",
   "pins": {
     "editor": {
       "repo": "PrompTugal/PrompTugal__Agent__Editor",
@@ -40,6 +40,30 @@
         "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMRrL3vldxJBx3EdEVrLQudpgf+nMwlUYvwe1xVa9Oa6t/TujzxD//OVrgNf0UPN1rAFvSk9q23KCvZTGcidtR0=",
         "from": "PrompTugal/AgileCell__Data__PrompTugal-Collection site/keys/cl-6.collection.json @ 3ce55a7"
       }
+    },
+    "boundaries": {
+      "repo": "PanadvertOfficial/locations",
+      "commit": "ad5364a007b3acb5f3e0c70c850647c455bead9e",
+      "base": "data",
+      "kind": "third_party",
+      "file": "country-1785.part-001.geojsonl.gz",
+      "sha256": "a29e7606418b5c3a950bdfeeb869dbba20236956f7c913e00af20fcd041b8a2c",
+      "read": "2026-12-03",
+      "title": "Datasphere Locations",
+      "derived_from": "OpenStreetMap",
+      "licence": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "ruling": "cl-6.rights d83e3e4, register/more-data-sources-1.md Addendum 3 (Portugal file only)"
+    },
+    "odbl_text": {
+      "repo": "mapaslivres/municipios-br",
+      "commit": "182b7de3a8d0879c170b19434e9fae2c377b63f1",
+      "base": "",
+      "kind": "third_party",
+      "file": "LICENSE",
+      "sha256": "05ba154a27eeb81940385d278f8b7cd6f37729df050a3a9803113f686fbd40d4",
+      "read": "2026-12-03",
+      "title": "ODC Open Database License (ODbL) 1.0, full text (GitHub detects this file as ODbL-1.0)"
     }
   }
 }

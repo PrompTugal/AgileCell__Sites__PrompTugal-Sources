@@ -9,37 +9,73 @@ const STATUS = ['no candidates', 'candidates', 'read', 'ruled', 'in use']
 const pill = s => `<span class="st st-${s.replace(/\s+/g, '-')}">${esc(s)}</span>`
 const SIDE = { read: 'we read', not: 'we do not read' }
 
+const REL = 'rel="noopener noreferrer nofollow"'
+export const ATTRIB = 'Contains information from OpenStreetMap, © OpenStreetMap contributors, ODbL'
+const CLS = { 'no candidates': 's-N', candidates: 's-C', read: 's-R', ruled: 's-U', 'in use': 's-I' }
+const KEYTXT = { 'no candidates': 'No candidates', candidates: 'Candidates', read: 'Read', ruled: 'Ruled', 'in use': 'In use' }
+
 function page (depth, title, body, M) {
-  const up = '../'.repeat(depth)
-  const pins = M.inputs.map(i => `<li><code>${esc(i.repo)}</code> at <code>${esc(i.commit.slice(0, 12))}</code>, signed by ${esc(i.signed_by)}</li>`).join('')
+  const up = '../'.repeat(depth), B = M.map
+  const pins = M.inputs.map(i => `<li><code>${esc(i.repo)}</code> at <code>${esc(i.commit.slice(0, 12))}</code>, ${i.signed_by ? `signed by ${esc(i.signed_by)} (${esc(i.signers_pin)})` : esc(i.trust)}</li>`).join('')
+  const geo = B.status === 'drawn' ? `<p>Boundaries: ${esc(B.source.name)} (${esc(B.source.repo)}, commit ${esc(B.source.commit.slice(0, 7))}), derived from OpenStreetMap, read ${esc(B.source.read)} UTC.
+The map outlines are available under the ODbL: <a href="${up}data/boundaries.odbl.json">our outline file</a> and <a href="${up}data/LICENSE-ODbL.txt">the ODbL licence text</a> (also at <a href="https://opendatacommons.org/licenses/odbl/1-0/" ${REL}>opendatacommons.org</a>). © OpenStreetMap contributors, <a href="https://www.openstreetmap.org/copyright" ${REL}>openstreetmap.org/copyright</a>.
+We changed them: simplified, clipped to the coastline, joined to our status rows.</p>` : ''
   return `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · PrompTugal sources</title><link rel="stylesheet" href="${up}style.css"></head>
 <body><header class="top"><a class="home" href="${up}index.html">PrompTugal sources</a><nav>${M.regions.map(r => `<a href="${up}region/${r.id}.html">${esc(r.name)}</a>`).join('')}</nav></header>
 <main>${body}</main>
-<footer><p>Built ${esc(M.built)} from these inputs, each read at the named commit (<a href="${up}build/inputs.json">inputs.json</a>, <a href="${up}data/model.json">model.json</a>):</p><ul>${pins}</ul>
-${M.collection.verified_against_caop ? '' : "<p><b>Municipality names and districts are not yet verified against DGT's CAOP.</b> They are as cl-6.collection lists them.</p>"}
+<footer>${geo}
+${M.collection.verified_against_caop ? '' : '<p><b>Names and districts await the CAOP check.</b> They are as cl-6.collection lists them.</p>'}
+<p>Built ${esc(M.built)} from these inputs, each read at the named commit (<a href="${up}build/inputs.json">inputs.json</a>, <a href="${up}data/model.json">model.json</a>):</p><ul>${pins}</ul>
 <p>No headline, item link or held material from any source is shown here. Repository files are named as text: repository, path, commit.</p></footer></body></html>
 `
 }
 
-function coverage (M, rows, depth) {
+// the coverage map, to cl-6.sources.designer's spec (design/sources-site-v1.md): one SVG, colours from CSS, joined outlines by code_dicofre only
+function mapSvg (M, B, rows, up) {
+  const byCode = new Map(rows.filter(r => r.code_dicofre).map(r => [r.code_dicofre, r]))
+  const joined = B.features.map(f => f.code_dicofre && byCode.get(f.code_dicofre) || null), n = joined.filter(Boolean).length
+  const townOf = r => M.editor.towns.find(t => t.code_dicofre && t.code_dicofre === r.code_dicofre)
+  const paths = B.features.map((f, i) => {
+    const r = joined[i]
+    if (!r) return `<path class="u" d="${f.d}"/>`
+    const label = `${r.name}, ${r.district}: ${KEYTXT[r.status]}`, t = townOf(r)
+    return `<a href="${t ? `${up}town/${t.id}.html` : `#m-${esc(r.key)}`}" aria-label="${esc(label)}"><path class="${CLS[r.status]}" d="${f.d}"><title>${esc(label)}</title></path></a>`
+  }).join('')
+  const marks = B.features.map((f, i) => { const r = joined[i]; if (!r || !(r.district_capital || r.regional_seat)) return ''; const [x, y] = f.point
+    return `<circle class="${r.district_capital ? 'cap' : 'seat'}" cx="${x}" cy="${y}" r="${2.5 * B.unit}"/>` }).join('')
+  const [, , W, H] = B.viewBox.split(' ').map(Number), u = B.unit
+  const frames = B.frames.map(([x, y, w, h]) => `<rect class="inset" x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('')
+  const svg = `<svg class="cmap" viewBox="${B.viewBox}" role="img" aria-label="Coverage map of the 308 municipalities">
+<defs><pattern id="hatch" width="${4 * u}" height="${4 * u}" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hb" width="${4 * u}" height="${4 * u}"/><line class="hl" x1="0" y1="0" x2="0" y2="${4 * u}"/></pattern></defs>
+${frames}<g class="mun">${paths}</g><g class="marks">${marks}</g>
+<text class="attrib" x="${W - 4 * u}" y="${H - 4 * u}" text-anchor="end">${esc(ATTRIB)}</text></svg>`
+  const none = n === 0
+  const key = STATUS.map(s => `<li${none ? ' class="off"' : ''}><svg viewBox="0 0 16 12" aria-hidden="true"><rect class="${CLS[s]}" x="0.5" y="0.5" width="15" height="11"/></svg>${KEYTXT[s]}${none ? ' (not on map yet)' : ''}</li>`).join('')
+    + (n < B.features.length ? '<li><svg viewBox="0 0 16 12" aria-hidden="true"><rect class="u" x="0.5" y="0.5" width="15" height="11"/></svg>Status join pending</li>' : '')
+    + `<li${marks ? '' : ' class="off"'}><svg viewBox="0 0 16 12" aria-hidden="true"><circle class="cap" cx="8" cy="6" r="3"/></svg>District capital${marks ? '' : ' (not on map yet)'}</li>`
+    + `<li${marks ? '' : ' class="off"'}><svg viewBox="0 0 16 12" aria-hidden="true"><circle class="seat" cx="8" cy="6" r="3"/></svg>Regional seat${marks ? '' : ' (not on map yet)'}</li>`
+  const caption = n < B.features.length ? `<p class="joincap">Status join pending: ${n} of ${B.features.length} municipalities joined. Statuses for all ${rows.length} are in the table below.</p>` : ''
+  return `${caption}<figure class="map">${svg}</figure><ul class="key">${key}</ul>`
+}
+
+function coverage (M, rows, depth, B) {
   const C = M.collection, counts = Object.fromEntries(STATUS.map(s => [s, rows.filter(r => r.status === s).length]))
-  const bar = STATUS.map(s => `<li>${pill(s)} <b>${counts[s]}</b></li>`).join('')
-  const map = `<figure class="map"><svg viewBox="0 0 300 120" role="img" aria-label="Map pending"><rect x="1" y="1" width="298" height="118" rx="6" class="mapbox"/><text x="150" y="56" text-anchor="middle" class="maptxt">Map pending</text><text x="150" y="76" text-anchor="middle" class="mapsub">boundaries await a rights ruling</text></svg>
-<figcaption>${esc(M.map.note)}</figcaption></figure>`
   const up = '../'.repeat(depth)
-  const trs = rows.map(r => `<tr id="m-${esc(r.key)}"><td>${esc(r.name)}${r.district_capital ? ' <span class="tag">district capital</span>' : ''}${r.regional_seat ? ' <span class="tag">regional seat</span>' : ''}</td><td>${esc(r.district)}</td><td><a href="${up}region/${r.region}.html">${esc(M.regions.find(x => x.id === r.region).name)}</a></td><td>${pill(r.status)}</td><td>${or(r.note, '')}</td><td>${code(r.code_dicofre)}</td></tr>`)
+  const bar = STATUS.map(s => `<li>${pill(s)} <b>${counts[s]}</b></li>`).join('')
+  const map = B ? mapSvg(M, B, rows, up) : ''
+  const trs = rows.map(r => `<tr id="m-${esc(r.key)}"><td><a href="${up}region/${r.region}.html">${esc(M.regions.find(x => x.id === r.region).name)}</a></td><td>${esc(r.district)}</td><td>${esc(r.name)}${r.district_capital ? ' <span class="tag">district capital</span>' : ''}${r.regional_seat ? ' <span class="tag">regional seat</span>' : ''}</td><td>${pill(r.status)}</td><td>${or(r.last_change_utc)}</td><td>${or(r.note, '')}</td></tr>`)
   return `${map}<ul class="counts">${bar}</ul>
 <details class="munis"${depth ? ' open' : ''}><summary>${rows.length} municipalities, status as cl-6.collection gives it</summary>
-${table(['Municipality', 'District', 'Region', 'Status', 'Note', 'DICOFRE'], trs, 'mt')}</details>
+${table(['Region', 'District', 'Municipality', 'Status', 'Last change UTC', 'Note'], trs, 'mt')}</details>
 <p class="ref">From ${esc(C.ref)}. Stages are described in ${esc(C.pipeline_ref)}.</p>`
 }
 
 const townRow = (t, up) => `<tr><td><a href="${up}town/${t.id}.html">${esc(t.name)}</a></td><td>${num(t.sources_tried)}</td><td>${num(t.usable)}</td><td>${num(t.items)}</td><td>${num(t.weeks_with_items)}</td><td>${or(t.official_pass)}</td></tr>`
 const TOWNHEAD = ['Town', 'Official sources tried', 'Usable', 'Items read', 'Weeks with items', 'Official pass']
 
-function index (M) {
+function index (M, B) {
   const E = M.editor, read = E.sources.filter(s => s.side === 'read').length
   const regs = M.regions.map(r => {
     const rows = M.collection.rows.filter(x => x.region === r.id)
@@ -48,7 +84,7 @@ function index (M) {
   })
   const body = `<h1>Where our news comes from</h1>
 <p class="lead">Every municipality of Portugal, how far we have got with finding sources for it, and every official source the Editor has tried: what we asked of it, what came back and what we took from it.</p>
-<section><h2>Coverage</h2>${coverage(M, M.collection.rows, 0)}</section>
+<section><h2>Coverage</h2>${coverage(M, M.collection.rows, 0, B)}</section>
 <section><h2>Regions</h2>${table(['Region', 'Municipalities', 'Status', 'Editor towns', 'Scout candidates'], regs)}</section>
 <section><h2>Towns the Editor reads</h2><p>${E.towns.length} towns, ${E.sources.length} official sources tried: ${read} we read, ${E.sources.length - read} we do not read. Editor data generated ${or(E.generated)}.</p>
 ${table(TOWNHEAD, E.towns.map(t => townRow(t, '')))}</section>
@@ -106,8 +142,8 @@ ${Object.keys(X.kinds).length ? `<p>Dates from: ${Object.entries(X.kinds).map(([
   return page(1, s.name, body, M)
 }
 
-export function render (M) {
-  const files = { 'index.html': index(M) }
+export function render (M, B) {
+  const files = { 'index.html': index(M, B) }
   for (const r of M.regions) files[`region/${r.id}.html`] = region(M, r)
   for (const t of M.editor.towns) files[`town/${t.id}.html`] = town(M, t)
   for (const s of M.editor.sources) files[`source/${s.id}.html`] = source(M, s)

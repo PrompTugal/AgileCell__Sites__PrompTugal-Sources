@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:31Z",
+ "built": "2026-12-03T02:36Z",
  "regions": [
   {
    "id": "norte",
@@ -18131,8 +18131,25 @@
   ]
  },
  "map": {
-  "status": "pending",
-  "note": "Boundaries wait for a ruling on the terms of DGT's CAOP; until then the coverage is shown as a table."
+  "status": "drawn",
+  "joined": 0,
+  "outlines": 308,
+  "file": "data/boundaries.odbl.json",
+  "licence_file": "data/LICENSE-ODbL.txt",
+  "attribution": "Contains information from OpenStreetMap, © OpenStreetMap contributors, ODbL",
+  "source": {
+   "name": "Datasphere Locations",
+   "repo": "PanadvertOfficial/locations",
+   "commit": "ad5364a007b3acb5f3e0c70c850647c455bead9e",
+   "file": "data/country-1785.part-001.geojsonl.gz",
+   "sha256": "a29e7606418b5c3a950bdfeeb869dbba20236956f7c913e00af20fcd041b8a2c",
+   "read": "2026-12-03",
+   "derived_from": "OpenStreetMap",
+   "licence": "ODbL 1.0"
+  },
+  "licence": "ODbL 1.0",
+  "ruling": "cl-6.rights d83e3e4, register/more-data-sources-1.md Addendum 3 (Portugal file only)",
+  "note": "No outline carries a DICOFRE code yet, so outlines are not joined to status rows; the table is the source of truth."
  },
  "inputs": [
   {
@@ -18140,28 +18157,60 @@
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
    "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
    "base": "site/factory/dinis-cruz/account-f/lets",
-   "signed_by": "cl-6.editor@PrompTugal.dinis"
+   "kind": "promptugal",
+   "signed_by": "cl-6.editor@PrompTugal.dinis",
+   "signers_pin": "no pin",
+   "trust": "signed commit"
   },
   {
    "name": "reader",
    "repo": "PrompTugal/PrompTugal__Agent__Reader",
    "commit": "2ef5d5021112892cbb8c16b1e789daefbf51face",
    "base": "lets/scouts",
-   "signed_by": "cl-6.reader@PrompTugal.dinis"
+   "kind": "promptugal",
+   "signed_by": "cl-6.reader@PrompTugal.dinis",
+   "signers_pin": "no pin",
+   "trust": "signed commit"
   },
   {
    "name": "rights",
    "repo": "PrompTugal/PrompTugal__Agent__Rights",
    "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
    "base": "site/factory/dinis-cruz/account-f/register",
-   "signed_by": "cl-6.rights@PrompTugal.dinis"
+   "kind": "promptugal",
+   "signed_by": "cl-6.rights@PrompTugal.dinis",
+   "signers_pin": "no pin",
+   "trust": "signed commit"
   },
   {
    "name": "collection",
    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
    "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
    "base": "sources",
-   "signed_by": "cl-6.collection@PrompTugal.dinis"
+   "kind": "promptugal",
+   "signed_by": "cl-6.collection@PrompTugal.dinis",
+   "signers_pin": ".github/ci/signers-pin.json lists cl-6.collection@PrompTugal.dinis",
+   "trust": "signed commit"
+  },
+  {
+   "name": "boundaries",
+   "repo": "PanadvertOfficial/locations",
+   "commit": "ad5364a007b3acb5f3e0c70c850647c455bead9e",
+   "base": "data",
+   "kind": "third_party",
+   "signed_by": null,
+   "signers_pin": null,
+   "trust": "third_party: commit id and sha256 of country-1785.part-001.geojsonl.gz"
+  },
+  {
+   "name": "odbl_text",
+   "repo": "mapaslivres/municipios-br",
+   "commit": "182b7de3a8d0879c170b19434e9fae2c377b63f1",
+   "base": "",
+   "kind": "third_party",
+   "signed_by": null,
+   "signers_pin": null,
+   "trust": "third_party: commit id and sha256 of LICENSE"
   }
  ]
 }
