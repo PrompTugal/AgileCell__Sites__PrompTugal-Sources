@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T03:10Z",
+ "built": "2026-12-03T12:16Z",
  "regions": [
   {
    "id": "norte",
@@ -10867,8 +10867,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/1",
-      "final_url": "http://192.168.250.11:8080/pt/rss/1"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10877,8 +10877,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/2",
-      "final_url": "http://192.168.250.11:8080/pt/rss/2"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10887,8 +10887,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/3",
-      "final_url": "http://192.168.250.11:8080/pt/rss/3"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10897,8 +10897,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/4",
-      "final_url": "http://192.168.250.11:8080/pt/rss/4"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10907,8 +10907,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/5",
-      "final_url": "http://192.168.250.11:8080/pt/rss/5"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10917,8 +10917,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/6",
-      "final_url": "http://192.168.250.11:8080/pt/rss/6"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10927,8 +10927,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/7",
-      "final_url": "http://192.168.250.11:8080/pt/rss/7"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10937,8 +10937,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/8",
-      "final_url": "http://192.168.250.11:8080/pt/rss/8"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10947,8 +10947,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/9",
-      "final_url": "http://192.168.250.11:8080/pt/rss/9"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10957,8 +10957,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/10",
-      "final_url": "http://192.168.250.11:8080/pt/rss/10"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10967,8 +10967,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/11",
-      "final_url": "http://192.168.250.11:8080/pt/rss/11"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10977,8 +10977,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/12",
-      "final_url": "http://192.168.250.11:8080/pt/rss/12"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10987,8 +10987,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/13",
-      "final_url": "http://192.168.250.11:8080/pt/rss/13"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -10997,8 +10997,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/14",
-      "final_url": "http://192.168.250.11:8080/pt/rss/14"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11007,8 +11007,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/15",
-      "final_url": "http://192.168.250.11:8080/pt/rss/15"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11017,8 +11017,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/16",
-      "final_url": "http://192.168.250.11:8080/pt/rss/16"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11027,8 +11027,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/17",
-      "final_url": "http://192.168.250.11:8080/pt/rss/17"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11037,8 +11037,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/18",
-      "final_url": "http://192.168.250.11:8080/pt/rss/18"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11047,8 +11047,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/19",
-      "final_url": "http://192.168.250.11:8080/pt/rss/19"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11057,8 +11057,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/20",
-      "final_url": "http://192.168.250.11:8080/pt/rss/20"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11067,8 +11067,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/21",
-      "final_url": "http://192.168.250.11:8080/pt/rss/21"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11077,8 +11077,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/22",
-      "final_url": "http://192.168.250.11:8080/pt/rss/22"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11087,8 +11087,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/23",
-      "final_url": "http://192.168.250.11:8080/pt/rss/23"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11097,8 +11097,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/24",
-      "final_url": "http://192.168.250.11:8080/pt/rss/24"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11107,8 +11107,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/25",
-      "final_url": "http://192.168.250.11:8080/pt/rss/25"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11117,8 +11117,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/29",
-      "final_url": "http://192.168.250.11:8080/pt/rss/29"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11127,8 +11127,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/30",
-      "final_url": "http://192.168.250.11:8080/pt/rss/30"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11137,8 +11137,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/31",
-      "final_url": "http://192.168.250.11:8080/pt/rss/31"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11147,8 +11147,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/32",
-      "final_url": "http://192.168.250.11:8080/pt/rss/32"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11157,8 +11157,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/33",
-      "final_url": "http://192.168.250.11:8080/pt/rss/33"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11167,8 +11167,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/34",
-      "final_url": "http://192.168.250.11:8080/pt/rss/34"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11177,8 +11177,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/35",
-      "final_url": "http://192.168.250.11:8080/pt/rss/35"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
@@ -11187,8 +11187,8 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "result": "http_0",
-      "url": "http://192.168.250.11:8080/pt/rss/36",
-      "final_url": "http://192.168.250.11:8080/pt/rss/36"
+      "url": "private address, not read",
+      "final_url": "private address, not read"
      },
      {
       "purpose": "feed_try",
