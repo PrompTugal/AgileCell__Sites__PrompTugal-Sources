@@ -27,7 +27,7 @@ We changed them: simplified, clipped to the coastline, joined to our status rows
 <body><header class="top"><a class="home" href="${up}index.html">PrompTugal sources</a><nav>${M.regions.map(r => `<a href="${up}region/${r.id}.html">${esc(r.name)}</a>`).join('')}<a href="${up}vaults.html">Vaults</a></nav></header>
 <main>${body}</main>
 <footer>${geo}
-${M.collection.verified_against_caop ? '' : '<p><b>Names and districts await the CAOP check.</b> They are as cl-6.collection lists them.</p>'}
+${M.collection.verified_against_caop ? '' : '<p><b>Names and districts checked against OpenStreetMap outlines; codes from Who\'s On First; not checked against DGT\'s CAOP.</b></p>'}
 <p>Built ${esc(M.built)} from these inputs, each read at the named commit (<a href="${up}build/inputs.json">inputs.json</a>, <a href="${up}data/model.json">model.json</a>):</p><ul>${pins}</ul>
 <p>No headline, item link or held material from any source is shown here. Repository files are named as text: repository, path, commit.</p></footer></body></html>
 `
