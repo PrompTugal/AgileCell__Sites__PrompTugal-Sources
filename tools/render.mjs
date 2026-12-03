@@ -37,7 +37,8 @@ ${M.collection.verified_against_caop ? '' : '<p><b>Names and districts await the
 // Three SVGs at one scale per area (mainland, the Azores, Madeira), so the insets can sit left of the mainland, or below it on a phone.
 function mapSvg (M, B, rows, up) {
   const byCode = new Map(rows.filter(r => r.code_dicofre).map(r => [r.code_dicofre, r]))
-  const joined = B.features.map(f => f.code_dicofre && byCode.get(f.code_dicofre) || null), n = joined.filter(Boolean).length, u = B.unit
+  // joined only when the codes agree AND the row's own osm_relation is this outline's (two independent keys must match)
+  const joined = B.features.map(f => { const r = f.code_dicofre && byCode.get(f.code_dicofre); return r && r.osm_relation === f.osm_relation ? r : null }), n = joined.filter(Boolean).length, u = B.unit
   const svg = (g, label, defs) => {
     const [x, y, w, h] = B.frames[g], ids = B.features.map((f, i) => i).filter(i => B.features[i].group === g)
     const paths = ids.map(i => {
@@ -162,7 +163,7 @@ ${V.entries.length ? `<ul>${V.entries.map(vaultLi).join('')}</ul><p class="ref">
 // this site's own page for each of the 308 municipalities (the map links here); onward to the Editor town page only when joined by code
 function municipality (M, r, B) {
   const reg = M.regions.find(x => x.id === r.region), t = r.code_dicofre ? M.editor.towns.find(x => x.code_dicofre === r.code_dicofre) : null
-  const onMap = B && B.features.some(f => f.code_dicofre && f.code_dicofre === r.code_dicofre)
+  const onMap = B && B.features.some(f => f.code_dicofre && f.code_dicofre === r.code_dicofre && f.osm_relation === r.osm_relation)
   const body = `<p class="crumb"><a href="../index.html">All regions</a> / <a href="../region/${reg.id}.html">${esc(reg.name)}</a></p><h1>${esc(r.name)}</h1>
 <p class="sub">${esc(r.district)}${r.district_capital ? ' · district capital' : ''}${r.regional_seat ? ' · regional seat' : ''}</p>
 <dl><dt>Status</dt><dd>${pill(r.status)}</dd><dt>Last change (UTC)</dt><dd>${or(r.last_change_utc)}</dd><dt>Note</dt><dd>${or(r.note, 'none')}</dd><dt>Scout</dt><dd>${or(r.scout)}</dd>

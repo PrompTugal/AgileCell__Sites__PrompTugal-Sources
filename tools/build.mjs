@@ -28,9 +28,10 @@ const WP = PINS.wof_codes
 let W = await wofPoints(WP)
 const B = boundaries(pins.boundaries, model.collection.rows, W)
 W = null   // Addendum 5: the points live only for the join
-const joined = B.features.filter(f => f.code_dicofre && model.collection.rows.some(r => r.code_dicofre === f.code_dicofre)).length
+const joined = B.features.filter(f => f.code_dicofre && model.collection.rows.some(r => r.code_dicofre === f.code_dicofre && r.osm_relation === f.osm_relation)).length
+const relMismatch = B.features.filter(f => f.code_dicofre && model.collection.rows.some(r => r.code_dicofre === f.code_dicofre && r.osm_relation !== f.osm_relation)).length
 model.map = {
-  status: 'drawn', joined, outlines: B.features.length, file: 'data/boundaries.odbl.json', licence_file: 'data/LICENSE-ODbL.txt', attribution: ATTRIB,
+  status: 'drawn', joined, relation_mismatch: relMismatch, outlines: B.features.length, file: 'data/boundaries.odbl.json', licence_file: 'data/LICENSE-ODbL.txt', attribution: ATTRIB,
   source: { name: BP.title, repo: BP.repo, commit: BP.commit, file: `${BP.base}/${BP.file}`, sha256: BP.sha256, read: BP.read, derived_from: BP.derived_from, licence: BP.licence },
   licence: BP.licence, ruling: BP.ruling,
   codes: B.join ? { route: 'B', enabled: true, notice: CODES_NOTICE, credit: 'Data from Who\'s On First', repo: WP.repo, commit: WP.commit, read: WP.read, licence_url: WP.licence_url, ruling: WP.ruling,
@@ -85,7 +86,7 @@ write('data/LICENSE-ODbL.txt', [
 ].join('\n'))
 
 const E = model.editor
-console.log(`build: ${built} ${model.collection.rows.length} municipalities, ${B.features.length} outlines (${B.join ? `${B.join.joined} with a code, ${B.join.failed} failed, ${B.join.points_outside} points outside, ` : 'code join off, '}${joined} joined to status rows), ${E.towns.length} towns, ${E.sources.length} sources (${E.sources.filter(s => s.side === 'read').length} read), ` +
+console.log(`build: ${built} ${model.collection.rows.length} municipalities, ${B.features.length} outlines (${B.join ? `${B.join.joined} with a code, ${B.join.failed} failed, ${B.join.points_outside} points outside, ` : 'code join off, '}${joined} joined to status rows, ${relMismatch} with a relation mismatch), ${E.towns.length} towns, ${E.sources.length} sources (${E.sources.filter(s => s.side === 'read').length} read), ` +
   `${E.sources.reduce((a, s) => a + s.requests.length, 0)} requests, ${Object.values(model.reader).filter(Boolean).reduce((a, r) => a + r.candidates.length, 0)} scout candidates, ` +
   `${inputs.inputs.reduce((a, i) => a + Object.keys(i.files).length, 0)} input files`)
 

@@ -33,7 +33,7 @@
     },
     "collection": {
       "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
-      "commit": "eb7034edd0183c1706c8f82cd0fab1c1cb7bc8e6",
+      "commit": "bfef69253e198dac3d26fda6a616c4f291b43755",
       "base": "sources",
       "signer": {
         "agent": "cl-6.collection@PrompTugal.dinis",

@@ -23,7 +23,7 @@ th{position:sticky;top:0;background:var(--card);font-weight:600}
 tr:last-child td{border-bottom:0}
 table.log td:nth-child(2),table.log td:nth-child(3){min-width:16rem}
 .st{display:inline-block;padding:0 .45rem;border-radius:999px;font-size:.75rem;white-space:nowrap;background:var(--s0)}
-.st-candidates{background:var(--s1);color:#1d1d1b}.st-read{background:var(--s2);color:#0b0b0a}.st-ruled{background:var(--s3);color:#fff}.st-in-use{background:var(--s4);color:#fff}
+.st-no-candidates{background:var(--m-N);color:var(--fg)}.st-candidates{background:var(--m-C);color:var(--m-C-t)}.st-read{background:var(--m-R);color:var(--m-R-t)}.st-ruled{background:var(--m-U);color:var(--m-U-t)}.st-in-use{background:var(--m-I);color:var(--m-I-t)}
 .tag{font-size:.6875rem;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;white-space:nowrap}
 .counts,.facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
 .facts b{display:block;font-size:1.25rem}
@@ -41,8 +41,8 @@ dl{display:grid;grid-template-columns:minmax(8rem,12rem) 1fr;gap:.25rem 1rem}dt{
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;border-top:1px solid var(--line);font-size:.8125rem;color:var(--mute)}
 
 /* coverage map, cl-6.sources.designer design/sources-site-v1.md */
-:root{--m-N:#eeeeee;--m-hatch:#8a8a8a;--m-C:#c6dbef;--m-R:#6baed6;--m-U:#2171b5;--m-I:#08306b;--m-stroke:#5f6b78}
-@media (prefers-color-scheme:dark){:root{--m-N:#2a2a2a;--m-hatch:#6a6a6a;--m-C:#1f3f66;--m-R:#3f7fbf;--m-U:#86bce6;--m-I:#d9ecff;--m-stroke:#9aa5b1}}
+:root{--m-C-t:#121212;--m-R-t:#121212;--m-U-t:#ffffff;--m-I-t:#ffffff;--m-N:#eeeeee;--m-hatch:#8a8a8a;--m-C:#c6dbef;--m-R:#6baed6;--m-U:#2171b5;--m-I:#08306b;--m-stroke:#5f6b78}
+@media (prefers-color-scheme:dark){:root{--m-C-t:#ffffff;--m-R-t:#ffffff;--m-U-t:#121212;--m-I-t:#121212;--m-N:#2a2a2a;--m-hatch:#6a6a6a;--m-C:#1f3f66;--m-R:#3f7fbf;--m-U:#86bce6;--m-I:#d9ecff;--m-stroke:#9aa5b1}}
 .map{margin:0 0 .75rem}.cmap{display:block;width:100%;height:auto}
 .mapgrid{display:flex;gap:12px;align-items:flex-start}
 .insets{display:flex;flex-direction:column;gap:10px;flex:none;max-width:250px}

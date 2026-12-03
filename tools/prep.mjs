@@ -50,7 +50,7 @@ function collection (P, regions) {
     need(known.has(r.region), `collection row ${i} region ${r.region}`)
     const code = r.code_dicofre ? text(r.code_dicofre, 8) : null
     return {
-      key: code || `row-${i}`, row: i, code_dicofre: code, name: text(r.municipality, 80), district: text(r.district, 80), region: r.region,
+      key: code || `row-${i}`, row: i, code_dicofre: code, osm_relation: Number.isInteger(r.osm_relation) ? r.osm_relation : null, name: text(r.municipality, 80), district: text(r.district, 80), region: r.region,
       scout: text(r.scout, 80), status: r.status, district_capital: r.is_district_capital === true, regional_seat: r.is_regional_seat === true,
       note: text(r.note, 400) || null, last_change_utc: text(r.last_change_utc, 30)
     }
@@ -61,7 +61,8 @@ function collection (P, regions) {
   need(new Set(rows.map(r => r.page)).size === rows.length, 'municipality page names are not unique')
   const counts = Object.fromEntries(STATUS.map(s => [s, rows.filter(r => r.status === s).length]))
   return { ref: P.ref('municipalities.json'), pipeline_ref: `${P.repo} plan/pipeline.md @ ${P.commit.slice(0, 7)}`, fields: M.fields || null, counts, rows,
-    verified_against_caop: rows.every(r => r.code_dicofre) }
+    // no row has yet been checked against DGT's CAOP (codes came by route B, not from CAOP itself), so the footer keeps saying so
+    verified_against_caop: false }
 }
 
 function reader (P, regions) {

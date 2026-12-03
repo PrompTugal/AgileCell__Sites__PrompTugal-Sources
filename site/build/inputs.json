@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:52Z",
+ "built": "2026-12-03T02:54Z",
  "inputs": [
   {
    "name": "editor",
@@ -274,14 +274,14 @@
   {
    "name": "collection",
    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
-   "commit": "eb7034edd0183c1706c8f82cd0fab1c1cb7bc8e6",
+   "commit": "bfef69253e198dac3d26fda6a616c4f291b43755",
    "base": "sources",
    "kind": "promptugal",
    "signed_by": "cl-6.collection@PrompTugal.dinis",
    "signers_pin": ".github/ci/signers-pin.json lists cl-6.collection@PrompTugal.dinis",
    "trust": "signed commit",
    "files": {
-    "sources/municipalities.json": "0259ea311629159b0f4d3ee8e4a57bca6b52442db3dcbcc9e2febde29c4385c1"
+    "sources/municipalities.json": "1f3c156d28e4e851cc9286ada55d3e4ba849dd54aaa5994a8e9aefceab6e57ae"
    }
   },
   {
