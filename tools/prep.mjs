@@ -82,6 +82,8 @@ function collection (P, regions) {
   // this site's own page per municipality: name slug, with the district added only if two names share a slug (a URL, never a join)
   const n = {}; for (const r of rows) n[slug(r.name)] = (n[slug(r.name)] || 0) + 1
   for (const r of rows) r.page = n[slug(r.name)] > 1 ? slug(`${r.name}-${r.district}`) : slug(r.name)
+  // the site's 20 groups (design 02:22Z): the 18 districts, plus the Azores and Madeira, which collection lists as autonomous regions
+  for (const r of rows) r.group = r.region === 'acores' ? 'acores' : r.region === 'madeira' ? 'madeira' : slug(r.district)
   need(new Set(rows.map(r => r.page)).size === rows.length, 'municipality page names are not unique')
   const counts = Object.fromEntries(STATUS.map(s => [s, rows.filter(r => r.status === s).length]))
   return { ref: P.ref('municipalities.json'), pipeline_ref: `${P.repo} plan/pipeline.md @ ${P.commit.slice(0, 7)}`, fields: M.fields || null, counts, rows,
@@ -218,6 +220,18 @@ export function prep (pins, regions, built) {
     map: { status: 'pending' }
   }
   // per-source join by the Editor's own read-side id only; an id not on the read side at our pinned Editor commit is dropped
+  // groups in DICOFRE order where codes exist, else in row order; each with its scout (provenance) and capital
+  const gs = []
+  for (const r of model.collection.rows) {
+    let g = gs.find(x => x.id === r.group)
+    if (!g) gs.push(g = { id: r.group, name: r.group === 'acores' ? 'Açores' : r.group === 'madeira' ? 'Madeira' : r.district, kind: ['acores', 'madeira'].includes(r.group) ? 'autonomous region' : 'district', scouts: [], area: r.region, first: r.code_dicofre || `zz${r.row}`, capital: null, count: 0 })
+    g.count++; if (r.scout && !g.scouts.includes(r.scout)) g.scouts.push(r.scout)
+    if (r.district_capital) g.capital = r.name
+    if ((r.code_dicofre || 'zz') < g.first) g.first = r.code_dicofre
+  }
+  model.groups = gs.sort((a, b) => a.first.localeCompare(b.first)).map(({ first, ...g }) => g)
+  need(model.groups.length === 20, `${model.groups.length} groups, not 20`)
+  for (const t of model.editor.towns) { const r = t.code_dicofre && model.collection.rows.find(x => x.code_dicofre === t.code_dicofre && x.osm_relation === t.osm_relation); t.group = r ? r.group : null; t.municipality = r ? r.page : null }
   need(new Set(model.editor.sources.map(s => s.id)).size === model.editor.sources.length, 'Editor ids are not unique')
   for (const s of model.editor.sources) s.vaults = s.side === 'read' && s.editor_id ? V.entries.filter(v => v.source_ids.includes(s.editor_id)).map(v => v.id) : []
   return model

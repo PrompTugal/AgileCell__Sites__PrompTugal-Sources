@@ -14,7 +14,7 @@ const Q = 1e6                                  // the file has 7 decimals; 1e-6 
 const UNIT = 4                                 // map units per pixel of the drawn map at its full width
 const GROUPS = {                               // equirectangular per group, scaled by cos of its middle latitude; px per degree
   mainland: { lon0: -9.6, lat0: 42.2, k: 100, coslat: Math.cos(39.6 * Math.PI / 180), x: 190, y: 8 },
-  acores: { lon0: -31.35, lat0: 39.8, k: 44, coslat: Math.cos(38.4 * Math.PI / 180), x: 8, y: 8 },
+  acores: { lon0: -31.35, lat0: 39.8, k: 70, coslat: Math.cos(38.4 * Math.PI / 180), x: 8, y: 8 },
   madeira: { lon0: -17.35, lat0: 33.2, k: 100, coslat: Math.cos(32.8 * Math.PI / 180), x: 40, y: 150 }
 }
 const SELVAGENS_LAT = 31
@@ -116,7 +116,9 @@ export function boundaries (P, rows, WOF) {
   })
   const features = munis.map((f, fi) => {
     const rs = out[fi].sort((a, b) => area(b) - area(a)).filter((r, i) => i === 0 || area(r) >= MIN_RING_AREA)
-    const d = rs.map(r => 'M' + r.map(([x, y], i) => i ? `${x - r[i - 1][0]} ${y - r[i - 1][1]}` : `${x} ${y}`).join('l') + 'z').join('')
+    // compact SVG path: one relative line-to for the whole ring (implicit repeats), and no space before a minus sign
+    const pair = (x, y) => `${x}${y < 0 ? '' : ' '}${y}`
+    const d = rs.map(r => 'M' + pair(...r[0]) + 'l' + r.slice(1).map(([x, y], i) => pair(x - r[i][0], y - r[i][1])).join(' ').replace(/ -/g, '-') + 'z').join('')
     // the local name as copied from OpenStreetMap (source README section 6: language un, kind common), else its official name
     const nm = f.properties.names, name = (nm.find(n => n.language === 'un' && n.name_kind === 'common') || nm.find(n => n.language === 'un' && n.name_kind === 'official') || {}).name || null
     const rp = proj(groupOf(f), ...f.properties.rep_point.coordinates)

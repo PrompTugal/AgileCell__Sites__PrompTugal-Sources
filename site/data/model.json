@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T12:20Z",
+ "built": "2026-12-03T12:32Z",
  "regions": [
   {
    "id": "norte",
@@ -69,7 +69,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "agueda"
+    "page": "agueda",
+    "group": "aveiro"
    },
    {
     "key": "0102",
@@ -85,7 +86,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "albergaria-a-velha"
+    "page": "albergaria-a-velha",
+    "group": "aveiro"
    },
    {
     "key": "0103",
@@ -101,7 +103,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "anadia"
+    "page": "anadia",
+    "group": "aveiro"
    },
    {
     "key": "0104",
@@ -117,7 +120,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arouca"
+    "page": "arouca",
+    "group": "aveiro"
    },
    {
     "key": "0105",
@@ -133,7 +137,8 @@
     "regional_seat": false,
     "note": "ua.pt, it.pt, cm-aveiro.pt (centro 81b0b1b); reuse not found",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "aveiro"
+    "page": "aveiro",
+    "group": "aveiro"
    },
    {
     "key": "0106",
@@ -149,7 +154,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castelo-de-paiva"
+    "page": "castelo-de-paiva",
+    "group": "aveiro"
    },
    {
     "key": "0107",
@@ -165,7 +171,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "espinho"
+    "page": "espinho",
+    "group": "aveiro"
    },
    {
     "key": "0108",
@@ -181,7 +188,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "estarreja"
+    "page": "estarreja",
+    "group": "aveiro"
    },
    {
     "key": "0110",
@@ -197,7 +205,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ilhavo"
+    "page": "ilhavo",
+    "group": "aveiro"
    },
    {
     "key": "0111",
@@ -213,7 +222,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mealhada"
+    "page": "mealhada",
+    "group": "aveiro"
    },
    {
     "key": "0112",
@@ -229,7 +239,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "murtosa"
+    "page": "murtosa",
+    "group": "aveiro"
    },
    {
     "key": "0113",
@@ -245,7 +256,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oliveira-de-azemeis"
+    "page": "oliveira-de-azemeis",
+    "group": "aveiro"
    },
    {
     "key": "0114",
@@ -261,7 +273,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oliveira-do-bairro"
+    "page": "oliveira-do-bairro",
+    "group": "aveiro"
    },
    {
     "key": "0115",
@@ -277,7 +290,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ovar"
+    "page": "ovar",
+    "group": "aveiro"
    },
    {
     "key": "0109",
@@ -293,7 +307,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-maria-da-feira"
+    "page": "santa-maria-da-feira",
+    "group": "aveiro"
    },
    {
     "key": "0116",
@@ -309,7 +324,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-joao-da-madeira"
+    "page": "sao-joao-da-madeira",
+    "group": "aveiro"
    },
    {
     "key": "0117",
@@ -325,7 +341,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sever-do-vouga"
+    "page": "sever-do-vouga",
+    "group": "aveiro"
    },
    {
     "key": "0118",
@@ -341,7 +358,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vagos"
+    "page": "vagos",
+    "group": "aveiro"
    },
    {
     "key": "0119",
@@ -357,7 +375,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vale-de-cambra"
+    "page": "vale-de-cambra",
+    "group": "aveiro"
    },
    {
     "key": "0201",
@@ -373,7 +392,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "aljustrel"
+    "page": "aljustrel",
+    "group": "beja"
    },
    {
     "key": "0202",
@@ -389,7 +409,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "almodovar"
+    "page": "almodovar",
+    "group": "beja"
    },
    {
     "key": "0203",
@@ -405,7 +426,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alvito"
+    "page": "alvito",
+    "group": "beja"
    },
    {
     "key": "0204",
@@ -421,7 +443,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "barrancos"
+    "page": "barrancos",
+    "group": "beja"
    },
    {
     "key": "0205",
@@ -437,7 +460,8 @@
     "regional_seat": false,
     "note": "council, polytechnic, CIM, NERBE: names only, unverified (alentejo 9094ea9)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "beja"
+    "page": "beja",
+    "group": "beja"
    },
    {
     "key": "0206",
@@ -453,7 +477,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castro-verde"
+    "page": "castro-verde",
+    "group": "beja"
    },
    {
     "key": "0207",
@@ -469,7 +494,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cuba"
+    "page": "cuba",
+    "group": "beja"
    },
    {
     "key": "0208",
@@ -485,7 +511,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ferreira-do-alentejo"
+    "page": "ferreira-do-alentejo",
+    "group": "beja"
    },
    {
     "key": "0209",
@@ -501,7 +528,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mertola"
+    "page": "mertola",
+    "group": "beja"
    },
    {
     "key": "0210",
@@ -517,7 +545,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "moura"
+    "page": "moura",
+    "group": "beja"
    },
    {
     "key": "0211",
@@ -533,7 +562,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "odemira"
+    "page": "odemira",
+    "group": "beja"
    },
    {
     "key": "0212",
@@ -549,7 +579,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ourique"
+    "page": "ourique",
+    "group": "beja"
    },
    {
     "key": "0213",
@@ -565,7 +596,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "serpa"
+    "page": "serpa",
+    "group": "beja"
    },
    {
     "key": "0214",
@@ -581,7 +613,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vidigueira"
+    "page": "vidigueira",
+    "group": "beja"
    },
    {
     "key": "0301",
@@ -597,7 +630,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "amares"
+    "page": "amares",
+    "group": "braga"
    },
    {
     "key": "0302",
@@ -613,7 +647,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "barcelos"
+    "page": "barcelos",
+    "group": "braga"
    },
    {
     "key": "0303",
@@ -629,7 +664,8 @@
     "regional_seat": false,
     "note": "cm-braga.pt, startupbraga.com (norte 61b9abe); reuse not found",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "braga"
+    "page": "braga",
+    "group": "braga"
    },
    {
     "key": "0304",
@@ -645,7 +681,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cabeceiras-de-basto"
+    "page": "cabeceiras-de-basto",
+    "group": "braga"
    },
    {
     "key": "0305",
@@ -661,7 +698,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "celorico-de-basto"
+    "page": "celorico-de-basto",
+    "group": "braga"
    },
    {
     "key": "0306",
@@ -677,7 +715,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "esposende"
+    "page": "esposende",
+    "group": "braga"
    },
    {
     "key": "0307",
@@ -693,7 +732,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "fafe"
+    "page": "fafe",
+    "group": "braga"
    },
    {
     "key": "0308",
@@ -709,7 +749,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "guimaraes"
+    "page": "guimaraes",
+    "group": "braga"
    },
    {
     "key": "0309",
@@ -725,7 +766,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "povoa-de-lanhoso"
+    "page": "povoa-de-lanhoso",
+    "group": "braga"
    },
    {
     "key": "0310",
@@ -741,7 +783,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "terras-de-bouro"
+    "page": "terras-de-bouro",
+    "group": "braga"
    },
    {
     "key": "0311",
@@ -757,7 +800,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vieira-do-minho"
+    "page": "vieira-do-minho",
+    "group": "braga"
    },
    {
     "key": "0312",
@@ -773,7 +817,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-famalicao"
+    "page": "vila-nova-de-famalicao",
+    "group": "braga"
    },
    {
     "key": "0313",
@@ -789,7 +834,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-verde"
+    "page": "vila-verde",
+    "group": "braga"
    },
    {
     "key": "0314",
@@ -805,7 +851,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vizela"
+    "page": "vizela",
+    "group": "braga"
    },
    {
     "key": "0401",
@@ -821,7 +868,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alfandega-da-fe"
+    "page": "alfandega-da-fe",
+    "group": "braganca"
    },
    {
     "key": "0402",
@@ -837,7 +885,8 @@
     "regional_seat": false,
     "note": "council, polytechnic: names only (norte f095455)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "braganca"
+    "page": "braganca",
+    "group": "braganca"
    },
    {
     "key": "0403",
@@ -853,7 +902,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "carrazeda-de-ansiaes"
+    "page": "carrazeda-de-ansiaes",
+    "group": "braganca"
    },
    {
     "key": "0404",
@@ -869,7 +919,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "freixo-de-espada-a-cinta"
+    "page": "freixo-de-espada-a-cinta",
+    "group": "braganca"
    },
    {
     "key": "0405",
@@ -885,7 +936,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "macedo-de-cavaleiros"
+    "page": "macedo-de-cavaleiros",
+    "group": "braganca"
    },
    {
     "key": "0406",
@@ -901,7 +953,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "miranda-do-douro"
+    "page": "miranda-do-douro",
+    "group": "braganca"
    },
    {
     "key": "0407",
@@ -917,7 +970,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mirandela"
+    "page": "mirandela",
+    "group": "braganca"
    },
    {
     "key": "0408",
@@ -933,7 +987,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mogadouro"
+    "page": "mogadouro",
+    "group": "braganca"
    },
    {
     "key": "0409",
@@ -949,7 +1004,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "torre-de-moncorvo"
+    "page": "torre-de-moncorvo",
+    "group": "braganca"
    },
    {
     "key": "0410",
@@ -965,7 +1021,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-flor"
+    "page": "vila-flor",
+    "group": "braganca"
    },
    {
     "key": "0411",
@@ -981,7 +1038,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vimioso"
+    "page": "vimioso",
+    "group": "braganca"
    },
    {
     "key": "0412",
@@ -997,7 +1055,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vinhais"
+    "page": "vinhais",
+    "group": "braganca"
    },
    {
     "key": "0501",
@@ -1013,7 +1072,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "belmonte"
+    "page": "belmonte",
+    "group": "castelo-branco"
    },
    {
     "key": "0502",
@@ -1029,7 +1089,8 @@
     "regional_seat": false,
     "note": "council, polytechnic: names only (centro d4469fb)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castelo-branco"
+    "page": "castelo-branco",
+    "group": "castelo-branco"
    },
    {
     "key": "0503",
@@ -1045,7 +1106,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "covilha"
+    "page": "covilha",
+    "group": "castelo-branco"
    },
    {
     "key": "0504",
@@ -1061,7 +1123,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "fundao"
+    "page": "fundao",
+    "group": "castelo-branco"
    },
    {
     "key": "0505",
@@ -1077,7 +1140,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "idanha-a-nova"
+    "page": "idanha-a-nova",
+    "group": "castelo-branco"
    },
    {
     "key": "0506",
@@ -1093,7 +1157,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oleiros"
+    "page": "oleiros",
+    "group": "castelo-branco"
    },
    {
     "key": "0507",
@@ -1109,7 +1174,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penamacor"
+    "page": "penamacor",
+    "group": "castelo-branco"
    },
    {
     "key": "0508",
@@ -1125,7 +1191,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "proenca-a-nova"
+    "page": "proenca-a-nova",
+    "group": "castelo-branco"
    },
    {
     "key": "0509",
@@ -1141,7 +1208,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "serta"
+    "page": "serta",
+    "group": "castelo-branco"
    },
    {
     "key": "0510",
@@ -1157,7 +1225,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-de-rei"
+    "page": "vila-de-rei",
+    "group": "castelo-branco"
    },
    {
     "key": "0511",
@@ -1173,7 +1242,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-velha-de-rodao"
+    "page": "vila-velha-de-rodao",
+    "group": "castelo-branco"
    },
    {
     "key": "0601",
@@ -1189,7 +1259,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arganil"
+    "page": "arganil",
+    "group": "coimbra"
    },
    {
     "key": "0602",
@@ -1205,7 +1276,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cantanhede"
+    "page": "cantanhede",
+    "group": "coimbra"
    },
    {
     "key": "0603",
@@ -1221,7 +1293,8 @@
     "regional_seat": false,
     "note": "ipn.pt, ipc.pt (centro 81b0b1b); council, university, CCDR Centro on do-not-read",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "coimbra"
+    "page": "coimbra",
+    "group": "coimbra"
    },
    {
     "key": "0604",
@@ -1237,7 +1310,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "condeixa-a-nova"
+    "page": "condeixa-a-nova",
+    "group": "coimbra"
    },
    {
     "key": "0605",
@@ -1253,7 +1327,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "figueira-da-foz"
+    "page": "figueira-da-foz",
+    "group": "coimbra"
    },
    {
     "key": "0606",
@@ -1269,7 +1344,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "gois"
+    "page": "gois",
+    "group": "coimbra"
    },
    {
     "key": "0607",
@@ -1285,7 +1361,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lousa"
+    "page": "lousa",
+    "group": "coimbra"
    },
    {
     "key": "0608",
@@ -1301,7 +1378,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mira"
+    "page": "mira",
+    "group": "coimbra"
    },
    {
     "key": "0609",
@@ -1317,7 +1395,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "miranda-do-corvo"
+    "page": "miranda-do-corvo",
+    "group": "coimbra"
    },
    {
     "key": "0610",
@@ -1333,7 +1412,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "montemor-o-velho"
+    "page": "montemor-o-velho",
+    "group": "coimbra"
    },
    {
     "key": "0611",
@@ -1349,7 +1429,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oliveira-do-hospital"
+    "page": "oliveira-do-hospital",
+    "group": "coimbra"
    },
    {
     "key": "0612",
@@ -1365,7 +1446,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "pampilhosa-da-serra"
+    "page": "pampilhosa-da-serra",
+    "group": "coimbra"
    },
    {
     "key": "0613",
@@ -1381,7 +1463,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penacova"
+    "page": "penacova",
+    "group": "coimbra"
    },
    {
     "key": "0614",
@@ -1397,7 +1480,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penela"
+    "page": "penela",
+    "group": "coimbra"
    },
    {
     "key": "0615",
@@ -1413,7 +1497,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "soure"
+    "page": "soure",
+    "group": "coimbra"
    },
    {
     "key": "0616",
@@ -1429,7 +1514,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tabua"
+    "page": "tabua",
+    "group": "coimbra"
    },
    {
     "key": "0617",
@@ -1445,7 +1531,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-poiares"
+    "page": "vila-nova-de-poiares",
+    "group": "coimbra"
    },
    {
     "key": "0701",
@@ -1461,7 +1548,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alandroal"
+    "page": "alandroal",
+    "group": "evora"
    },
    {
     "key": "0702",
@@ -1477,7 +1565,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arraiolos"
+    "page": "arraiolos",
+    "group": "evora"
    },
    {
     "key": "0703",
@@ -1493,7 +1582,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "borba"
+    "page": "borba",
+    "group": "evora"
    },
    {
     "key": "0704",
@@ -1509,7 +1599,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "estremoz"
+    "page": "estremoz",
+    "group": "evora"
    },
    {
     "key": "0705",
@@ -1525,7 +1616,8 @@
     "regional_seat": false,
     "note": "cm-evora.pt, ccdr-a.gov.pt, uevora.pt, pact.pt OUT for content (rights d77e0f4); official acts and notices stay",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "evora"
+    "page": "evora",
+    "group": "evora"
    },
    {
     "key": "0706",
@@ -1541,7 +1633,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "montemor-o-novo"
+    "page": "montemor-o-novo",
+    "group": "evora"
    },
    {
     "key": "0707",
@@ -1557,7 +1650,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mora"
+    "page": "mora",
+    "group": "evora"
    },
    {
     "key": "0708",
@@ -1573,7 +1667,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mourao"
+    "page": "mourao",
+    "group": "evora"
    },
    {
     "key": "0709",
@@ -1589,7 +1684,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "portel"
+    "page": "portel",
+    "group": "evora"
    },
    {
     "key": "0710",
@@ -1605,7 +1701,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "redondo"
+    "page": "redondo",
+    "group": "evora"
    },
    {
     "key": "0711",
@@ -1621,7 +1718,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "reguengos-de-monsaraz"
+    "page": "reguengos-de-monsaraz",
+    "group": "evora"
    },
    {
     "key": "0712",
@@ -1637,7 +1735,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vendas-novas"
+    "page": "vendas-novas",
+    "group": "evora"
    },
    {
     "key": "0713",
@@ -1653,7 +1752,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "viana-do-alentejo"
+    "page": "viana-do-alentejo",
+    "group": "evora"
    },
    {
     "key": "0714",
@@ -1669,7 +1769,8 @@
     "regional_seat": false,
     "note": "named in Gesamb waste datasets read via dados.gov.pt, CC BY (alentejo 0f21948)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-vicosa"
+    "page": "vila-vicosa",
+    "group": "evora"
    },
    {
     "key": "0801",
@@ -1685,7 +1786,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "albufeira"
+    "page": "albufeira",
+    "group": "faro"
    },
    {
     "key": "0802",
@@ -1701,7 +1803,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alcoutim"
+    "page": "alcoutim",
+    "group": "faro"
    },
    {
     "key": "0803",
@@ -1717,7 +1820,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "aljezur"
+    "page": "aljezur",
+    "group": "faro"
    },
    {
     "key": "0804",
@@ -1733,7 +1837,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castro-marim"
+    "page": "castro-marim",
+    "group": "faro"
    },
    {
     "key": "0805",
@@ -1749,7 +1854,8 @@
     "regional_seat": false,
     "note": "1 dados.gov.pt dataset read (Carta do Regime de Uso do Solo - Faro, DGT, CC BY); CCDR Algarve candidate; council and ualg.pt on do-not-read (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "faro"
+    "page": "faro",
+    "group": "faro"
    },
    {
     "key": "0806",
@@ -1765,7 +1871,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lagoa"
+    "page": "lagoa",
+    "group": "faro"
    },
    {
     "key": "0807",
@@ -1781,7 +1888,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lagos"
+    "page": "lagos",
+    "group": "faro"
    },
    {
     "key": "0808",
@@ -1797,7 +1905,8 @@
     "regional_seat": false,
     "note": "NERA (nera.pt) candidate; council and Loulé Concelho Global on do-not-read (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "loule"
+    "page": "loule",
+    "group": "faro"
    },
    {
     "key": "0809",
@@ -1813,7 +1922,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "monchique"
+    "page": "monchique",
+    "group": "faro"
    },
    {
     "key": "0810",
@@ -1829,7 +1939,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "olhao"
+    "page": "olhao",
+    "group": "faro"
    },
    {
     "key": "0811",
@@ -1845,7 +1956,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "portimao"
+    "page": "portimao",
+    "group": "faro"
    },
    {
     "key": "0812",
@@ -1861,7 +1973,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-bras-de-alportel"
+    "page": "sao-bras-de-alportel",
+    "group": "faro"
    },
    {
     "key": "0813",
@@ -1877,7 +1990,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "silves"
+    "page": "silves",
+    "group": "faro"
    },
    {
     "key": "0814",
@@ -1893,7 +2007,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tavira"
+    "page": "tavira",
+    "group": "faro"
    },
    {
     "key": "0815",
@@ -1909,7 +2024,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-do-bispo"
+    "page": "vila-do-bispo",
+    "group": "faro"
    },
    {
     "key": "0816",
@@ -1925,7 +2041,8 @@
     "regional_seat": false,
     "note": "Câmara Municipal: name only, no URL (algarve 7a61d45)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-real-de-santo-antonio"
+    "page": "vila-real-de-santo-antonio",
+    "group": "faro"
    },
    {
     "key": "0901",
@@ -1941,7 +2058,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "aguiar-da-beira"
+    "page": "aguiar-da-beira",
+    "group": "guarda"
    },
    {
     "key": "0902",
@@ -1957,7 +2075,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "almeida"
+    "page": "almeida",
+    "group": "guarda"
    },
    {
     "key": "0903",
@@ -1973,7 +2092,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "celorico-da-beira"
+    "page": "celorico-da-beira",
+    "group": "guarda"
    },
    {
     "key": "0904",
@@ -1989,7 +2109,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "figueira-de-castelo-rodrigo"
+    "page": "figueira-de-castelo-rodrigo",
+    "group": "guarda"
    },
    {
     "key": "0905",
@@ -2005,7 +2126,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "fornos-de-algodres"
+    "page": "fornos-de-algodres",
+    "group": "guarda"
    },
    {
     "key": "0906",
@@ -2021,7 +2143,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "gouveia"
+    "page": "gouveia",
+    "group": "guarda"
    },
    {
     "key": "0907",
@@ -2037,7 +2160,8 @@
     "regional_seat": false,
     "note": "council, polytechnic: names only (centro d4469fb)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "guarda"
+    "page": "guarda",
+    "group": "guarda"
    },
    {
     "key": "0908",
@@ -2053,7 +2177,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "manteigas"
+    "page": "manteigas",
+    "group": "guarda"
    },
    {
     "key": "0909",
@@ -2069,7 +2194,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "meda"
+    "page": "meda",
+    "group": "guarda"
    },
    {
     "key": "0910",
@@ -2085,7 +2211,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "pinhel"
+    "page": "pinhel",
+    "group": "guarda"
    },
    {
     "key": "0911",
@@ -2101,7 +2228,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sabugal"
+    "page": "sabugal",
+    "group": "guarda"
    },
    {
     "key": "0912",
@@ -2117,7 +2245,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "seia"
+    "page": "seia",
+    "group": "guarda"
    },
    {
     "key": "0913",
@@ -2133,7 +2262,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "trancoso"
+    "page": "trancoso",
+    "group": "guarda"
    },
    {
     "key": "0914",
@@ -2149,7 +2279,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-foz-coa"
+    "page": "vila-nova-de-foz-coa",
+    "group": "guarda"
    },
    {
     "key": "1001",
@@ -2165,7 +2296,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alcobaca"
+    "page": "alcobaca",
+    "group": "leiria"
    },
    {
     "key": "1002",
@@ -2181,7 +2313,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alvaiazere"
+    "page": "alvaiazere",
+    "group": "leiria"
    },
    {
     "key": "1003",
@@ -2197,7 +2330,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ansiao"
+    "page": "ansiao",
+    "group": "leiria"
    },
    {
     "key": "1004",
@@ -2213,7 +2347,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "batalha"
+    "page": "batalha",
+    "group": "leiria"
    },
    {
     "key": "1005",
@@ -2229,7 +2364,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "bombarral"
+    "page": "bombarral",
+    "group": "leiria"
    },
    {
     "key": "1006",
@@ -2245,7 +2381,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "caldas-da-rainha"
+    "page": "caldas-da-rainha",
+    "group": "leiria"
    },
    {
     "key": "1007",
@@ -2261,7 +2398,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castanheira-de-pera"
+    "page": "castanheira-de-pera",
+    "group": "leiria"
    },
    {
     "key": "1008",
@@ -2277,7 +2415,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "figueiro-dos-vinhos"
+    "page": "figueiro-dos-vinhos",
+    "group": "leiria"
    },
    {
     "key": "1009",
@@ -2293,7 +2432,8 @@
     "regional_seat": false,
     "note": "council, polytechnic: names only (centro d4469fb)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "leiria"
+    "page": "leiria",
+    "group": "leiria"
    },
    {
     "key": "1010",
@@ -2309,7 +2449,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "marinha-grande"
+    "page": "marinha-grande",
+    "group": "leiria"
    },
    {
     "key": "1011",
@@ -2325,7 +2466,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "nazare"
+    "page": "nazare",
+    "group": "leiria"
    },
    {
     "key": "1012",
@@ -2341,7 +2483,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "obidos"
+    "page": "obidos",
+    "group": "leiria"
    },
    {
     "key": "1013",
@@ -2357,7 +2500,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "pedrogao-grande"
+    "page": "pedrogao-grande",
+    "group": "leiria"
    },
    {
     "key": "1014",
@@ -2373,7 +2517,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "peniche"
+    "page": "peniche",
+    "group": "leiria"
    },
    {
     "key": "1015",
@@ -2389,7 +2534,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "pombal"
+    "page": "pombal",
+    "group": "leiria"
    },
    {
     "key": "1016",
@@ -2405,7 +2551,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "porto-de-mos"
+    "page": "porto-de-mos",
+    "group": "leiria"
    },
    {
     "key": "1101",
@@ -2421,7 +2568,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alenquer"
+    "page": "alenquer",
+    "group": "lisboa"
    },
    {
     "key": "1115",
@@ -2437,7 +2585,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "amadora"
+    "page": "amadora",
+    "group": "lisboa"
    },
    {
     "key": "1102",
@@ -2453,7 +2602,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arruda-dos-vinhos"
+    "page": "arruda-dos-vinhos",
+    "group": "lisboa"
    },
    {
     "key": "1103",
@@ -2469,7 +2619,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "azambuja"
+    "page": "azambuja",
+    "group": "lisboa"
    },
    {
     "key": "1104",
@@ -2485,7 +2636,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cadaval"
+    "page": "cadaval",
+    "group": "lisboa"
    },
    {
     "key": "1105",
@@ -2501,7 +2653,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cascais"
+    "page": "cascais",
+    "group": "lisboa"
    },
    {
     "key": "1106",
@@ -2517,7 +2670,8 @@
     "regional_seat": false,
     "note": "ccdr-lvt.pt, ulisboa.pt, unicornfactorylisboa.com (ruled by rights), cp.pt, cruzvermelha.pt, visitlisboa.com (lvt bb88850)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lisboa"
+    "page": "lisboa",
+    "group": "lisboa"
    },
    {
     "key": "1107",
@@ -2533,7 +2687,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "loures"
+    "page": "loures",
+    "group": "lisboa"
    },
    {
     "key": "1108",
@@ -2549,7 +2704,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lourinha"
+    "page": "lourinha",
+    "group": "lisboa"
    },
    {
     "key": "1109",
@@ -2565,7 +2721,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mafra"
+    "page": "mafra",
+    "group": "lisboa"
    },
    {
     "key": "1116",
@@ -2581,7 +2738,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "odivelas"
+    "page": "odivelas",
+    "group": "lisboa"
    },
    {
     "key": "1110",
@@ -2597,7 +2755,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oeiras"
+    "page": "oeiras",
+    "group": "lisboa"
    },
    {
     "key": "1111",
@@ -2613,7 +2772,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sintra"
+    "page": "sintra",
+    "group": "lisboa"
    },
    {
     "key": "1112",
@@ -2629,7 +2789,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sobral-de-monte-agraco"
+    "page": "sobral-de-monte-agraco",
+    "group": "lisboa"
    },
    {
     "key": "1113",
@@ -2645,7 +2806,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "torres-vedras"
+    "page": "torres-vedras",
+    "group": "lisboa"
    },
    {
     "key": "1114",
@@ -2661,7 +2823,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-franca-de-xira"
+    "page": "vila-franca-de-xira",
+    "group": "lisboa"
    },
    {
     "key": "1201",
@@ -2677,7 +2840,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alter-do-chao"
+    "page": "alter-do-chao",
+    "group": "portalegre"
    },
    {
     "key": "1202",
@@ -2693,7 +2857,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arronches"
+    "page": "arronches",
+    "group": "portalegre"
    },
    {
     "key": "1203",
@@ -2709,7 +2874,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "avis"
+    "page": "avis",
+    "group": "portalegre"
    },
    {
     "key": "1204",
@@ -2725,7 +2891,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "campo-maior"
+    "page": "campo-maior",
+    "group": "portalegre"
    },
    {
     "key": "1205",
@@ -2741,7 +2908,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castelo-de-vide"
+    "page": "castelo-de-vide",
+    "group": "portalegre"
    },
    {
     "key": "1206",
@@ -2757,7 +2925,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "crato"
+    "page": "crato",
+    "group": "portalegre"
    },
    {
     "key": "1207",
@@ -2773,7 +2942,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "elvas"
+    "page": "elvas",
+    "group": "portalegre"
    },
    {
     "key": "1208",
@@ -2789,7 +2959,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "fronteira"
+    "page": "fronteira",
+    "group": "portalegre"
    },
    {
     "key": "1209",
@@ -2805,7 +2976,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "gaviao"
+    "page": "gaviao",
+    "group": "portalegre"
    },
    {
     "key": "1210",
@@ -2821,7 +2993,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "marvao"
+    "page": "marvao",
+    "group": "portalegre"
    },
    {
     "key": "1211",
@@ -2837,7 +3010,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "monforte"
+    "page": "monforte",
+    "group": "portalegre"
    },
    {
     "key": "1212",
@@ -2853,7 +3027,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "nisa"
+    "page": "nisa",
+    "group": "portalegre"
    },
    {
     "key": "1213",
@@ -2869,7 +3044,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ponte-de-sor"
+    "page": "ponte-de-sor",
+    "group": "portalegre"
    },
    {
     "key": "1214",
@@ -2885,7 +3061,8 @@
     "regional_seat": false,
     "note": "council, polytechnic, CIM, NERPOR: names only, unverified (alentejo 9094ea9)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "portalegre"
+    "page": "portalegre",
+    "group": "portalegre"
    },
    {
     "key": "1215",
@@ -2901,7 +3078,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sousel"
+    "page": "sousel",
+    "group": "portalegre"
    },
    {
     "key": "1301",
@@ -2917,7 +3095,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "amarante"
+    "page": "amarante",
+    "group": "porto"
    },
    {
     "key": "1302",
@@ -2933,7 +3112,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "baiao"
+    "page": "baiao",
+    "group": "porto"
    },
    {
     "key": "1303",
@@ -2949,7 +3129,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "felgueiras"
+    "page": "felgueiras",
+    "group": "porto"
    },
    {
     "key": "1304",
@@ -2965,7 +3146,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "gondomar"
+    "page": "gondomar",
+    "group": "porto"
    },
    {
     "key": "1305",
@@ -2981,7 +3163,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lousada"
+    "page": "lousada",
+    "group": "porto"
    },
    {
     "key": "1306",
@@ -2997,7 +3180,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "maia"
+    "page": "maia",
+    "group": "porto"
    },
    {
     "key": "1307",
@@ -3013,7 +3197,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "marco-de-canaveses"
+    "page": "marco-de-canaveses",
+    "group": "porto"
    },
    {
     "key": "1308",
@@ -3029,7 +3214,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "matosinhos"
+    "page": "matosinhos",
+    "group": "porto"
    },
    {
     "key": "1309",
@@ -3045,7 +3231,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "pacos-de-ferreira"
+    "page": "pacos-de-ferreira",
+    "group": "porto"
    },
    {
     "key": "1310",
@@ -3061,7 +3248,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "paredes"
+    "page": "paredes",
+    "group": "porto"
    },
    {
     "key": "1311",
@@ -3077,7 +3265,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penafiel"
+    "page": "penafiel",
+    "group": "porto"
    },
    {
     "key": "1312",
@@ -3093,7 +3282,8 @@
     "regional_seat": false,
     "note": "porto.pt, portodigital.pt, inesctec.pt, uptec.up.pt, fraunhofer.pt (norte 61b9abe); reuse not found",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "porto"
+    "page": "porto",
+    "group": "porto"
    },
    {
     "key": "1313",
@@ -3109,7 +3299,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "povoa-de-varzim"
+    "page": "povoa-de-varzim",
+    "group": "porto"
    },
    {
     "key": "1314",
@@ -3125,7 +3316,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santo-tirso"
+    "page": "santo-tirso",
+    "group": "porto"
    },
    {
     "key": "1318",
@@ -3141,7 +3333,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "trofa"
+    "page": "trofa",
+    "group": "porto"
    },
    {
     "key": "1315",
@@ -3157,7 +3350,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "valongo"
+    "page": "valongo",
+    "group": "porto"
    },
    {
     "key": "1316",
@@ -3173,7 +3367,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-do-conde"
+    "page": "vila-do-conde",
+    "group": "porto"
    },
    {
     "key": "1317",
@@ -3189,7 +3384,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-gaia"
+    "page": "vila-nova-de-gaia",
+    "group": "porto"
    },
    {
     "key": "1401",
@@ -3205,7 +3401,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "abrantes"
+    "page": "abrantes",
+    "group": "santarem"
    },
    {
     "key": "1402",
@@ -3221,7 +3418,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alcanena"
+    "page": "alcanena",
+    "group": "santarem"
    },
    {
     "key": "1403",
@@ -3237,7 +3435,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "almeirim"
+    "page": "almeirim",
+    "group": "santarem"
    },
    {
     "key": "1404",
@@ -3253,7 +3452,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alpiarca"
+    "page": "alpiarca",
+    "group": "santarem"
    },
    {
     "key": "1405",
@@ -3269,7 +3469,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "benavente"
+    "page": "benavente",
+    "group": "santarem"
    },
    {
     "key": "1406",
@@ -3285,7 +3486,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cartaxo"
+    "page": "cartaxo",
+    "group": "santarem"
    },
    {
     "key": "1407",
@@ -3301,7 +3503,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "chamusca"
+    "page": "chamusca",
+    "group": "santarem"
    },
    {
     "key": "1408",
@@ -3317,7 +3520,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "constancia"
+    "page": "constancia",
+    "group": "santarem"
    },
    {
     "key": "1409",
@@ -3333,7 +3537,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "coruche"
+    "page": "coruche",
+    "group": "santarem"
    },
    {
     "key": "1410",
@@ -3349,7 +3554,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "entroncamento"
+    "page": "entroncamento",
+    "group": "santarem"
    },
    {
     "key": "1411",
@@ -3365,7 +3571,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ferreira-do-zezere"
+    "page": "ferreira-do-zezere",
+    "group": "santarem"
    },
    {
     "key": "1412",
@@ -3381,7 +3588,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "golega"
+    "page": "golega",
+    "group": "santarem"
    },
    {
     "key": "1413",
@@ -3397,7 +3605,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "macao"
+    "page": "macao",
+    "group": "santarem"
    },
    {
     "key": "1421",
@@ -3413,7 +3622,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ourem"
+    "page": "ourem",
+    "group": "santarem"
    },
    {
     "key": "1414",
@@ -3429,7 +3639,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "rio-maior"
+    "page": "rio-maior",
+    "group": "santarem"
    },
    {
     "key": "1415",
@@ -3445,7 +3656,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "salvaterra-de-magos"
+    "page": "salvaterra-de-magos",
+    "group": "santarem"
    },
    {
     "key": "1416",
@@ -3461,7 +3673,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santarem"
+    "page": "santarem",
+    "group": "santarem"
    },
    {
     "key": "1417",
@@ -3477,7 +3690,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sardoal"
+    "page": "sardoal",
+    "group": "santarem"
    },
    {
     "key": "1418",
@@ -3493,7 +3707,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tomar"
+    "page": "tomar",
+    "group": "santarem"
    },
    {
     "key": "1419",
@@ -3509,7 +3724,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "torres-novas"
+    "page": "torres-novas",
+    "group": "santarem"
    },
    {
     "key": "1420",
@@ -3525,7 +3741,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-da-barquinha"
+    "page": "vila-nova-da-barquinha",
+    "group": "santarem"
    },
    {
     "key": "1501",
@@ -3541,7 +3758,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alcacer-do-sal"
+    "page": "alcacer-do-sal",
+    "group": "setubal"
    },
    {
     "key": "1502",
@@ -3557,7 +3775,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alcochete"
+    "page": "alcochete",
+    "group": "setubal"
    },
    {
     "key": "1503",
@@ -3573,7 +3792,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "almada"
+    "page": "almada",
+    "group": "setubal"
    },
    {
     "key": "1504",
@@ -3589,7 +3809,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "barreiro"
+    "page": "barreiro",
+    "group": "setubal"
    },
    {
     "key": "1505",
@@ -3605,7 +3826,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "grandola"
+    "page": "grandola",
+    "group": "setubal"
    },
    {
     "key": "1506",
@@ -3621,7 +3843,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "moita"
+    "page": "moita",
+    "group": "setubal"
    },
    {
     "key": "1507",
@@ -3637,7 +3860,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "montijo"
+    "page": "montijo",
+    "group": "setubal"
    },
    {
     "key": "1508",
@@ -3653,7 +3877,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "palmela"
+    "page": "palmela",
+    "group": "setubal"
    },
    {
     "key": "1509",
@@ -3669,7 +3894,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santiago-do-cacem"
+    "page": "santiago-do-cacem",
+    "group": "setubal"
    },
    {
     "key": "1510",
@@ -3685,7 +3911,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "seixal"
+    "page": "seixal",
+    "group": "setubal"
    },
    {
     "key": "1511",
@@ -3701,7 +3928,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sesimbra"
+    "page": "sesimbra",
+    "group": "setubal"
    },
    {
     "key": "1512",
@@ -3717,7 +3945,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "setubal"
+    "page": "setubal",
+    "group": "setubal"
    },
    {
     "key": "1513",
@@ -3733,7 +3962,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sines"
+    "page": "sines",
+    "group": "setubal"
    },
    {
     "key": "1601",
@@ -3749,7 +3979,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "arcos-de-valdevez"
+    "page": "arcos-de-valdevez",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1602",
@@ -3765,7 +3996,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "caminha"
+    "page": "caminha",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1603",
@@ -3781,7 +4013,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "melgaco"
+    "page": "melgaco",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1604",
@@ -3797,7 +4030,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "moncao"
+    "page": "moncao",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1605",
@@ -3813,7 +4047,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "paredes-de-coura"
+    "page": "paredes-de-coura",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1606",
@@ -3829,7 +4064,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ponte-da-barca"
+    "page": "ponte-da-barca",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1607",
@@ -3845,7 +4081,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ponte-de-lima"
+    "page": "ponte-de-lima",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1608",
@@ -3861,7 +4098,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "valenca"
+    "page": "valenca",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1609",
@@ -3877,7 +4115,8 @@
     "regional_seat": false,
     "note": "council, polytechnic: names only (norte f095455)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "viana-do-castelo"
+    "page": "viana-do-castelo",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1610",
@@ -3893,7 +4132,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-cerveira"
+    "page": "vila-nova-de-cerveira",
+    "group": "viana-do-castelo"
    },
    {
     "key": "1701",
@@ -3909,7 +4149,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "alijo"
+    "page": "alijo",
+    "group": "vila-real"
    },
    {
     "key": "1702",
@@ -3925,7 +4166,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "boticas"
+    "page": "boticas",
+    "group": "vila-real"
    },
    {
     "key": "1703",
@@ -3941,7 +4183,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "chaves"
+    "page": "chaves",
+    "group": "vila-real"
    },
    {
     "key": "1704",
@@ -3957,7 +4200,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mesao-frio"
+    "page": "mesao-frio",
+    "group": "vila-real"
    },
    {
     "key": "1705",
@@ -3973,7 +4217,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mondim-de-basto"
+    "page": "mondim-de-basto",
+    "group": "vila-real"
    },
    {
     "key": "1706",
@@ -3989,7 +4234,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "montalegre"
+    "page": "montalegre",
+    "group": "vila-real"
    },
    {
     "key": "1707",
@@ -4005,7 +4251,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "murca"
+    "page": "murca",
+    "group": "vila-real"
    },
    {
     "key": "1708",
@@ -4021,7 +4268,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "peso-da-regua"
+    "page": "peso-da-regua",
+    "group": "vila-real"
    },
    {
     "key": "1709",
@@ -4037,7 +4285,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ribeira-de-pena"
+    "page": "ribeira-de-pena",
+    "group": "vila-real"
    },
    {
     "key": "1710",
@@ -4053,7 +4302,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sabrosa"
+    "page": "sabrosa",
+    "group": "vila-real"
    },
    {
     "key": "1711",
@@ -4069,7 +4319,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-marta-de-penaguiao"
+    "page": "santa-marta-de-penaguiao",
+    "group": "vila-real"
    },
    {
     "key": "1712",
@@ -4085,7 +4336,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "valpacos"
+    "page": "valpacos",
+    "group": "vila-real"
    },
    {
     "key": "1713",
@@ -4101,7 +4353,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-pouca-de-aguiar"
+    "page": "vila-pouca-de-aguiar",
+    "group": "vila-real"
    },
    {
     "key": "1714",
@@ -4117,7 +4370,8 @@
     "regional_seat": false,
     "note": "council: name only; UTAD listed (norte f095455)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-real"
+    "page": "vila-real",
+    "group": "vila-real"
    },
    {
     "key": "1801",
@@ -4133,7 +4387,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "armamar"
+    "page": "armamar",
+    "group": "viseu"
    },
    {
     "key": "1802",
@@ -4149,7 +4404,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "carregal-do-sal"
+    "page": "carregal-do-sal",
+    "group": "viseu"
    },
    {
     "key": "1803",
@@ -4165,7 +4421,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "castro-daire"
+    "page": "castro-daire",
+    "group": "viseu"
    },
    {
     "key": "1804",
@@ -4181,7 +4438,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "cinfaes"
+    "page": "cinfaes",
+    "group": "viseu"
    },
    {
     "key": "1805",
@@ -4197,7 +4455,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lamego"
+    "page": "lamego",
+    "group": "viseu"
    },
    {
     "key": "1806",
@@ -4213,7 +4472,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mangualde"
+    "page": "mangualde",
+    "group": "viseu"
    },
    {
     "key": "1807",
@@ -4229,7 +4489,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "moimenta-da-beira"
+    "page": "moimenta-da-beira",
+    "group": "viseu"
    },
    {
     "key": "1808",
@@ -4245,7 +4506,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "mortagua"
+    "page": "mortagua",
+    "group": "viseu"
    },
    {
     "key": "1809",
@@ -4261,7 +4523,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "nelas"
+    "page": "nelas",
+    "group": "viseu"
    },
    {
     "key": "1810",
@@ -4277,7 +4540,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "oliveira-de-frades"
+    "page": "oliveira-de-frades",
+    "group": "viseu"
    },
    {
     "key": "1811",
@@ -4293,7 +4557,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penalva-do-castelo"
+    "page": "penalva-do-castelo",
+    "group": "viseu"
    },
    {
     "key": "1812",
@@ -4309,7 +4574,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "penedono"
+    "page": "penedono",
+    "group": "viseu"
    },
    {
     "key": "1813",
@@ -4325,7 +4591,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "resende"
+    "page": "resende",
+    "group": "viseu"
    },
    {
     "key": "1814",
@@ -4341,7 +4608,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-comba-dao"
+    "page": "santa-comba-dao",
+    "group": "viseu"
    },
    {
     "key": "1815",
@@ -4357,7 +4625,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-joao-da-pesqueira"
+    "page": "sao-joao-da-pesqueira",
+    "group": "viseu"
    },
    {
     "key": "1816",
@@ -4373,7 +4642,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-pedro-do-sul"
+    "page": "sao-pedro-do-sul",
+    "group": "viseu"
    },
    {
     "key": "1817",
@@ -4389,7 +4659,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "satao"
+    "page": "satao",
+    "group": "viseu"
    },
    {
     "key": "1818",
@@ -4405,7 +4676,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sernancelhe"
+    "page": "sernancelhe",
+    "group": "viseu"
    },
    {
     "key": "1819",
@@ -4421,7 +4693,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tabuaco"
+    "page": "tabuaco",
+    "group": "viseu"
    },
    {
     "key": "1820",
@@ -4437,7 +4710,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tarouca"
+    "page": "tarouca",
+    "group": "viseu"
    },
    {
     "key": "1821",
@@ -4453,7 +4727,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "tondela"
+    "page": "tondela",
+    "group": "viseu"
    },
    {
     "key": "1822",
@@ -4469,7 +4744,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-nova-de-paiva"
+    "page": "vila-nova-de-paiva",
+    "group": "viseu"
    },
    {
     "key": "1823",
@@ -4485,7 +4761,8 @@
     "regional_seat": false,
     "note": "council: name only (centro d4469fb); polytechnic bars Claude",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "viseu"
+    "page": "viseu",
+    "group": "viseu"
    },
    {
     "key": "1824",
@@ -4501,7 +4778,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vouzela"
+    "page": "vouzela",
+    "group": "viseu"
    },
    {
     "key": "4301",
@@ -4517,7 +4795,8 @@
     "regional_seat": true,
     "note": "council: name only (acores 68a7c4f)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "angra-do-heroismo"
+    "page": "angra-do-heroismo",
+    "group": "acores"
    },
    {
     "key": "4501",
@@ -4533,7 +4812,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "calheta-sao-jorge"
+    "page": "calheta-sao-jorge",
+    "group": "acores"
    },
    {
     "key": "4901",
@@ -4549,7 +4829,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "corvo"
+    "page": "corvo",
+    "group": "acores"
    },
    {
     "key": "4701",
@@ -4565,7 +4846,8 @@
     "regional_seat": true,
     "note": "council: name only (acores 68a7c4f)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "horta"
+    "page": "horta",
+    "group": "acores"
    },
    {
     "key": "4201",
@@ -4581,7 +4863,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lagoa-acores"
+    "page": "lagoa-acores",
+    "group": "acores"
    },
    {
     "key": "4801",
@@ -4597,7 +4880,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lajes-das-flores"
+    "page": "lajes-das-flores",
+    "group": "acores"
    },
    {
     "key": "4601",
@@ -4613,7 +4897,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "lajes-do-pico"
+    "page": "lajes-do-pico",
+    "group": "acores"
    },
    {
     "key": "4602",
@@ -4629,7 +4914,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "madalena"
+    "page": "madalena",
+    "group": "acores"
    },
    {
     "key": "4202",
@@ -4645,7 +4931,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "nordeste"
+    "page": "nordeste",
+    "group": "acores"
    },
    {
     "key": "4203",
@@ -4661,7 +4948,8 @@
     "regional_seat": true,
     "note": "road network dataset on dados.gov.pt, CC BY, read 2026-12-02 (acores 560527b)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ponta-delgada"
+    "page": "ponta-delgada",
+    "group": "acores"
    },
    {
     "key": "4204",
@@ -4677,7 +4965,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "povoacao"
+    "page": "povoacao",
+    "group": "acores"
    },
    {
     "key": "4302",
@@ -4693,7 +4982,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "praia-da-vitoria"
+    "page": "praia-da-vitoria",
+    "group": "acores"
    },
    {
     "key": "4205",
@@ -4709,7 +4999,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ribeira-grande"
+    "page": "ribeira-grande",
+    "group": "acores"
    },
    {
     "key": "4401",
@@ -4725,7 +5016,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-cruz-da-graciosa"
+    "page": "santa-cruz-da-graciosa",
+    "group": "acores"
    },
    {
     "key": "4802",
@@ -4741,7 +5033,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-cruz-das-flores"
+    "page": "santa-cruz-das-flores",
+    "group": "acores"
    },
    {
     "key": "4603",
@@ -4757,7 +5050,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-roque-do-pico"
+    "page": "sao-roque-do-pico",
+    "group": "acores"
    },
    {
     "key": "4502",
@@ -4773,7 +5067,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "velas"
+    "page": "velas",
+    "group": "acores"
    },
    {
     "key": "4101",
@@ -4789,7 +5084,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-do-porto"
+    "page": "vila-do-porto",
+    "group": "acores"
    },
    {
     "key": "4206",
@@ -4805,7 +5101,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "vila-franca-do-campo"
+    "page": "vila-franca-do-campo",
+    "group": "acores"
    },
    {
     "key": "3101",
@@ -4821,7 +5118,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "calheta-madeira"
+    "page": "calheta-madeira",
+    "group": "madeira"
    },
    {
     "key": "3102",
@@ -4837,7 +5135,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "camara-de-lobos"
+    "page": "camara-de-lobos",
+    "group": "madeira"
    },
    {
     "key": "3103",
@@ -4853,7 +5152,8 @@
     "regional_seat": true,
     "note": "council, regional government, regional statistics, ACIF: names only (madeira c494519)",
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "funchal"
+    "page": "funchal",
+    "group": "madeira"
    },
    {
     "key": "3104",
@@ -4869,7 +5169,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "machico"
+    "page": "machico",
+    "group": "madeira"
    },
    {
     "key": "3105",
@@ -4885,7 +5186,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ponta-do-sol"
+    "page": "ponta-do-sol",
+    "group": "madeira"
    },
    {
     "key": "3106",
@@ -4901,7 +5203,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "porto-moniz"
+    "page": "porto-moniz",
+    "group": "madeira"
    },
    {
     "key": "3201",
@@ -4917,7 +5220,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "porto-santo"
+    "page": "porto-santo",
+    "group": "madeira"
    },
    {
     "key": "3107",
@@ -4933,7 +5237,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "ribeira-brava"
+    "page": "ribeira-brava",
+    "group": "madeira"
    },
    {
     "key": "3108",
@@ -4949,7 +5254,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santa-cruz"
+    "page": "santa-cruz",
+    "group": "madeira"
    },
    {
     "key": "3109",
@@ -4965,7 +5271,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "santana"
+    "page": "santana",
+    "group": "madeira"
    },
    {
     "key": "3110",
@@ -4981,7 +5288,8 @@
     "regional_seat": false,
     "note": null,
     "last_change_utc": "2026-12-03T02:53Z",
-    "page": "sao-vicente"
+    "page": "sao-vicente",
+    "group": "madeira"
    }
   ],
   "verified_against_caop": false
@@ -7845,7 +8153,9 @@
      "cm-braga-pt",
      "investbraga-com"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 327493a",
+    "group": "braga",
+    "municipality": "braga"
    },
    {
     "id": "porto",
@@ -7925,7 +8235,9 @@
      "ccdr-n-pt",
      "ipp-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 327493a",
+    "group": "porto",
+    "municipality": "porto"
    },
    {
     "id": "aveiro",
@@ -8001,7 +8313,9 @@
      "pci-pt",
      "aveirotechcity-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 327493a",
+    "group": "aveiro",
+    "municipality": "aveiro"
    },
    {
     "id": "coimbra",
@@ -8077,7 +8391,9 @@
      "ccdrc-pt",
      "ipc-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 327493a",
+    "group": "coimbra",
+    "municipality": "coimbra"
    },
    {
     "id": "evora",
@@ -8152,7 +8468,9 @@
      "pact-pt",
      "ccdr-a-gov-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 327493a",
+    "group": "evora",
+    "municipality": "evora"
    },
    {
     "id": "faro",
@@ -8227,7 +8545,9 @@
      "ccdr-alg-pt",
      "turismodoalgarve-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 327493a",
+    "group": "faro",
+    "municipality": "faro"
    },
    {
     "id": "loule",
@@ -8301,7 +8621,9 @@
      "nera-pt",
      "louleconcelhoglobal-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 327493a",
+    "group": "faro",
+    "municipality": "loule"
    },
    {
     "id": "lisboa",
@@ -8381,7 +8703,9 @@
      "ccdr-lvt-pt",
      "iscte-iul-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 327493a",
+    "group": "lisboa",
+    "municipality": "lisboa"
    },
    {
     "id": "covilha",
@@ -8451,7 +8775,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "castelo-branco",
+    "municipality": "covilha"
    },
    {
     "id": "funchal",
@@ -8521,7 +8847,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "madeira",
+    "municipality": "funchal"
    },
    {
     "id": "leiria",
@@ -8591,7 +8919,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "leiria",
+    "municipality": "leiria"
    },
    {
     "id": "ponta-delgada",
@@ -8661,7 +8991,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "acores",
+    "municipality": "ponta-delgada"
    },
    {
     "id": "vila-real",
@@ -8731,7 +9063,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "vila-real",
+    "municipality": "vila-real"
    },
    {
     "id": "viseu",
@@ -8801,7 +9135,9 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a",
+    "group": "viseu",
+    "municipality": "viseu"
    }
   ],
   "sources": [
@@ -18908,6 +19244,228 @@
   },
   "note": null
  },
+ "groups": [
+  {
+   "id": "aveiro",
+   "name": "Aveiro",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro"
+   ],
+   "area": "centro",
+   "capital": "Aveiro",
+   "count": 19
+  },
+  {
+   "id": "beja",
+   "name": "Beja",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.alentejo.2"
+   ],
+   "area": "alentejo",
+   "capital": "Beja",
+   "count": 14
+  },
+  {
+   "id": "braga",
+   "name": "Braga",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.norte"
+   ],
+   "area": "norte",
+   "capital": "Braga",
+   "count": 14
+  },
+  {
+   "id": "braganca",
+   "name": "Bragança",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.norte.2"
+   ],
+   "area": "norte",
+   "capital": "Bragança",
+   "count": 12
+  },
+  {
+   "id": "castelo-branco",
+   "name": "Castelo Branco",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro.2"
+   ],
+   "area": "centro",
+   "capital": "Castelo Branco",
+   "count": 11
+  },
+  {
+   "id": "coimbra",
+   "name": "Coimbra",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro"
+   ],
+   "area": "centro",
+   "capital": "Coimbra",
+   "count": 17
+  },
+  {
+   "id": "evora",
+   "name": "Évora",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.alentejo"
+   ],
+   "area": "alentejo",
+   "capital": "Évora",
+   "count": 14
+  },
+  {
+   "id": "faro",
+   "name": "Faro",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.algarve"
+   ],
+   "area": "algarve",
+   "capital": "Faro",
+   "count": 16
+  },
+  {
+   "id": "guarda",
+   "name": "Guarda",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro.2"
+   ],
+   "area": "centro",
+   "capital": "Guarda",
+   "count": 14
+  },
+  {
+   "id": "leiria",
+   "name": "Leiria",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro"
+   ],
+   "area": "centro",
+   "capital": "Leiria",
+   "count": 16
+  },
+  {
+   "id": "lisboa",
+   "name": "Lisboa",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.lvt"
+   ],
+   "area": "lvt",
+   "capital": "Lisboa",
+   "count": 16
+  },
+  {
+   "id": "portalegre",
+   "name": "Portalegre",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.alentejo.2"
+   ],
+   "area": "alentejo",
+   "capital": "Portalegre",
+   "count": 15
+  },
+  {
+   "id": "porto",
+   "name": "Porto",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.norte.2"
+   ],
+   "area": "norte",
+   "capital": "Porto",
+   "count": 18
+  },
+  {
+   "id": "santarem",
+   "name": "Santarém",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.lvt.2"
+   ],
+   "area": "lvt",
+   "capital": "Santarém",
+   "count": 21
+  },
+  {
+   "id": "setubal",
+   "name": "Setúbal",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.lvt.2"
+   ],
+   "area": "lvt",
+   "capital": "Setúbal",
+   "count": 13
+  },
+  {
+   "id": "viana-do-castelo",
+   "name": "Viana do Castelo",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.norte"
+   ],
+   "area": "norte",
+   "capital": "Viana do Castelo",
+   "count": 10
+  },
+  {
+   "id": "vila-real",
+   "name": "Vila Real",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.norte.2"
+   ],
+   "area": "norte",
+   "capital": "Vila Real",
+   "count": 14
+  },
+  {
+   "id": "viseu",
+   "name": "Viseu",
+   "kind": "district",
+   "scouts": [
+    "cl-6.scout.centro.2"
+   ],
+   "area": "centro",
+   "capital": "Viseu",
+   "count": 24
+  },
+  {
+   "id": "madeira",
+   "name": "Madeira",
+   "kind": "autonomous region",
+   "scouts": [
+    "cl-6.scout.madeira"
+   ],
+   "area": "madeira",
+   "capital": null,
+   "count": 11
+  },
+  {
+   "id": "acores",
+   "name": "Açores",
+   "kind": "autonomous region",
+   "scouts": [
+    "cl-6.scout.acores"
+   ],
+   "area": "acores",
+   "capital": null,
+   "count": 19
+  }
+ ],
  "inputs": [
   {
    "name": "editor",

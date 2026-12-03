@@ -65,7 +65,7 @@ if (B.join) {
 }
 
 // site/ is build output: clear what an earlier build wrote, keep anything else (keys/ belongs to security's process)
-for (const d of ['region', 'town', 'editor', 'source', 'data', 'build']) fs.rmSync(path.join(SITE, d), { recursive: true, force: true })
+for (const d of ['region', 'scout', 'town', 'editor', 'source', 'data', 'build']) fs.rmSync(path.join(SITE, d), { recursive: true, force: true })
 const write = (rel, body) => { const f = path.join(SITE, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, body) }
 for (const [rel, html] of Object.entries(render(model, B))) write(rel, html)
 write('style.css', fs.readFileSync(path.join(ROOT, 'tools/style.css')))

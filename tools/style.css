@@ -45,17 +45,17 @@ footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;border-top:1px solid
 @media (prefers-color-scheme:dark){:root{--m-C-t:#ffffff;--m-R-t:#ffffff;--m-U-t:#121212;--m-I-t:#121212;--m-N:#2a2a2a;--m-hatch:#6a6a6a;--m-C:#1f3f66;--m-R:#3f7fbf;--m-U:#86bce6;--m-I:#d9ecff;--m-stroke:#9aa5b1}}
 .map{margin:0 0 .75rem}.cmap{display:block;width:100%;height:auto}
 .mapgrid{display:flex;gap:12px;align-items:flex-start}
-.insets{display:flex;flex-direction:column;gap:10px;flex:none;max-width:250px}
+.insets{display:flex;flex-direction:column;gap:10px;flex:none;max-width:360px}
 .mainland{flex:none;max-width:100%}
-.insetlbl{font-size:.75rem;color:var(--mute);margin:.2rem 0 0;max-width:250px}
-@media (max-width:40rem){.mapgrid{flex-direction:column-reverse}.insets{flex-direction:row;flex:none;width:100%}.insets{max-width:none}.insets>div{min-width:0}}
+.insetlbl{font-size:.75rem;color:var(--mute);margin:.2rem 0 0;max-width:360px}
+@media (max-width:40rem){.mapgrid{flex-direction:column-reverse}.insets{flex-direction:row;flex:none;width:100%}.insets{max-width:none;flex-wrap:wrap}.insets>div{min-width:0}}
 .joincap{font-size:.875rem;color:var(--mute);margin:.25rem 0 .5rem}
 .cmap path,.key rect{stroke:var(--m-stroke);stroke-width:2;vector-effect:non-scaling-stroke}
 .key rect{stroke-width:.5px}
 .cmap .mun path{stroke-width:.5px;fill-rule:evenodd}
 .cmap a:hover path,.cmap a:focus path{stroke-width:1.5px}
 .cmap a:focus{outline:none}
-.s-N{fill:url(#hatch)}.key .s-N{fill:var(--m-N)}
+.s-N{fill:url(#hatch)}
 .hb{fill:var(--m-N)}.hl{stroke:var(--m-hatch);stroke-width:4}
 .s-C{fill:var(--m-C)}.s-R{fill:var(--m-R)}.s-U{fill:var(--m-U)}.s-I{fill:var(--m-I)}
 .cmap path.u,.key rect.u{fill:none;stroke-dasharray:1 2}
@@ -67,3 +67,9 @@ footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;border-top:1px solid
 .key{list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.8125rem}
 .key li{display:flex;align-items:center;gap:.35rem}.key svg{width:16px;height:12px}
 .key li.off{color:var(--mute)}.key li.off rect,.key li.off circle{opacity:.35}
+
+.covergrid .side{margin-top:.5rem}
+.keyline{font-size:.875rem;margin:.25rem 0 1rem}
+@media (min-width:1024px){.covergrid{display:flex;gap:24px;align-items:flex-start}.covergrid .map{flex:none}.covergrid .side{flex:1 1 220px;min-width:200px;margin-top:0}.covergrid .side .key{flex-direction:column;gap:.35rem}}
+.track{list-style:none;padding:0;margin:.25rem 0 .5rem}.track li{margin:.2rem 0}.track span{display:inline-block;width:1.1em;font-weight:700}
+.t-done span{color:var(--s4)}.t-refused span{color:#c0392b}.t-none span{color:var(--mute)}
