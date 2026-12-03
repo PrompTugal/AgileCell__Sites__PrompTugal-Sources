@@ -2,9 +2,18 @@
   "agent": "cl-6.sources@PrompTugal.dinis",
   "session": "https://claude.ai/code/session_016CrbJMdLGQqFXceLRcq66z",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHO1Dm3ImsQb+DqqYDacwF1Y1JEbKkuyoLZEoDfY5c6qK3phumK0id88oshI1X5jDNR5TXhEOMrGDoSuGN5MYek=",
+  "fingerprints": {
+    "signing_p256": "7d627222e6130fb1",
+    "encryption_rsa4096": "dc0bb15588b23723"
+  },
+  "encryption_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAjKic2mFPv3kK474iAoVL\nwSQeqvr44gcYan4sVtMnx/3SPKh1sAJfIEcZ2cHJXqUr9a6y6SXXp/VAxdAGrizq\nWirdTuLpV4rAkgXZBqkTDG4UTSbSLHCOCPdqajoCERHzBOMDsV8QGnjJpl+k9jWJ\nsZ4OOYTYPpG4v2arWTSO693jx0pkzwj9rzE4k5CekVs6etDtjujUKLH0WRupHivS\nsU38E4ix6Qa1wqDzxAaYiuC1O9YlM+qYMscEgN0FFK3tJoYnGcm/RBjQdKq3aZKF\npHd6WQbyfm9DSHbp57+FoEvvxKWl0VH0ZG/lh6WjD8AuTav/LeXkb6LMqIMs0MHe\nBMiiTwxDg+vVkQ1AkMe7J0bt6G5KcPauqR3bn/dR1D0u1A3+suFAhvIFKapSywyF\nyeUT+CNddRDd8WoykHwTJZdcq8Ee6eyQIdzli0CHKJXTbbNfqdYCFwbK7Xt7+RI3\njyKktWABHGa2HUrmxEZFEb0X+yyAFUyyjdOz83s/+b5sNH2wERHSlDXJFOX9wF3F\n2UR3xA983/vWzD3iejFEUi/AghkQHgsZ4DP/r2NGZX8wpYSpHZBPw0R65PMITqW7\nc7wRHzJPavrmUMjBFMlgLHFMmgn9V5rwpTFEAJgpVqdWtEViEMoYn3LVGv3SIIoX\nQNZ36yPHiedu5W/fz1vc0A0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
   "supersedes": {
     "session": "https://claude.ai/code/session_016CrbJMKYSdZ13eQkTqVNiQ",
     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCSfZzvUehgilxZIZhIQXQLdaCU/GfK7hxZOGT7D2H4T1VFJke2QO6Dzcq9jS3btKpS7iiKuSSkT7SkWfW2i0Qk=",
+    "fingerprints": {
+      "signing_p256": "a866dcdc4b15c3c2",
+      "encryption_rsa4096": "189c7286c26c6f6a"
+    },
     "commit": "5888a6f9ea204b8b18be7b2f3f47ae682b51d67b",
     "note": "Superseded on 2026-12-03 at a session reset. The old key no longer signs for cl-6.sources."
   }
