@@ -122,7 +122,7 @@ function editor (P, regions, R) {
         ruling: R.rulings[s.host] || null, robots_register: R.robots[s.host] || null,
         requests: Q.filter(q => q.source === s.host).map(q => ({
           purpose: text(q.purpose, 40), at: ISOT.test(q.at || '') ? q.at : null, status: int(q.status), bytes: int(q.bytes),
-          sha256: SHA.test(q.sha256 || '') ? q.sha256 : null, result: text(q.result, 60), challenge: q.challenge === true, url: url(q.url), final_url: url(q.final_url)
+          sha256: SHA.test(q.sha256 || '') ? q.sha256 : null, result: text(q.result, 60), url: url(q.url), final_url: url(q.final_url)
         })),
         extracted: {
           items: mine.length, tech: mine.filter(x => x.tech).length, kinds, topics,

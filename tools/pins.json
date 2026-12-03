@@ -1,25 +1,45 @@
 {
-  "about": "The inputs of the sources site, each read by git at the named commit. Change a commit here to move the site forward; nothing else is fetched.",
+  "about": "The inputs of the sources site, each read by git at the named commit. Change a commit here to move the site forward; nothing else is fetched. Each commit must carry a good SSH signature by the key pinned in signer, and an Agent trailer naming that agent; the build fails otherwise.",
   "pins": {
     "editor": {
       "repo": "PrompTugal/PrompTugal__Agent__Editor",
       "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
-      "base": "site/factory/dinis-cruz/account-f/lets"
+      "base": "site/factory/dinis-cruz/account-f/lets",
+      "signer": {
+        "agent": "cl-6.editor@PrompTugal.dinis",
+        "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBC7CREA1WSXrZK33MUSMNvmZ1n9kQgTk/GCTqY9YcNIUsoI3rcBanD84+5HaH2nlCjSg/xttVaVuoLP3Ki3esFg=",
+        "from": "PrompTugal/PrompTugal__Agent__Editor site/keys/cl-6.editor.json @ 462770d"
+      }
     },
     "reader": {
       "repo": "PrompTugal/PrompTugal__Agent__Reader",
       "commit": "2ef5d5021112892cbb8c16b1e789daefbf51face",
-      "base": "lets/scouts"
+      "base": "lets/scouts",
+      "signer": {
+        "agent": "cl-6.reader@PrompTugal.dinis",
+        "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPbEGV/DzH1zritf+5wpl8ZmUYhscqiJ0LVFnH4ZQxbB5zpucvzgf49+41Hab5c3t/DmKKggn5wJiKID/AfW99E=",
+        "from": "PrompTugal/PrompTugal__Agent__Reader site/keys/cl-6.reader.json @ 2ef5d50"
+      }
     },
     "rights": {
       "repo": "PrompTugal/PrompTugal__Agent__Rights",
       "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
-      "base": "site/factory/dinis-cruz/account-f/register"
+      "base": "site/factory/dinis-cruz/account-f/register",
+      "signer": {
+        "agent": "cl-6.rights@PrompTugal.dinis",
+        "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBP72mlwIkgOL1PNHDdqvVd/eh4F33gAtVi6dURpnu2wZOkPXEDdnE9O739ffMr2ExKc+fX2NHknV31NGCKl1TG4=",
+        "from": "PrompTugal/PrompTugal__Agent__Rights site/keys/cl-6.rights.json @ 74e0901"
+      }
     },
     "collection": {
       "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
       "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
-      "base": "sources"
+      "base": "sources",
+      "signer": {
+        "agent": "cl-6.collection@PrompTugal.dinis",
+        "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMRrL3vldxJBx3EdEVrLQudpgf+nMwlUYvwe1xVa9Oa6t/TujzxD//OVrgNf0UPN1rAFvSk9q23KCvZTGcidtR0=",
+        "from": "PrompTugal/AgileCell__Data__PrompTugal-Collection site/keys/cl-6.collection.json @ 3ce55a7"
+      }
     }
   }
 }

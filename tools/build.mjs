@@ -6,6 +6,7 @@ import path from 'node:path'
 import { openPin } from './pins.mjs'
 import { prep } from './prep.mjs'
 import { render } from './render.mjs'
+import { validate } from './validate.mjs'
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const SITE = path.join(ROOT, 'site'), CACHE = path.join(ROOT, '.cache')
@@ -15,8 +16,8 @@ const built = new Date().toISOString().slice(0, 16) + 'Z'
 
 const pins = Object.fromEntries(Object.entries(PINS).map(([k, p]) => [k, openPin(k, p, CACHE)]))
 const model = prep(pins, REGIONS, built)
-model.inputs = Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base }))
-const inputs = { built, inputs: Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base, files: p.seen })) }
+model.inputs = Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base, signed_by: p.signed_by }))
+const inputs = { built, inputs: Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base, signed_by: p.signed_by, files: p.seen })) }
 
 // site/ is build output: clear what an earlier build wrote, keep anything else (keys/ belongs to security's process)
 for (const d of ['region', 'town', 'source', 'data', 'build']) fs.rmSync(path.join(SITE, d), { recursive: true, force: true })
@@ -30,3 +31,7 @@ const E = model.editor
 console.log(`build: ${built} ${model.collection.rows.length} municipalities, ${E.towns.length} towns, ${E.sources.length} sources (${E.sources.filter(s => s.side === 'read').length} read), ` +
   `${E.sources.reduce((a, s) => a + s.requests.length, 0)} requests, ${Object.values(model.reader).filter(Boolean).reduce((a, r) => a + r.candidates.length, 0)} scout candidates, ` +
   `${inputs.inputs.reduce((a, i) => a + Object.keys(i.files).length, 0)} input files`)
+
+const errors = validate(SITE)
+if (errors.length) { console.error('validate: FAIL\n  ' + errors.join('\n  ')); process.exit(1) }
+console.log('validate: ok')

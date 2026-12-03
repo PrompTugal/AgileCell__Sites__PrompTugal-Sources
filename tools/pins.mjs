@@ -23,10 +23,18 @@ export function openPin (name, pin, cacheDir) {
   try { git(['cat-file', '-e', `${pin.commit}^{commit}`], dir) } catch {
     git(['fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', pin.commit], dir)
   }
+  // condition 5: the pinned commit must carry a good SSH signature by the pinned key, and an Agent trailer naming that agent
+  const S = pin.signer || {}
+  if (!/^[^\s@]+@[^\s@]+$/.test(S.agent || '') || !/^(ssh-ed25519|ecdsa-sha2-nistp256) [A-Za-z0-9+/=]+$/.test(S.ssh || '')) throw new Error(`pins: ${name} needs signer.agent and signer.ssh`)
+  const allowed = path.join(dir, '.allowed_signers')
+  fs.writeFileSync(allowed, `${S.agent} ${S.ssh}\n`)
+  const signed = git(['-c', 'gpg.ssh.program=ssh-keygen', '-c', `gpg.ssh.allowedSignersFile=${allowed}`, 'log', '-1', '--format=%G?%x00%GS%x00%B', pin.commit], dir).toString('utf8').split('\0')
+  if (signed[0] !== 'G' || signed[1] !== S.agent) throw new Error(`pins: ${name} ${pin.commit} is not signed by ${S.agent} with the pinned key (got ${signed[0]} ${signed[1] || ''})`)
+  if (!new RegExp(`^Agent: ${S.agent.replace(/[.]/g, '\\.')}$`, 'm').test(signed[2])) throw new Error(`pins: ${name} ${pin.commit} has no Agent trailer for ${S.agent}`)
   const seen = {}
   const full = rel => path.posix.join(pin.base, rel)
   return {
-    name, repo: pin.repo, commit: pin.commit, base: pin.base, seen,
+    name, repo: pin.repo, commit: pin.commit, base: pin.base, seen, signed_by: S.agent,
     // paths under base (relative to base) of every file below prefix
     list (prefix = '') {
       const out = git(['ls-tree', '-r', '--name-only', pin.commit, '--', full(prefix)], dir).toString('utf8')

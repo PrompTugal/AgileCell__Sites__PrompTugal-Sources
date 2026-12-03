@@ -1,11 +1,12 @@
 {
- "built": "2026-12-03T02:27Z",
+ "built": "2026-12-03T02:31Z",
  "inputs": [
   {
    "name": "editor",
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
    "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
    "base": "site/factory/dinis-cruz/account-f/lets",
+   "signed_by": "cl-6.editor@PrompTugal.dinis",
    "files": {
     "site/factory/dinis-cruz/account-f/lets/index.json": "fb893b7c927067712ec4a7d6868d064c7829aeaba01bf049971247bc988c1f3e",
     "site/factory/dinis-cruz/account-f/lets/sources-we-read.json": "47a8b3df8d35d55996d44f63d94dd312f8be34ffa5e8184a655adee072c5ac7b",
@@ -239,6 +240,7 @@
    "repo": "PrompTugal/PrompTugal__Agent__Reader",
    "commit": "2ef5d5021112892cbb8c16b1e789daefbf51face",
    "base": "lets/scouts",
+   "signed_by": "cl-6.reader@PrompTugal.dinis",
    "files": {
     "lets/scouts/norte/candidates.json": "add4c6a2ecf90fcac33dfbf5fba8ed0b8bff12610c75a8b828d3404157281d40",
     "lets/scouts/centro/candidates.json": "c27f2639a6b7b6a9aff6b1d22ac5fb0dd89b03d464ccfb7780ac9b5addb2ef7e",
@@ -254,6 +256,7 @@
    "repo": "PrompTugal/PrompTugal__Agent__Rights",
    "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
    "base": "site/factory/dinis-cruz/account-f/register",
+   "signed_by": "cl-6.rights@PrompTugal.dinis",
    "files": {
     "site/factory/dinis-cruz/account-f/register/p18-stage3-rulings.csv": "6c1d6621c52cd400f089b530a1f79e1d7dbe50006b7c358dd96aa5a07d7d1fba",
     "site/factory/dinis-cruz/account-f/register/p18-batch1-robots.csv": "c9a647dfca07e44a68b3504bf339215fc9b31eac50a37a4d2bb4a2ceca85a55e"
@@ -264,6 +267,7 @@
    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
    "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
    "base": "sources",
+   "signed_by": "cl-6.collection@PrompTugal.dinis",
    "files": {
     "sources/municipalities.json": "3593ed6c003445e3e0f986e8d5df56bb718de68eb4fd7b9e68b59c89882461a9"
    }

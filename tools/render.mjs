@@ -11,7 +11,7 @@ const SIDE = { read: 'we read', not: 'we do not read' }
 
 function page (depth, title, body, M) {
   const up = '../'.repeat(depth)
-  const pins = M.inputs.map(i => `<li><code>${esc(i.repo)}</code> at <code>${esc(i.commit.slice(0, 12))}</code></li>`).join('')
+  const pins = M.inputs.map(i => `<li><code>${esc(i.repo)}</code> at <code>${esc(i.commit.slice(0, 12))}</code>, signed by ${esc(i.signed_by)}</li>`).join('')
   return `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · PrompTugal sources</title><link rel="stylesheet" href="${up}style.css"></head>
@@ -87,7 +87,7 @@ function town (M, t) {
 
 function source (M, s) {
   const t = M.editor.towns.find(x => x.id === s.town)
-  const reqs = s.requests.map(q => `<tr><td>${or(q.purpose)}</td><td><code>${esc(q.url)}</code></td><td>${q.final_url && q.final_url !== q.url ? `<code>${esc(q.final_url)}</code>` : ''}</td><td>${or(q.at)}</td><td>${or(q.status)}</td><td>${num(q.bytes)}</td><td>${q.sha256 ? `<code class="sha">${esc(q.sha256)}</code>` : '<span class="none">none</span>'}</td><td>${or(q.result)}${q.challenge ? ' (challenge page)' : ''}</td></tr>`)
+  const reqs = s.requests.map(q => `<tr><td>${or(q.purpose)}</td><td><code>${esc(q.url)}</code></td><td>${q.final_url && q.final_url !== q.url ? `<code>${esc(q.final_url)}</code>` : ''}</td><td>${or(q.at)}</td><td>${or(q.status)}</td><td>${num(q.bytes)}</td><td>${q.sha256 ? `<code class="sha">${esc(q.sha256)}</code>` : '<span class="none">none</span>'}</td><td>${or(q.result)}</td></tr>`)
   const R = s.ruling, X = s.extracted
   const rob = s.robots.disallows_all ? 'disallows all' : s.robots.disallow_count === null ? null : `${s.robots.disallow_count} disallow lines${s.robots.blocks_all_for.length ? ', blocks all for ' + s.robots.blocks_all_for.join(', ') : ''}`
   const body = `<p class="crumb"><a href="../index.html">All regions</a> / <a href="../town/${s.town}.html">${esc(t.name)}</a></p>

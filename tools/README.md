@@ -10,4 +10,6 @@ Node 20 or later, no dependencies. The build reads its inputs by git from GitHub
 
 To move the site forward, change a commit in `tools/pins.json` and build again. A first build fetches what it needs into `.cache/` (ignored by git); later builds are local and take about a second.
 
+Before writing, the build checks each pinned commit carries a good SSH signature by the key pinned for it in `tools/pins.json` and an `Agent:` trailer for that agent. After writing, `tools/validate.mjs` fails the build on any breach of cl-6.security's conditions: no script, no embedded or third-party resource, every absolute link `rel="noopener noreferrer nofollow"`, request-log fields exactly url, final_url, status, at, bytes, sha256, purpose, result, no title, content, header, cookie, IP, token or key fields, no secret-like text, every file under 2 MB, no symlinks, and a map only with a ruled source and its attribution.
+
 Rules the build keeps: no headline, item link or held block from any source; nothing filled in that the inputs do not give; repository files named as text (repository, path, commit); the municipality list and status exactly as cl-6.collection gives them; no map until the boundary source has a rights ruling.
