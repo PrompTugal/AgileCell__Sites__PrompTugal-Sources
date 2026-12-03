@@ -17,7 +17,7 @@ export const text = (s, max = 600) => {
   s = String(s).replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim()
   return s.length > max ? s.slice(0, max - 1) + '…' : s
 }
-// cl-6.security (3 Dec 13:14Z): a URL whose host is a private, loopback, link-local or unspecified address is never published or
+// cl-6.security (3 Dec 12:14Z): a URL whose host is a private, loopback, link-local or unspecified address is never published or
 // treated as a source; it is shown as PRIVATE, with no link, whichever input it comes from
 export const PRIVATE = 'private address, not read'
 export function privateHost (host) {
@@ -25,10 +25,16 @@ export function privateHost (host) {
   if (h === 'localhost' || h.endsWith('.localhost')) return true
   const v4 = h.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/)
   if (v4) { const [a, b] = [Number(v4[1]), Number(v4[2])]
-    return a === 10 || a === 127 || a === 0 || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 169 && b === 254) }
+    return a === 10 || a === 127 || a === 0 || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 169 && b === 254) || (a === 100 && b >= 64 && b <= 127) }
   if (h.includes(':')) {
     if (h === '::' || h === '::1') return true
-    const m = h.match(/^::ffff:(\d+\.\d+\.\d+\.\d+)$/); if (m) return privateHost(m[1])
+    // IPv4-mapped (::ffff:a.b.c.d, or as the URL parser writes it, ::ffff:hhhh:hhhh): private unless it decodes to a public IPv4
+    if (h.startsWith('::ffff:')) {
+      const t = h.slice(7), d = t.match(/^(\d+\.\d+\.\d+\.\d+)$/), x = t.match(/^([0-9a-f]{1,4}):([0-9a-f]{1,4})$/)
+      if (d) return privateHost(d[1])
+      if (x) { const hi = parseInt(x[1], 16), lo = parseInt(x[2], 16); return privateHost(`${hi >> 8}.${hi & 255}.${lo >> 8}.${lo & 255}`) }
+      return true
+    }
     const first = parseInt(h.split(':')[0] || '0', 16)
     return (first & 0xfe00) === 0xfc00 || (first & 0xffc0) === 0xfe80
   }
