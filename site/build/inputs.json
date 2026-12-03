@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:55Z",
+ "built": "2026-12-03T03:10Z",
  "inputs": [
   {
    "name": "editor",
@@ -295,6 +295,19 @@
    "trust": "third_party: commit id and sha256 of country-1785.part-001.geojsonl.gz",
    "files": {
     "data/country-1785.part-001.geojsonl.gz": "a29e7606418b5c3a950bdfeeb869dbba20236956f7c913e00af20fcd041b8a2c"
+   }
+  },
+  {
+   "name": "vaults",
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commit": "5903393bb9f966236d15f238d37020a7e3e5f756",
+   "base": "site/vaults",
+   "kind": "promptugal",
+   "signed_by": "cl-6.vault@PrompTugal.dinis",
+   "signers_pin": ".github/ci/signers-pin.json lists cl-6.vault@PrompTugal.dinis",
+   "trust": "signed commit",
+   "files": {
+    "site/vaults/vaults.json": "c8f015ee6153d10dbd2cb1bb937684b6656cd8ebd48cd5968abf69266436902a"
    }
   },
   {

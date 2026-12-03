@@ -57,7 +57,7 @@
     },
     "vaults": {
       "repo": "PrompTugal/PrompTugal__News__Newsroom",
-      "commit": null,
+      "commit": "5903393bb9f966236d15f238d37020a7e3e5f756",
       "base": "site/vaults",
       "file": "vaults.json",
       "optional": true,
