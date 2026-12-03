@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:54Z",
+ "built": "2026-12-03T02:55Z",
  "regions": [
   {
    "id": "norte",
@@ -7701,7 +7701,7 @@
   "hosts_ruled": 131
  },
  "editor": {
-  "ref": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets @ 209aa2f",
+  "ref": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets @ 327493a",
   "generated": "2026-12-02T11:24:12.413Z",
   "current_week": "2026-W49",
   "state_legend": {
@@ -7776,6 +7776,8 @@
     "name": "Braga",
     "region": "norte",
     "region_as_written": "Norte",
+    "code_dicofre": "0303",
+    "osm_relation": 4115866,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -7843,13 +7845,15 @@
      "cm-braga-pt",
      "investbraga-com"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 327493a"
    },
    {
     "id": "porto",
     "name": "Porto",
     "region": "norte",
     "region_as_written": "Norte",
+    "code_dicofre": "1312",
+    "osm_relation": 3372453,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -7921,13 +7925,15 @@
      "ccdr-n-pt",
      "ipp-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 327493a"
    },
    {
     "id": "aveiro",
     "name": "Aveiro",
     "region": "centro",
     "region_as_written": "Centro",
+    "code_dicofre": "0105",
+    "osm_relation": 5325138,
     "has_files": true,
     "has_weeks": false,
     "official_pass": "tried (batch 1)",
@@ -7995,13 +8001,15 @@
      "pci-pt",
      "aveirotechcity-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 327493a"
    },
    {
     "id": "coimbra",
     "name": "Coimbra",
     "region": "centro",
     "region_as_written": "Centro",
+    "code_dicofre": "0603",
+    "osm_relation": 5379538,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -8069,13 +8077,15 @@
      "ccdrc-pt",
      "ipc-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 327493a"
    },
    {
     "id": "evora",
     "name": "Évora",
     "region": "alentejo",
     "region_as_written": "Alentejo",
+    "code_dicofre": "0705",
+    "osm_relation": 5402589,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -8142,13 +8152,15 @@
      "pact-pt",
      "ccdr-a-gov-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 327493a"
    },
    {
     "id": "faro",
     "name": "Faro",
     "region": "algarve",
     "region_as_written": "Algarve",
+    "code_dicofre": "0805",
+    "osm_relation": 5404220,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -8215,13 +8227,15 @@
      "ccdr-alg-pt",
      "turismodoalgarve-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 327493a"
    },
    {
     "id": "loule",
     "name": "Loulé",
     "region": "algarve",
     "region_as_written": "Algarve",
+    "code_dicofre": "0808",
+    "osm_relation": 5404221,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -8287,13 +8301,15 @@
      "nera-pt",
      "louleconcelhoglobal-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 327493a"
    },
    {
     "id": "lisboa",
     "name": "Lisboa",
     "region": "lvt",
     "region_as_written": "Lisboa e Vale do Tejo",
+    "code_dicofre": "1106",
+    "osm_relation": 5400890,
     "has_files": true,
     "has_weeks": true,
     "official_pass": "tried (batch 1)",
@@ -8365,13 +8381,15 @@
      "ccdr-lvt-pt",
      "iscte-iul-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 327493a"
    },
    {
     "id": "covilha",
     "name": "Covilhã",
     "region": "centro",
     "region_as_written": "Centro",
+    "code_dicofre": "0503",
+    "osm_relation": 5384331,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8433,13 +8451,15 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    },
    {
     "id": "funchal",
     "name": "Funchal",
     "region": "madeira",
     "region_as_written": "Madeira",
+    "code_dicofre": "3103",
+    "osm_relation": 8421413,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8501,13 +8521,15 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    },
    {
     "id": "leiria",
     "name": "Leiria",
     "region": "centro",
     "region_as_written": "Centro",
+    "code_dicofre": "1009",
+    "osm_relation": 5399202,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8569,13 +8591,15 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    },
    {
     "id": "ponta-delgada",
     "name": "Ponta Delgada",
     "region": "acores",
     "region_as_written": "Açores",
+    "code_dicofre": "4203",
+    "osm_relation": 7540361,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8637,13 +8661,15 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    },
    {
     "id": "vila-real",
     "name": "Vila Real",
     "region": "norte",
     "region_as_written": "Norte",
+    "code_dicofre": "1714",
+    "osm_relation": 4202166,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8705,13 +8731,15 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    },
    {
     "id": "viseu",
     "name": "Viseu",
     "region": "centro",
     "region_as_written": "Centro",
+    "code_dicofre": "1823",
+    "osm_relation": 5330332,
     "has_files": false,
     "has_weeks": false,
     "official_pass": "not tried (batch 2 used open sources only)",
@@ -8773,7 +8801,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 327493a"
    }
   ],
   "sources": [
@@ -8939,9 +8967,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -9140,9 +9168,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -9317,9 +9345,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -9565,9 +9593,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -9733,9 +9761,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -9949,9 +9977,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -10105,9 +10133,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -10404,9 +10432,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -10588,9 +10616,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -10772,9 +10800,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -11332,9 +11360,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -11500,9 +11528,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -11668,9 +11696,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -11836,9 +11864,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12016,9 +12044,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12196,9 +12224,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12373,9 +12401,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12541,9 +12569,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12709,9 +12737,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -12877,9 +12905,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -13040,9 +13068,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -13212,9 +13240,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -13380,9 +13408,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -13643,9 +13671,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -13840,9 +13868,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -14552,9 +14580,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -14743,9 +14771,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -15188,9 +15216,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -15380,9 +15408,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -15552,9 +15580,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -15779,9 +15807,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -15947,9 +15975,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -16115,9 +16143,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -16329,9 +16357,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -16497,9 +16525,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -16729,9 +16757,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -17331,9 +17359,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -17499,9 +17527,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -17667,9 +17695,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -17894,9 +17922,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -18095,9 +18123,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -18275,9 +18303,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -18661,9 +18689,9 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    },
@@ -18829,9 +18857,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 327493a",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 327493a",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 327493a"
     },
     "vaults": []
    }
@@ -18884,7 +18912,7 @@
   {
    "name": "editor",
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
-   "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
+   "commit": "327493abaeaa1646b65c925a23697d6b1c66945c",
    "base": "site/factory/dinis-cruz/account-f/lets",
    "kind": "promptugal",
    "signed_by": "cl-6.editor@PrompTugal.dinis",

@@ -117,7 +117,7 @@ function editorTown (M, t) {
   const weeks = Object.entries(t.state_by_week).sort(([a], [b]) => a.localeCompare(b))
   const legend = M.editor.state_legend
   const strip = weeks.length ? `<ol class="weeks">${weeks.map(([w, s]) => `<li class="w-${esc(s)}" title="${esc(w)}: ${esc(legend[s] || s)}"><span>${esc(w.slice(-3))}</span></li>`).join('')}</ol><ul class="legend">${Object.entries(legend).map(([k, v]) => `<li class="w-${esc(k)}"><span></span>${esc(v)}</li>`).join('')}</ul>` : '<p class="none">No weeks yet.</p>'
-  const body = `<p class="crumb"><a href="../index.html">All regions</a> / ${r ? `<a href="../region/${r.id}.html">${esc(r.name)}</a>` : esc(t.region_as_written)}</p><h1>${esc(t.name)}</h1><p class="sub">A town the Editor reads.</p>
+  const body = `<p class="crumb"><a href="../index.html">All regions</a> / ${r ? `<a href="../region/${r.id}.html">${esc(r.name)}</a>` : esc(t.region_as_written)}</p><h1>${esc(t.name)}</h1><p class="sub">A town the Editor reads.${(() => { const m = t.code_dicofre && M.collection.rows.find(x => x.code_dicofre === t.code_dicofre && x.osm_relation === t.osm_relation); return m ? ` Municipality: <a href="../town/${m.page}.html">${esc(m.name)}</a>.` : '' })()}</p>
 <ul class="facts"><li>Official sources tried <b>${num(t.sources_tried)}</b></li><li>Usable <b>${num(t.usable)}</b></li><li>Items read <b>${num(t.items)}</b></li><li>Weeks with items <b>${num(t.weeks_with_items)}</b></li><li>Coverage from <b>${or(t.coverage_from)}</b></li><li>Official pass <b>${or(t.official_pass)}</b></li></ul>
 <section><h2>Weeks</h2>${strip}</section>
 <section><h2>Sources we read</h2>${list('read')}</section>
@@ -162,7 +162,8 @@ ${V.entries.length ? `<ul>${V.entries.map(vaultLi).join('')}</ul><p class="ref">
 
 // this site's own page for each of the 308 municipalities (the map links here); onward to the Editor town page only when joined by code
 function municipality (M, r, B) {
-  const reg = M.regions.find(x => x.id === r.region), t = r.code_dicofre ? M.editor.towns.find(x => x.code_dicofre === r.code_dicofre) : null
+  // onward link only when both keys agree: the Editor town's code_dicofre and osm_relation are this row's
+  const reg = M.regions.find(x => x.id === r.region), t = r.code_dicofre ? M.editor.towns.find(x => x.code_dicofre === r.code_dicofre && x.osm_relation === r.osm_relation) : null
   const onMap = B && B.features.some(f => f.code_dicofre && f.code_dicofre === r.code_dicofre && f.osm_relation === r.osm_relation)
   const body = `<p class="crumb"><a href="../index.html">All regions</a> / <a href="../region/${reg.id}.html">${esc(reg.name)}</a></p><h1>${esc(r.name)}</h1>
 <p class="sub">${esc(r.district)}${r.district_capital ? ' · district capital' : ''}${r.regional_seat ? ' · regional seat' : ''}</p>

@@ -3,7 +3,7 @@
   "pins": {
     "editor": {
       "repo": "PrompTugal/PrompTugal__Agent__Editor",
-      "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
+      "commit": "327493abaeaa1646b65c925a23697d6b1c66945c",
       "base": "site/factory/dinis-cruz/account-f/lets",
       "signer": {
         "agent": "cl-6.editor@PrompTugal.dinis",

@@ -1,10 +1,10 @@
 {
- "built": "2026-12-03T02:54Z",
+ "built": "2026-12-03T02:55Z",
  "inputs": [
   {
    "name": "editor",
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
-   "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
+   "commit": "327493abaeaa1646b65c925a23697d6b1c66945c",
    "base": "site/factory/dinis-cruz/account-f/lets",
    "kind": "promptugal",
    "signed_by": "cl-6.editor@PrompTugal.dinis",
@@ -13,7 +13,7 @@
    "files": {
     "site/factory/dinis-cruz/account-f/lets/index.json": "fb893b7c927067712ec4a7d6868d064c7829aeaba01bf049971247bc988c1f3e",
     "site/factory/dinis-cruz/account-f/lets/sources-we-read.json": "bcdd5574ba209c4ee7db63bdeae3c99335148a92e47b9469a530ae9e3b1a585f",
-    "site/factory/dinis-cruz/account-f/lets/towns.json": "4e46b74264f03812b30c33dfcedec736d336409b7f19ee4249d3bc58523ec4f3",
+    "site/factory/dinis-cruz/account-f/lets/towns.json": "289ae4396956a9c543c001bd252aa0606897c477c4a6ac0947cfc06c8b2adcdb",
     "site/factory/dinis-cruz/account-f/lets/braga/sources.json": "77ef328e93fee6962636044b4c27beb2ff8d13efd3c3537da65a5ef8bc5159af",
     "site/factory/dinis-cruz/account-f/lets/braga/searches.json": "bd82f0ccb074b5a3422314d7279a53a559d392756d29560432dea529d9ca12be",
     "site/factory/dinis-cruz/account-f/lets/braga/weeks/2026-W48/items.json": "0bcd1209aca86a11c552757c16905bbbf9b6ff996b5dfaf2374218bf6e37158f",

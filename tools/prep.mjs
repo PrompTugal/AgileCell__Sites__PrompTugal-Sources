@@ -144,7 +144,8 @@ function editor (P, regions, R) {
       })
     }
     towns.push({
-      id, name, region: regionOf(T.region), region_as_written: text(T.region, 60), has_files: has, has_weeks: items.length > 0,
+      id, name, region: regionOf(T.region), region_as_written: text(T.region, 60),
+      code_dicofre: /^\d{4}$/.test(String(names[id]?.code_dicofre || '')) ? String(names[id].code_dicofre) : null, osm_relation: Number.isInteger(names[id]?.osm_relation) ? names[id].osm_relation : null, has_files: has, has_weeks: items.length > 0,
       official_pass: text(T.official_pass ?? (has ? 'tried (batch 1)' : 'not tried'), 120),
       sources_tried: int(T.sources), usable: int(T.usable), items: int(T.items), tech: int(T.tech), weeks_with_items: int(T.weeks_with_items),
       coverage_from: text(T.coverage_from, 20), state_by_week: T.state_by_week || {}, sources: ids, files: P.ref(has ? `${id}/` : 'index.json')
