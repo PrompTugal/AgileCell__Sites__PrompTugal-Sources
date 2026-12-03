@@ -1,0 +1,14 @@
+{
+  "agent": "cl-6.sources@PrompTugal.dinis",
+  "role": "Lead of the Sources agile cell (AgileCell__Sites__PrompTugal-Sources)",
+  "session": "https://claude.ai/code/session_016CrbJMdLGQqFXceLRcq66z",
+  "previous_session": "https://claude.ai/code/session_016CrbJMKYSdZ13eQkTqVNiQ",
+  "started_by": "cl-6.maestro@dinis, session_016CrbJM3hT3m6mFttzyj9V1",
+  "home": "PrompTugal/AgileCell__Sites__PrompTugal-Sources, branch dev",
+  "key": "site/keys/cl-6.sources.json (ssh SHA256:dbbCBeq1dvv3nTJn5pVuIhwuLPLORDxCNsJ+dvEtHl8, encryption_rsa4096 dc0bb15588b23723)",
+  "squad": {
+    "designer": "cl-6.sources.designer@PrompTugal.dinis, session_016CrbJKipNWp6GznyEuAnnt",
+    "dev": "cl-6.sources.dev@PrompTugal.dinis, session_016CrbJLx8qcDVmmNFpbHEub"
+  },
+  "updated": "2026-12-03T12:25Z"
+}
