@@ -20,7 +20,6 @@ const model = prep(pins, REGIONS, built)
 // the map: outlines from the ruled OSM-derived file, kept in their own ODbL file beside the ODbL text, never in model.json
 const BP = pins.boundaries.pin
 const B = boundaries(pins.boundaries, model.collection.rows)
-const odbl = pins.odbl_text.text(pins.odbl_text.pin.file)
 const joined = B.features.filter(f => f.code_dicofre && model.collection.rows.some(r => r.code_dicofre === f.code_dicofre)).length
 model.map = {
   status: 'drawn', joined, outlines: B.features.length, file: 'data/boundaries.odbl.json', licence_file: 'data/LICENSE-ODbL.txt', attribution: ATTRIB,
@@ -30,8 +29,8 @@ model.map = {
 }
 const outline = {
   notice: `This file is a derivative database of ${BP.title} (${BP.repo}, commit ${BP.commit}, file ${BP.base}/${BP.file}), which is derived from OpenStreetMap. ` +
-    '© OpenStreetMap contributors. It is made available under the Open Database License (ODbL) 1.0: see LICENSE-ODbL.txt beside it and https://opendatacommons.org/licenses/odbl/1-0/ . Any rights in individual contents are licensed under the Database Contents License (DbCL) 1.0, as in the source.',
-  licence: 'ODbL-1.0', licence_text: 'LICENSE-ODbL.txt', attribution: '© OpenStreetMap contributors',
+    '© OpenStreetMap contributors. It is made available under the Open Database License (ODbL) v1.0, https://opendatacommons.org/licenses/odbl/1-0/ (notice: LICENSE-ODbL.txt beside it). Any rights in individual contents are licensed under the Database Contents License (DbCL) 1.0, as in the source.',
+  licence: 'ODbL-1.0', licence_url: 'https://opendatacommons.org/licenses/odbl/1-0/', licence_notice: 'LICENSE-ODbL.txt', attribution: '© OpenStreetMap contributors',
   source: model.map.source, ruling: BP.ruling, built,
   changes: [
     'kept only the 308 municipalities (admin_level 7) of the Portugal file',
@@ -49,14 +48,25 @@ model.inputs = Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commi
 const inputs = { built, inputs: Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base, kind: p.kind, signed_by: p.signed_by, signers_pin: p.signers_pin, trust: p.trust, files: p.seen })) }
 
 // site/ is build output: clear what an earlier build wrote, keep anything else (keys/ belongs to security's process)
-for (const d of ['region', 'town', 'source', 'data', 'build']) fs.rmSync(path.join(SITE, d), { recursive: true, force: true })
+for (const d of ['region', 'town', 'editor', 'source', 'data', 'build']) fs.rmSync(path.join(SITE, d), { recursive: true, force: true })
 const write = (rel, body) => { const f = path.join(SITE, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, body) }
 for (const [rel, html] of Object.entries(render(model, B))) write(rel, html)
 write('style.css', fs.readFileSync(path.join(ROOT, 'tools/style.css')))
 write('data/model.json', JSON.stringify(model, null, 1) + '\n')
 write('build/inputs.json', JSON.stringify(inputs, null, 1) + '\n')
 write('data/boundaries.odbl.json', JSON.stringify(outline) + '\n')
-write('data/LICENSE-ODbL.txt', odbl)
+write('data/LICENSE-ODbL.txt', [
+  'Open Database License (ODbL) v1.0: https://opendatacommons.org/licenses/odbl/1-0/',
+  '',
+  'This notice covers boundaries.odbl.json, beside it. That file is a derivative database of',
+  `${BP.title} (${BP.repo}, commit ${BP.commit}, file ${BP.base}/${BP.file}), read ${BP.read} UTC,`,
+  'which is derived from OpenStreetMap. © OpenStreetMap contributors: https://www.openstreetmap.org/copyright',
+  'Any rights in individual contents are licensed under the Database Contents License (DbCL) v1.0: https://opendatacommons.org/licenses/dbcl/1-0/',
+  '',
+  'What we changed:',
+  ...outline.changes.map(c => `- ${c}`),
+  ''
+].join('\n'))
 
 const E = model.editor
 console.log(`build: ${built} ${model.collection.rows.length} municipalities, ${B.features.length} outlines (${joined} joined), ${E.towns.length} towns, ${E.sources.length} sources (${E.sources.filter(s => s.side === 'read').length} read), ` +

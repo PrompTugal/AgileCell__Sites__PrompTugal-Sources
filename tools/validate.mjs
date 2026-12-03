@@ -61,7 +61,7 @@ export function validate (siteDir) {
   const I = JSON.parse(fs.readFileSync(path.join(siteDir, 'build/inputs.json'), 'utf8'))
   // a vault read key only from cl-6.vault's pinned, signed registry, for an entry that is both read-only and redistributable
   const vin = I.inputs.find(i => i.name === 'vaults')
-  for (const v of M.vaults?.entries || []) if (v.vault_read_key && !(vin && vin.signed_by === 'cl-6.vault@PrompTugal.dinis' && v.read_only === true && v.redistributable === true)) fail('data/model.json', `vault ${v.id} shows a read key without a signed registry entry that is read-only and redistributable`)
+  for (const v of M.vaults?.entries || []) if (v.vault_read_key && !(vin && vin.signed_by === 'cl-6.vault@PrompTugal.dinis' && v.read_only === true && v.redistributable === true && v.read_only_confirmed?.at && v.read_only_confirmed?.ref)) fail('data/model.json', `vault ${v.id} shows a read key without a signed registry entry that is read-only, redistributable and confirmed read-only`)
   const keys = new Set((M.vaults?.entries || []).map(v => v.vault_read_key).filter(Boolean))
   for (const f of files.filter(f => f.endsWith('.html'))) for (const m of fs.readFileSync(f, 'utf8').matchAll(/public read key <code>([^<]*)<\/code>/g)) if (!keys.has(m[1])) fail(path.relative(siteDir, f), 'a read key not from the registry')
   for (const i of I.inputs) {
@@ -74,7 +74,7 @@ export function validate (siteDir) {
     need(M.map.source && M.map.licence && M.map.attribution && M.map.ruling, 'data/model.json', 'map without source, licence, attribution and ruling')
     need(!('features' in M.map) && !JSON.stringify(M).includes('"d":'), 'data/model.json', 'outline geometry merged into the model')
     const bf = path.join(siteDir, M.map.file || 'data/boundaries.odbl.json'), lf = path.join(siteDir, M.map.licence_file || 'data/LICENSE-ODbL.txt')
-    need(fs.existsSync(lf) && /Open Database License/.test(fs.readFileSync(lf, 'utf8')), 'data/LICENSE-ODbL.txt', 'ODbL text missing')
+    need(fs.existsSync(lf) && fs.readFileSync(lf, 'utf8').startsWith('Open Database License (ODbL) v1.0: https://opendatacommons.org/licenses/odbl/1-0/'), 'data/LICENSE-ODbL.txt', 'ODbL notice missing')
     if (!fs.existsSync(bf)) fail('data/boundaries.odbl.json', 'missing')
     else {
       const O = JSON.parse(fs.readFileSync(bf, 'utf8'))
@@ -82,7 +82,7 @@ export function validate (siteDir) {
       need(/OpenStreetMap/.test(O.notice || '') && O.licence === 'ODbL-1.0' && Array.isArray(O.changes) && O.changes.length && O.source?.commit, 'data/boundaries.odbl.json', 'notice, licence, source or changes missing')
     }
     const idx = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8')
-    need(idx.includes(M.map.attribution.replace(/&/g, '&amp;')) && /<text class="attrib"/.test(idx), 'index.html', 'map attribution missing from the map')
+    need(idx.includes(`<figcaption class="attrib">${M.map.attribution}</figcaption>`), 'index.html', 'map attribution missing from under the map')
     for (const f of files.filter(f => f.endsWith('.html'))) {
       const s = fs.readFileSync(f, 'utf8'), rel = path.relative(siteDir, f)
       need(/href="(\.\.\/)*data\/boundaries\.odbl\.json"/.test(s) && /href="(\.\.\/)*data\/LICENSE-ODbL\.txt"/.test(s) && s.includes('© OpenStreetMap contributors'), rel, 'footer lacks the outline file, the ODbL text or the OpenStreetMap credit')

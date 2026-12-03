@@ -55,6 +55,10 @@ function collection (P, regions) {
       note: text(r.note, 400) || null, last_change_utc: text(r.last_change_utc, 30)
     }
   })
+  // this site's own page per municipality: name slug, with the district added only if two names share a slug (a URL, never a join)
+  const n = {}; for (const r of rows) n[slug(r.name)] = (n[slug(r.name)] || 0) + 1
+  for (const r of rows) r.page = n[slug(r.name)] > 1 ? slug(`${r.name}-${r.district}`) : slug(r.name)
+  need(new Set(rows.map(r => r.page)).size === rows.length, 'municipality page names are not unique')
   const counts = Object.fromEntries(STATUS.map(s => [s, rows.filter(r => r.status === s).length]))
   return { ref: P.ref('municipalities.json'), pipeline_ref: `${P.repo} plan/pipeline.md @ ${P.commit.slice(0, 7)}`, fields: M.fields || null, counts, rows,
     verified_against_caop: rows.every(r => r.code_dicofre) }
@@ -115,7 +119,7 @@ function editor (P, regions, R) {
       ids.push(sid)
       sources.push({
         id: sid, town: id, region: regionOf(T.region), name: text(s.name, 120), type: text(s.type, 40), host: s.host, home: url(s.home),
-        side: r ? 'read' : 'not', route: r ? text(r.route, 80) : null, note: r ? text(r.note, 300) : null, why: n ? text(n.why, 400) : null,
+        editor_id: r && r.id ? text(r.id, 120) : null, side: r ? 'read' : 'not', route: r ? text(r.route, 80) : null, note: r ? text(r.note, 300) : null, why: n ? text(n.why, 400) : null,
         rights_editor: text((r || n).rights, 300), status: text(s.status, 40), reason: text(s.reason, 300), method: text(s.method, 60),
         feeds: (s.feeds || []).map(url), sitemaps: (s.sitemaps || []).map(url),
         robots: { disallow_count: int(s.robots?.disallow_count), disallows_all: s.robots ? !!s.robots.disallows_all : null, blocks_all_for: (s.robots?.blocks_all_for || []).map(x => text(x, 40)) },
@@ -153,16 +157,22 @@ function editor (P, regions, R) {
   }
 }
 
-// cl-6.vault's public registry (optional). Only entries marked both read_only and redistributable are shown; a read key only from those.
+// cl-6.vault's public registry (optional, absent today). Only entries marked read_only and redistributable are shown; a public read key
+// only when read_only_confirmed is also set. Joined to sources by source_ids, the Editor's read-side ids at our pinned Editor commit.
 function vaults (P) {
   if (!P) return { status: 'no registry', ref: null, entries: [] }
   const V = P.json(P.pin.file)
   need(Array.isArray(V.vaults), 'vault registry needs an array "vaults"')
-  const entries = V.vaults.filter(v => v.read_only === true && v.redistributable === true).map(v => ({
-    id: text(v.id, 80), name: text(v.name, 120), purpose: text(v.purpose, 300), owner_agent: text(v.owner_agent, 80),
-    source_hosts: (v.source_hosts || []).map(h => text(h, 120)), size_bytes: int(v.size_bytes), last_checked: text(v.last_checked, 30), health: text(v.health, 40),
-    read_only: true, redistributable: true, vault_read_key: typeof v.public_read_key === 'string' && v.public_read_key ? text(v.public_read_key, 200) : null
-  }))
+  const entries = V.vaults.filter(v => v.read_only === true && v.redistributable === true).map(v => {
+    const conf = v.read_only_confirmed && typeof v.read_only_confirmed === 'object' && v.read_only_confirmed.at && v.read_only_confirmed.ref
+      ? { at: text(v.read_only_confirmed.at, 30), ref: text(v.read_only_confirmed.ref, 200) } : null
+    return {
+      id: text(v.id, 80), name: text(v.name, 120), purpose: text(v.purpose, 300), owner_agent: text(v.owner_agent, 80),
+      source_ids: (v.source_ids || []).map(x => text(x, 120)), source_count: int(v.source_count), size_bytes: int(v.size_bytes),
+      last_checked: text(v.last_checked, 30), health: text(v.health, 40), read_only: true, redistributable: true, read_only_confirmed: conf,
+      vault_read_key: conf && typeof v.public_read_key === 'string' && v.public_read_key ? text(v.public_read_key, 200) : null
+    }
+  })
   return { status: 'pinned', ref: P.ref(P.pin.file), entries }
 }
 
@@ -178,6 +188,7 @@ export function prep (pins, regions, built) {
     vaults: V,
     map: { status: 'pending' }
   }
-  for (const s of model.editor.sources) s.vaults = V.entries.filter(v => v.source_hosts.includes(s.host)).map(v => v.id)
+  // per-source join by the Editor's own read-side id only; an id not on the read side at our pinned Editor commit is dropped
+  for (const s of model.editor.sources) s.vaults = s.side === 'read' && s.editor_id ? V.entries.filter(v => v.source_ids.includes(s.editor_id)).map(v => v.id) : []
   return model
 }

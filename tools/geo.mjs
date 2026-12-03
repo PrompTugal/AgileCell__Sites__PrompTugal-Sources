@@ -123,7 +123,7 @@ export function boundaries (P, rows) {
   out.forEach((rs, fi) => { const g = groupOf(munis[fi]), b = box[g] || (box[g] = [Infinity, Infinity, -Infinity, -Infinity])
     for (const r of rs) for (const [x, y] of r) { if (x > mx) mx = x; if (y > my) my = y; b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y) } })
   const pad = 6 * UNIT
-  const frames = ['acores', 'madeira'].map(g => { const [x0, y0, x1, y1] = box[g]; return [x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad].map(Math.round) })
+  const frames = Object.fromEntries(['mainland', 'acores', 'madeira'].map(g => { const [x0, y0, x1, y1] = box[g]; return [g, [x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad].map(Math.round)] }))
   const W = Math.ceil(mx / UNIT + 8) * UNIT, H = Math.ceil(my / UNIT + 8) * UNIT
   return {
     features, frames, viewBox: `0 0 ${W} ${H}`, width: W / UNIT, height: H / UNIT, unit: UNIT, dropped_selvagens_polygons: dropped,

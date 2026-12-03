@@ -55,16 +55,6 @@
       "attribution": "© OpenStreetMap contributors",
       "ruling": "cl-6.rights d83e3e4, register/more-data-sources-1.md Addendum 3 (Portugal file only)"
     },
-    "odbl_text": {
-      "repo": "mapaslivres/municipios-br",
-      "commit": "182b7de3a8d0879c170b19434e9fae2c377b63f1",
-      "base": "",
-      "kind": "third_party",
-      "file": "LICENSE",
-      "sha256": "05ba154a27eeb81940385d278f8b7cd6f37729df050a3a9803113f686fbd40d4",
-      "read": "2026-12-03",
-      "title": "ODC Open Database License (ODbL) 1.0, full text (GitHub detects this file as ODbL-1.0)"
-    },
     "vaults": {
       "repo": "PrompTugal/PrompTugal__News__Newsroom",
       "commit": null,

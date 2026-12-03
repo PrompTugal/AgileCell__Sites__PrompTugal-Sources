@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:42Z",
+ "built": "2026-12-03T02:46Z",
  "inputs": [
   {
    "name": "editor",
@@ -295,19 +295,6 @@
    "trust": "third_party: commit id and sha256 of country-1785.part-001.geojsonl.gz",
    "files": {
     "data/country-1785.part-001.geojsonl.gz": "a29e7606418b5c3a950bdfeeb869dbba20236956f7c913e00af20fcd041b8a2c"
-   }
-  },
-  {
-   "name": "odbl_text",
-   "repo": "mapaslivres/municipios-br",
-   "commit": "182b7de3a8d0879c170b19434e9fae2c377b63f1",
-   "base": "",
-   "kind": "third_party",
-   "signed_by": null,
-   "signers_pin": null,
-   "trust": "third_party: commit id and sha256 of LICENSE",
-   "files": {
-    "LICENSE": "05ba154a27eeb81940385d278f8b7cd6f37729df050a3a9803113f686fbd40d4"
    }
   }
  ]
