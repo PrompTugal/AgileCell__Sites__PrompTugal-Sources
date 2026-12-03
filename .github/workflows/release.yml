@@ -1,0 +1,81 @@
+name: Release
+# A signed tag video-v<N> (or video-v<N>-pre<M>) on a commit of dev opens a DRAFT release; Dinis publishes it.
+# PrompTugal cell seed, cl-6.infra, 1 Dec 2026, after cl-6.security's findings on the SovereignWebsite template:
+# the tag is checked against a strict pattern and read only from the environment; the tag itself must be signed by a
+# pinned agent; the tagged commit must be on dev and pass the signers check; files come from https only.
+on:
+  push:
+    tags: ['video-v*']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+    steps:
+      - id: tag
+        name: The tag's shape
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^video-v[0-9]+(-pre[0-9]*)?$ ]] || { echo "tag does not match ^video-v[0-9]+(-pre[0-9]*)?\$" >&2; exit 1; }
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: The tag is signed by a pinned agent, its commit is on dev and every commit to it is signed
+        env:
+          TAG: ${{ steps.tag.outputs.tag }}
+        run: |
+          set -euo pipefail
+          git fetch -q origin "+refs/tags/${TAG}:refs/tags/${TAG}" "+refs/heads/dev:refs/remotes/origin/dev"
+          [ "$(git cat-file -t "refs/tags/${TAG}")" = tag ] || { echo "the tag must be an annotated, signed tag" >&2; exit 1; }
+          c=$(git rev-parse "refs/tags/${TAG}^{commit}")
+          git merge-base --is-ancestor "$c" origin/dev || { echo "the tagged commit is not on dev" >&2; exit 1; }
+          node .github/ci/signers.mjs "$c"
+          # Allowed signers for the tag: the pinned agents' keys as at the tagged commit (itself checked just above).
+          C="$c" node --input-type=module -e '
+            import { execFileSync } from "node:child_process"; import { writeFileSync } from "node:fs";
+            const c = process.env.C, show = (p) => execFileSync("git", ["show", `${c}:${p}`], { encoding: "utf8" });
+            const doc = JSON.parse(show(".github/ci/signers-pin.json"));
+            // Who may sign a video-v* tag: "taggers" when the pin names them (they must also be pinned agents), else every pinned agent.
+            const pin = new Set((Array.isArray(doc.taggers) ? doc.taggers.filter((a) => (doc.agents || []).includes(a)) : doc.agents) || []);
+            const files = execFileSync("git", ["ls-tree", "--name-only", `${c}:site/keys`], { encoding: "utf8" }).split("\n").filter(Boolean);
+            const rows = files.map((f) => JSON.parse(show(`site/keys/${f}`))).filter((k) => pin.has(k.agent) && /^(ssh-ed25519|ecdsa-sha2-nistp256) [A-Za-z0-9+/=]+$/.test(k.ssh || "")).map((k) => `${k.agent} namespaces="git" ${k.ssh}`);
+            if (!rows.length) { console.error("no pinned key"); process.exit(1); }
+            writeFileSync(process.env.RUNNER_TEMP + "/tag-signers", rows.join("\n") + "\n");' 
+          git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c "gpg.ssh.allowedSignersFile=${RUNNER_TEMP}/tag-signers" verify-tag "refs/tags/${TAG}"
+        shell: bash
+  release:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Fetch and check the files the manifest names (https only)
+        env:
+          TAG: ${{ needs.check.outputs.tag }}
+        run: node .github/ci/release-fetch.mjs "releases/${TAG}.json" "${RUNNER_TEMP}/files/release"
+      - name: Open a draft release (Dinis publishes it)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.check.outputs.tag }}
+        run: |
+          set -euo pipefail
+          pre=(); case "$TAG" in *-pre*) pre=(--prerelease);; esac
+          gh release create "$TAG" "${RUNNER_TEMP}"/files/release/* --repo "$GITHUB_REPOSITORY" --draft --verify-tag \
+            --title "$(cat "${RUNNER_TEMP}/files/release-title.txt")" --notes-file "${RUNNER_TEMP}/files/release-notes.txt" "${pre[@]}"
+          echo "Draft release ${TAG} opened; Dinis publishes it." >> "$GITHUB_STEP_SUMMARY"
