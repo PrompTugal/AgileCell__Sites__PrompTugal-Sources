@@ -3,7 +3,7 @@
   "pins": {
     "editor": {
       "repo": "PrompTugal/PrompTugal__Agent__Editor",
-      "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
+      "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
       "base": "site/factory/dinis-cruz/account-f/lets",
       "signer": {
         "agent": "cl-6.editor@PrompTugal.dinis",
@@ -23,7 +23,7 @@
     },
     "rights": {
       "repo": "PrompTugal/PrompTugal__Agent__Rights",
-      "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
+      "commit": "466e761aa69fc5149bf542dae8dbd2669d104c53",
       "base": "site/factory/dinis-cruz/account-f/register",
       "signer": {
         "agent": "cl-6.rights@PrompTugal.dinis",
@@ -33,7 +33,7 @@
     },
     "collection": {
       "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
-      "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
+      "commit": "eb7034edd0183c1706c8f82cd0fab1c1cb7bc8e6",
       "base": "sources",
       "signer": {
         "agent": "cl-6.collection@PrompTugal.dinis",

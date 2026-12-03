@@ -1,10 +1,10 @@
 {
- "built": "2026-12-03T02:49Z",
+ "built": "2026-12-03T02:52Z",
  "inputs": [
   {
    "name": "editor",
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
-   "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
+   "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
    "base": "site/factory/dinis-cruz/account-f/lets",
    "kind": "promptugal",
    "signed_by": "cl-6.editor@PrompTugal.dinis",
@@ -12,7 +12,7 @@
    "trust": "signed commit",
    "files": {
     "site/factory/dinis-cruz/account-f/lets/index.json": "fb893b7c927067712ec4a7d6868d064c7829aeaba01bf049971247bc988c1f3e",
-    "site/factory/dinis-cruz/account-f/lets/sources-we-read.json": "47a8b3df8d35d55996d44f63d94dd312f8be34ffa5e8184a655adee072c5ac7b",
+    "site/factory/dinis-cruz/account-f/lets/sources-we-read.json": "bcdd5574ba209c4ee7db63bdeae3c99335148a92e47b9469a530ae9e3b1a585f",
     "site/factory/dinis-cruz/account-f/lets/towns.json": "4e46b74264f03812b30c33dfcedec736d336409b7f19ee4249d3bc58523ec4f3",
     "site/factory/dinis-cruz/account-f/lets/braga/sources.json": "77ef328e93fee6962636044b4c27beb2ff8d13efd3c3537da65a5ef8bc5159af",
     "site/factory/dinis-cruz/account-f/lets/braga/searches.json": "bd82f0ccb074b5a3422314d7279a53a559d392756d29560432dea529d9ca12be",
@@ -260,7 +260,7 @@
   {
    "name": "rights",
    "repo": "PrompTugal/PrompTugal__Agent__Rights",
-   "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
+   "commit": "466e761aa69fc5149bf542dae8dbd2669d104c53",
    "base": "site/factory/dinis-cruz/account-f/register",
    "kind": "promptugal",
    "signed_by": "cl-6.rights@PrompTugal.dinis",
@@ -274,14 +274,14 @@
   {
    "name": "collection",
    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
-   "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
+   "commit": "eb7034edd0183c1706c8f82cd0fab1c1cb7bc8e6",
    "base": "sources",
    "kind": "promptugal",
    "signed_by": "cl-6.collection@PrompTugal.dinis",
    "signers_pin": ".github/ci/signers-pin.json lists cl-6.collection@PrompTugal.dinis",
    "trust": "signed commit",
    "files": {
-    "sources/municipalities.json": "3593ed6c003445e3e0f986e8d5df56bb718de68eb4fd7b9e68b59c89882461a9"
+    "sources/municipalities.json": "0259ea311629159b0f4d3ee8e4a57bca6b52442db3dcbcc9e2febde29c4385c1"
    }
   },
   {

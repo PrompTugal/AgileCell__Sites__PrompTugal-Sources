@@ -53,7 +53,7 @@ const outline = {
       : 'the source has no DICOFRE tag and the code join (route B) is switched off, so code_dicofre is null',
     'joined to our status rows by code_dicofre only, never by name'
   ],
-  fields: { join: 'route B check per outline: votes (parish points inside), agreed (all one code), status', osm_relation: 'OpenStreetMap relation id (source external_id)', name: 'Portuguese name in the source', group: 'mainland, acores or madeira', code_dicofre: 'DICOFRE code when a tag in the source gives it, else null', point: 'a point inside the outline (source rep_point), map units', d: 'SVG path data, map units' },
+  fields: { join: 'route B check per outline: votes (parish points inside), agreed (all one code), status', osm_relation: 'OpenStreetMap relation id (source external_id)', name: 'local name from OpenStreetMap as the source gives it (language un, kind common)', group: 'mainland, acores or madeira', code_dicofre: 'DICOFRE code when a tag in the source gives it, else null', point: 'a point inside the outline (source rep_point), map units', d: 'SVG path data, map units' },
   viewBox: B.viewBox, unit: B.unit, frames: B.frames, features: B.features
 }
 model.inputs = Object.values(pins).map(p => ({ name: p.name, repo: p.repo, commit: p.commit, base: p.base, kind: p.kind, signed_by: p.signed_by, signers_pin: p.signers_pin, trust: p.trust }))

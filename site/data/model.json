@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:49Z",
+ "built": "2026-12-03T02:52Z",
  "regions": [
   {
    "id": "norte",
@@ -31,8 +31,8 @@
   }
  ],
  "collection": {
-  "ref": "PrompTugal/AgileCell__Data__PrompTugal-Collection sources/municipalities.json @ 3ce55a7",
-  "pipeline_ref": "PrompTugal/AgileCell__Data__PrompTugal-Collection plan/pipeline.md @ 3ce55a7",
+  "ref": "PrompTugal/AgileCell__Data__PrompTugal-Collection sources/municipalities.json @ eb7034e",
+  "pipeline_ref": "PrompTugal/AgileCell__Data__PrompTugal-Collection plan/pipeline.md @ eb7034e",
   "fields": {
    "municipality": "name",
    "district": "district or autonomous region",
@@ -7346,51 +7346,52 @@
   }
  },
  "rights": {
-  "rulings_ref": "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage3-rulings.csv @ 74e0901",
-  "robots_ref": "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-batch1-robots.csv @ 74e0901",
+  "rulings_ref": "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage3-rulings.csv @ 466e761",
+  "robots_ref": "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-batch1-robots.csv @ 466e761",
+  "governing_ref": "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/sources-that-stay-1.md @ 466e761",
   "prose": [
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/algarve-story-reads.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/camera-links.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/council-refusals.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/README.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-centro-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-lvt-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-norte-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-acores-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-acores-batch-2.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-algarve-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-madeira-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/feedzai-page-n15.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/feedzai-read-p25.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/home-events-row.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/home-weather-chip.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/image-records.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/ipma-terms.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-batch-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-batch-2.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-content-licensed.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-loule-lisboa.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lisbon-feeds-lpp-metro-tml.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/more-data-sources-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/outlet-feeds-latest.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/own-video.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-README.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage2-terms.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage3-terms.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/place-sections-lisboa.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/quoting-and-evidence.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/rulings-collection-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/sourced-local-news-method.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/sources-that-stay-1.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/video-embeds.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/websummit-citations-ruling.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/wikimedia-and-dados-robots.md @ 74e0901",
-   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/written-requests-drafts.md @ 74e0901"
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/algarve-story-reads.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/camera-links.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/council-refusals.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/README.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-centro-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-lvt-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/2026-12-03-norte-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-acores-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-acores-batch-2.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-algarve-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/2026-12-03-madeira-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/feedzai-page-n15.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/feedzai-read-p25.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/home-events-row.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/home-weather-chip.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/image-records.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/ipma-terms.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-batch-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-batch-2.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-content-licensed.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lets-loule-lisboa.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/lisbon-feeds-lpp-metro-tml.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/more-data-sources-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/outlet-feeds-latest.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/own-video.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-README.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage2-terms.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/p18-stage3-terms.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/place-sections-lisboa.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/quoting-and-evidence.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/rulings-collection-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/sourced-local-news-method.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/sources-that-stay-1.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/video-embeds.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/websummit-citations-ruling.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/wikimedia-and-dados-robots.md @ 466e761",
+   "PrompTugal/PrompTugal__Agent__Rights site/factory/dinis-cruz/account-f/register/written-requests-drafts.md @ 466e761"
   ],
   "hosts_ruled": 131
  },
  "editor": {
-  "ref": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets @ 462770d",
+  "ref": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets @ 209aa2f",
   "generated": "2026-12-02T11:24:12.413Z",
   "current_week": "2026-W49",
   "state_legend": {
@@ -7526,13 +7527,13 @@
      "2026-W49": "items"
     },
     "sources": [
-     "braga-www-uminho-pt",
-     "braga-inl-int",
-     "braga-www-startupbraga-com",
-     "braga-www-cm-braga-pt",
-     "braga-www-investbraga-com"
+     "uminho-pt",
+     "inl-int",
+     "startupbraga-com",
+     "cm-braga-pt",
+     "investbraga-com"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/ @ 209aa2f"
    },
    {
     "id": "porto",
@@ -7600,17 +7601,17 @@
      "2026-W49": "items"
     },
     "sources": [
-     "porto-www-up-pt",
-     "porto-noticias-up-pt",
-     "porto-www-inesctec-pt",
-     "porto-uptec-up-pt",
-     "porto-portodigital-pt",
-     "porto-www-porto-pt",
-     "porto-www-fraunhofer-pt",
-     "porto-www-ccdr-n-pt",
-     "porto-www-ipp-pt"
+     "up-pt",
+     "noticias-up-pt",
+     "inesctec-pt",
+     "uptec-up-pt",
+     "portodigital-pt",
+     "porto-pt",
+     "fraunhofer-pt",
+     "ccdr-n-pt",
+     "ipp-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/ @ 209aa2f"
    },
    {
     "id": "aveiro",
@@ -7678,13 +7679,13 @@
      "2026-W49": "no_source"
     },
     "sources": [
-     "aveiro-www-ua-pt",
-     "aveiro-www-it-pt",
-     "aveiro-www-cm-aveiro-pt",
-     "aveiro-www-pci-pt",
-     "aveiro-www-aveirotechcity-pt"
+     "ua-pt",
+     "it-pt",
+     "cm-aveiro-pt",
+     "pci-pt",
+     "aveirotechcity-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/ @ 209aa2f"
    },
    {
     "id": "coimbra",
@@ -7752,13 +7753,13 @@
      "2026-W49": "no_items"
     },
     "sources": [
-     "coimbra-www-uc-pt",
-     "coimbra-www-ipn-pt",
-     "coimbra-www-cm-coimbra-pt",
-     "coimbra-www-ccdrc-pt",
-     "coimbra-www-ipc-pt"
+     "uc-pt",
+     "ipn-pt",
+     "cm-coimbra-pt",
+     "ccdrc-pt",
+     "ipc-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/ @ 209aa2f"
    },
    {
     "id": "evora",
@@ -7826,12 +7827,12 @@
      "2026-W49": "items"
     },
     "sources": [
-     "evora-www-uevora-pt",
-     "evora-www-cm-evora-pt",
-     "evora-www-pact-pt",
-     "evora-www-ccdr-a-gov-pt"
+     "uevora-pt",
+     "cm-evora-pt",
+     "pact-pt",
+     "ccdr-a-gov-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/ @ 209aa2f"
    },
    {
     "id": "faro",
@@ -7899,12 +7900,12 @@
      "2026-W49": "items"
     },
     "sources": [
-     "faro-www-ualg-pt",
-     "faro-www-cm-faro-pt",
-     "faro-www-ccdr-alg-pt",
-     "faro-www-turismodoalgarve-pt"
+     "ualg-pt",
+     "cm-faro-pt",
+     "ccdr-alg-pt",
+     "turismodoalgarve-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/ @ 209aa2f"
    },
    {
     "id": "loule",
@@ -7972,11 +7973,11 @@
      "2026-W49": "no_items"
     },
     "sources": [
-     "loule-www-cm-loule-pt",
-     "loule-www-nera-pt",
-     "loule-www-louleconcelhoglobal-pt"
+     "cm-loule-pt",
+     "nera-pt",
+     "louleconcelhoglobal-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/ @ 209aa2f"
    },
    {
     "id": "lisboa",
@@ -8044,17 +8045,17 @@
      "2026-W49": "items"
     },
     "sources": [
-     "lisboa-www-ulisboa-pt",
-     "lisboa-tecnico-ulisboa-pt",
-     "lisboa-www-unl-pt",
-     "lisboa-www-inesc-id-pt",
-     "lisboa-unicornfactorylisboa-com",
-     "lisboa-www-lisboa-pt",
-     "lisboa-www-fchampalimaud-org",
-     "lisboa-www-ccdr-lvt-pt",
-     "lisboa-www-iscte-iul-pt"
+     "ulisboa-pt",
+     "tecnico-ulisboa-pt",
+     "unl-pt",
+     "inesc-id-pt",
+     "unicornfactorylisboa-com",
+     "lisboa-pt",
+     "fchampalimaud-org",
+     "ccdr-lvt-pt",
+     "iscte-iul-pt"
     ],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/ @ 209aa2f"
    },
    {
     "id": "covilha",
@@ -8122,7 +8123,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    },
    {
     "id": "funchal",
@@ -8190,7 +8191,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    },
    {
     "id": "leiria",
@@ -8258,7 +8259,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    },
    {
     "id": "ponta-delgada",
@@ -8326,7 +8327,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    },
    {
     "id": "vila-real",
@@ -8394,7 +8395,7 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    },
    {
     "id": "viseu",
@@ -8462,19 +8463,19 @@
      "2026-W49": "no_source"
     },
     "sources": [],
-    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 462770d"
+    "files": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/index.json @ 209aa2f"
    }
   ],
   "sources": [
    {
-    "id": "braga-www-uminho-pt",
+    "id": "uminho-pt",
     "town": "braga",
     "region": "norte",
     "name": "Universidade do Minho",
     "type": "university",
     "host": "www.uminho.pt",
     "home": "https://www.uminho.pt/",
-    "editor_id": null,
+    "editor_id": "uminho-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -8628,21 +8629,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "braga-inl-int",
+    "id": "inl-int",
     "town": "braga",
     "region": "norte",
     "name": "INL International Iberian Nanotechnology Laboratory",
     "type": "research",
     "host": "inl.int",
     "home": "https://inl.int/",
-    "editor_id": null,
+    "editor_id": "inl-int",
     "side": "not",
     "route": null,
     "note": null,
@@ -8829,21 +8830,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "braga-www-startupbraga-com",
+    "id": "startupbraga-com",
     "town": "braga",
     "region": "norte",
     "name": "Startup Braga",
     "type": "startup_hub",
     "host": "www.startupbraga.com",
     "home": "https://www.startupbraga.com/",
-    "editor_id": null,
+    "editor_id": "startupbraga-com",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -9006,21 +9007,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "braga-www-cm-braga-pt",
+    "id": "cm-braga-pt",
     "town": "braga",
     "region": "norte",
     "name": "Câmara Municipal de Braga",
     "type": "council",
     "host": "www.cm-braga.pt",
     "home": "https://www.cm-braga.pt/",
-    "editor_id": null,
+    "editor_id": "cm-braga-pt",
     "side": "read",
     "route": "rss",
     "note": "readable: titles and facts as pointers (class B)",
@@ -9254,21 +9255,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "braga-www-investbraga-com",
+    "id": "investbraga-com",
     "town": "braga",
     "region": "norte",
     "name": "Braga Municipal Investment / InvestBraga",
     "type": "agency",
     "host": "www.investbraga.com",
     "home": "https://www.investbraga.com/",
-    "editor_id": null,
+    "editor_id": "investbraga-com",
     "side": "not",
     "route": null,
     "note": null,
@@ -9422,21 +9423,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/braga/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-up-pt",
+    "id": "up-pt",
     "town": "porto",
     "region": "norte",
     "name": "Universidade do Porto",
     "type": "university",
     "host": "www.up.pt",
     "home": "https://www.up.pt/",
-    "editor_id": null,
+    "editor_id": "up-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -9638,21 +9639,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-noticias-up-pt",
+    "id": "noticias-up-pt",
     "town": "porto",
     "region": "norte",
     "name": "Notícias U.Porto",
     "type": "university",
     "host": "noticias.up.pt",
     "home": "https://noticias.up.pt/",
-    "editor_id": null,
+    "editor_id": "noticias-up-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -9794,21 +9795,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-inesctec-pt",
+    "id": "inesctec-pt",
     "town": "porto",
     "region": "norte",
     "name": "INESC TEC",
     "type": "research",
     "host": "www.inesctec.pt",
     "home": "https://www.inesctec.pt/",
-    "editor_id": null,
+    "editor_id": "inesctec-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable, but no route to items yet (sitemap_dates_unusable)",
@@ -10093,21 +10094,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-uptec-up-pt",
+    "id": "uptec-up-pt",
     "town": "porto",
     "region": "norte",
     "name": "UPTEC",
     "type": "startup_hub",
     "host": "uptec.up.pt",
     "home": "https://uptec.up.pt/",
-    "editor_id": null,
+    "editor_id": "uptec-up-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable, but no route to items yet (sitemap_dates_unusable)",
@@ -10277,21 +10278,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-portodigital-pt",
+    "id": "portodigital-pt",
     "town": "porto",
     "region": "norte",
     "name": "Porto Digital",
     "type": "agency",
     "host": "portodigital.pt",
     "home": "https://portodigital.pt/",
-    "editor_id": null,
+    "editor_id": "portodigital-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable, but no route to items yet (sitemap_only)",
@@ -10461,21 +10462,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-porto-pt",
+    "id": "porto-pt",
     "town": "porto",
     "region": "norte",
     "name": "Câmara Municipal do Porto",
     "type": "council",
     "host": "www.porto.pt",
     "home": "https://www.porto.pt/",
-    "editor_id": null,
+    "editor_id": "porto-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -11021,21 +11022,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-fraunhofer-pt",
+    "id": "fraunhofer-pt",
     "town": "porto",
     "region": "norte",
     "name": "Fraunhofer Portugal AICOS",
     "type": "research",
     "host": "www.fraunhofer.pt",
     "home": "https://www.fraunhofer.pt/",
-    "editor_id": null,
+    "editor_id": "fraunhofer-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -11189,21 +11190,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-ccdr-n-pt",
+    "id": "ccdr-n-pt",
     "town": "porto",
     "region": "norte",
     "name": "CCDR Norte",
     "type": "regional_body",
     "host": "www.ccdr-n.pt",
     "home": "https://www.ccdr-n.pt/",
-    "editor_id": null,
+    "editor_id": "ccdr-n-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -11357,21 +11358,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "porto-www-ipp-pt",
+    "id": "ipp-pt",
     "town": "porto",
     "region": "norte",
     "name": "Instituto Politécnico do Porto",
     "type": "university",
     "host": "www.ipp.pt",
     "home": "https://www.ipp.pt/",
-    "editor_id": null,
+    "editor_id": "ipp-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -11525,21 +11526,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/porto/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "aveiro-www-ua-pt",
+    "id": "ua-pt",
     "town": "aveiro",
     "region": "centro",
     "name": "Universidade de Aveiro",
     "type": "university",
     "host": "www.ua.pt",
     "home": "https://www.ua.pt/",
-    "editor_id": null,
+    "editor_id": "ua-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable, but no route to items yet (sitemap_only)",
@@ -11705,21 +11706,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "aveiro-www-it-pt",
+    "id": "it-pt",
     "town": "aveiro",
     "region": "centro",
     "name": "Instituto de Telecomunicações",
     "type": "research",
     "host": "www.it.pt",
     "home": "https://www.it.pt/",
-    "editor_id": null,
+    "editor_id": "it-pt",
     "side": "read",
     "route": "sitemap",
     "note": "readable, but no route to items yet (sitemap_dates_unusable)",
@@ -11885,21 +11886,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "aveiro-www-cm-aveiro-pt",
+    "id": "cm-aveiro-pt",
     "town": "aveiro",
     "region": "centro",
     "name": "Câmara Municipal de Aveiro",
     "type": "council",
     "host": "www.cm-aveiro.pt",
     "home": "https://www.cm-aveiro.pt/",
-    "editor_id": null,
+    "editor_id": "cm-aveiro-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -12062,21 +12063,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "aveiro-www-pci-pt",
+    "id": "pci-pt",
     "town": "aveiro",
     "region": "centro",
     "name": "Parque de Ciência e Inovação",
     "type": "startup_hub",
     "host": "www.pci.pt",
     "home": "https://www.pci.pt/",
-    "editor_id": null,
+    "editor_id": "pci-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -12230,21 +12231,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "aveiro-www-aveirotechcity-pt",
+    "id": "aveirotechcity-pt",
     "town": "aveiro",
     "region": "centro",
     "name": "Aveiro Tech City Living Lab",
     "type": "agency",
     "host": "www.aveirotechcity.pt",
     "home": "https://www.aveirotechcity.pt/",
-    "editor_id": null,
+    "editor_id": "aveirotechcity-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -12398,21 +12399,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/aveiro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "coimbra-www-uc-pt",
+    "id": "uc-pt",
     "town": "coimbra",
     "region": "centro",
     "name": "Universidade de Coimbra",
     "type": "university",
     "host": "www.uc.pt",
     "home": "https://www.uc.pt/",
-    "editor_id": null,
+    "editor_id": "uc-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -12566,21 +12567,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "coimbra-www-ipn-pt",
+    "id": "ipn-pt",
     "town": "coimbra",
     "region": "centro",
     "name": "Instituto Pedro Nunes",
     "type": "startup_hub",
     "host": "www.ipn.pt",
     "home": "https://www.ipn.pt/",
-    "editor_id": null,
+    "editor_id": "ipn-pt",
     "side": "read",
     "route": "rss",
     "note": "readable, but no route to items yet (usable_feed)",
@@ -12729,21 +12730,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "coimbra-www-cm-coimbra-pt",
+    "id": "cm-coimbra-pt",
     "town": "coimbra",
     "region": "centro",
     "name": "Câmara Municipal de Coimbra",
     "type": "council",
     "host": "www.cm-coimbra.pt",
     "home": "https://www.cm-coimbra.pt/",
-    "editor_id": null,
+    "editor_id": "cm-coimbra-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -12901,21 +12902,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "coimbra-www-ccdrc-pt",
+    "id": "ccdrc-pt",
     "town": "coimbra",
     "region": "centro",
     "name": "CCDR Centro",
     "type": "regional_body",
     "host": "www.ccdrc.pt",
     "home": "https://www.ccdrc.pt/",
-    "editor_id": null,
+    "editor_id": "ccdrc-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -13069,21 +13070,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "coimbra-www-ipc-pt",
+    "id": "ipc-pt",
     "town": "coimbra",
     "region": "centro",
     "name": "Politécnico de Coimbra",
     "type": "university",
     "host": "www.ipc.pt",
     "home": "https://www.ipc.pt/",
-    "editor_id": null,
+    "editor_id": "ipc-pt",
     "side": "read",
     "route": "rss (paged back through the year)",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -13332,21 +13333,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/coimbra/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "evora-www-uevora-pt",
+    "id": "uevora-pt",
     "town": "evora",
     "region": "alentejo",
     "name": "Universidade de Évora",
     "type": "university",
     "host": "www.uevora.pt",
     "home": "https://www.uevora.pt/",
-    "editor_id": null,
+    "editor_id": "uevora-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (no_feed)",
@@ -13529,21 +13530,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "evora-www-cm-evora-pt",
+    "id": "cm-evora-pt",
     "town": "evora",
     "region": "alentejo",
     "name": "Câmara Municipal de Évora",
     "type": "council",
     "host": "www.cm-evora.pt",
     "home": "https://www.cm-evora.pt/",
-    "editor_id": null,
+    "editor_id": "cm-evora-pt",
     "side": "read",
     "route": "rss (paged back through the year)",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -14241,21 +14242,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "evora-www-pact-pt",
+    "id": "pact-pt",
     "town": "evora",
     "region": "alentejo",
     "name": "PACT Parque do Alentejo de Ciência e Tecnologia",
     "type": "startup_hub",
     "host": "www.pact.pt",
     "home": "https://www.pact.pt/",
-    "editor_id": null,
+    "editor_id": "pact-pt",
     "side": "read",
     "route": "none",
     "note": "readable, but no route to items yet (usable_feed)",
@@ -14432,21 +14433,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "evora-www-ccdr-a-gov-pt",
+    "id": "ccdr-a-gov-pt",
     "town": "evora",
     "region": "alentejo",
     "name": "CCDR Alentejo",
     "type": "regional_body",
     "host": "www.ccdr-a.gov.pt",
     "home": "https://www.ccdr-a.gov.pt/",
-    "editor_id": null,
+    "editor_id": "ccdr-a-gov-pt",
     "side": "read",
     "route": "rss (paged back through the year)",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -14877,21 +14878,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/evora/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "faro-www-ualg-pt",
+    "id": "ualg-pt",
     "town": "faro",
     "region": "algarve",
     "name": "Universidade do Algarve",
     "type": "university",
     "host": "www.ualg.pt",
     "home": "https://www.ualg.pt/",
-    "editor_id": null,
+    "editor_id": "ualg-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -15069,21 +15070,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "faro-www-cm-faro-pt",
+    "id": "cm-faro-pt",
     "town": "faro",
     "region": "algarve",
     "name": "Câmara Municipal de Faro",
     "type": "council",
     "host": "www.cm-faro.pt",
     "home": "https://www.cm-faro.pt/",
-    "editor_id": null,
+    "editor_id": "cm-faro-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -15241,21 +15242,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "faro-www-ccdr-alg-pt",
+    "id": "ccdr-alg-pt",
     "town": "faro",
     "region": "algarve",
     "name": "CCDR Algarve",
     "type": "regional_body",
     "host": "www.ccdr-alg.pt",
     "home": "https://www.ccdr-alg.pt/",
-    "editor_id": null,
+    "editor_id": "ccdr-alg-pt",
     "side": "read",
     "route": "rss",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -15468,21 +15469,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "faro-www-turismodoalgarve-pt",
+    "id": "turismodoalgarve-pt",
     "town": "faro",
     "region": "algarve",
     "name": "Região de Turismo do Algarve",
     "type": "agency",
     "host": "www.turismodoalgarve.pt",
     "home": "https://www.turismodoalgarve.pt/",
-    "editor_id": null,
+    "editor_id": "turismodoalgarve-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -15636,21 +15637,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/faro/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "loule-www-cm-loule-pt",
+    "id": "cm-loule-pt",
     "town": "loule",
     "region": "algarve",
     "name": "Câmara Municipal de Loulé",
     "type": "council",
     "host": "www.cm-loule.pt",
     "home": "https://www.cm-loule.pt/",
-    "editor_id": null,
+    "editor_id": "cm-loule-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -15804,21 +15805,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "loule-www-nera-pt",
+    "id": "nera-pt",
     "town": "loule",
     "region": "algarve",
     "name": "NERA Associação Empresarial da Região do Algarve",
     "type": "business_association",
     "host": "www.nera.pt",
     "home": "https://www.nera.pt/",
-    "editor_id": null,
+    "editor_id": "nera-pt",
     "side": "read",
     "route": "rss (paged back through the year)",
     "note": "outlet-style (cl-6.rights, 3 Dec): link, date and name only, no headline text",
@@ -16018,21 +16019,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "loule-www-louleconcelhoglobal-pt",
+    "id": "louleconcelhoglobal-pt",
     "town": "loule",
     "region": "algarve",
     "name": "Loulé Business / Loulé Concelho Global",
     "type": "agency",
     "host": "www.louleconcelhoglobal.pt",
     "home": "https://www.louleconcelhoglobal.pt/",
-    "editor_id": null,
+    "editor_id": "louleconcelhoglobal-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -16186,21 +16187,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/loule/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-ulisboa-pt",
+    "id": "ulisboa-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "Universidade de Lisboa",
     "type": "university",
     "host": "www.ulisboa.pt",
     "home": "https://www.ulisboa.pt/",
-    "editor_id": null,
+    "editor_id": "ulisboa-pt",
     "side": "read",
     "route": "rss",
     "note": "readable: titles and facts as pointers (class B+)",
@@ -16418,21 +16419,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-tecnico-ulisboa-pt",
+    "id": "tecnico-ulisboa-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "Instituto Superior Técnico",
     "type": "university",
     "host": "tecnico.ulisboa.pt",
     "home": "https://tecnico.ulisboa.pt/",
-    "editor_id": null,
+    "editor_id": "tecnico-ulisboa-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -17020,21 +17021,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-unl-pt",
+    "id": "unl-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "Universidade NOVA de Lisboa",
     "type": "university",
     "host": "www.unl.pt",
     "home": "https://www.unl.pt/",
-    "editor_id": null,
+    "editor_id": "unl-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -17188,21 +17189,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-inesc-id-pt",
+    "id": "inesc-id-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "INESC-ID",
     "type": "research",
     "host": "www.inesc-id.pt",
     "home": "https://www.inesc-id.pt/",
-    "editor_id": null,
+    "editor_id": "inesc-id-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -17356,21 +17357,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-unicornfactorylisboa-com",
+    "id": "unicornfactorylisboa-com",
     "town": "lisboa",
     "region": "lvt",
     "name": "Unicorn Factory Lisboa",
     "type": "startup_hub",
     "host": "unicornfactorylisboa.com",
     "home": "https://unicornfactorylisboa.com/",
-    "editor_id": null,
+    "editor_id": "unicornfactorylisboa-com",
     "side": "read",
     "route": "sitemap",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -17583,21 +17584,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-lisboa-pt",
+    "id": "lisboa-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "Câmara Municipal de Lisboa",
     "type": "council",
     "host": "www.lisboa.pt",
     "home": "https://www.lisboa.pt/",
-    "editor_id": null,
+    "editor_id": "lisboa-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -17784,21 +17785,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-fchampalimaud-org",
+    "id": "fchampalimaud-org",
     "town": "lisboa",
     "region": "lvt",
     "name": "Fundação Champalimaud",
     "type": "research",
     "host": "www.fchampalimaud.org",
     "home": "https://www.fchampalimaud.org/",
-    "editor_id": null,
+    "editor_id": "fchampalimaud-org",
     "side": "read",
     "route": "rss",
     "note": "readable, but no route to items yet (usable_feed)",
@@ -17964,21 +17965,21 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-ccdr-lvt-pt",
+    "id": "ccdr-lvt-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "CCDR LVT",
     "type": "regional_body",
     "host": "www.ccdr-lvt.pt",
     "home": "https://www.ccdr-lvt.pt/",
-    "editor_id": null,
+    "editor_id": "ccdr-lvt-pt",
     "side": "read",
     "route": "rss (paged back through the year)",
     "note": "readable: titles and facts as pointers (class B;)",
@@ -18350,21 +18351,21 @@
      ]
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    },
    {
-    "id": "lisboa-www-iscte-iul-pt",
+    "id": "iscte-iul-pt",
     "town": "lisboa",
     "region": "lvt",
     "name": "ISCTE",
     "type": "university",
     "host": "www.iscte-iul.pt",
     "home": "https://www.iscte-iul.pt/",
-    "editor_id": null,
+    "editor_id": "iscte-iul-pt",
     "side": "not",
     "route": null,
     "note": null,
@@ -18518,9 +18519,9 @@
      "samples": []
     },
     "files": {
-     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 462770d",
-     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 462770d",
-     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 462770d"
+     "sources": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/sources.json @ 209aa2f",
+     "searches": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/searches.json @ 209aa2f",
+     "weeks": "PrompTugal/PrompTugal__Agent__Editor site/factory/dinis-cruz/account-f/lets/lisboa/weeks/ @ 209aa2f"
     },
     "vaults": []
    }
@@ -18572,7 +18573,7 @@
   {
    "name": "editor",
    "repo": "PrompTugal/PrompTugal__Agent__Editor",
-   "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
+   "commit": "209aa2f36bebddc5ed1e9b562a719f5379686db9",
    "base": "site/factory/dinis-cruz/account-f/lets",
    "kind": "promptugal",
    "signed_by": "cl-6.editor@PrompTugal.dinis",
@@ -18592,7 +18593,7 @@
   {
    "name": "rights",
    "repo": "PrompTugal/PrompTugal__Agent__Rights",
-   "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
+   "commit": "466e761aa69fc5149bf542dae8dbd2669d104c53",
    "base": "site/factory/dinis-cruz/account-f/register",
    "kind": "promptugal",
    "signed_by": "cl-6.rights@PrompTugal.dinis",
@@ -18602,7 +18603,7 @@
   {
    "name": "collection",
    "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
-   "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
+   "commit": "eb7034edd0183c1706c8f82cd0fab1c1cb7bc8e6",
    "base": "sources",
    "kind": "promptugal",
    "signed_by": "cl-6.collection@PrompTugal.dinis",

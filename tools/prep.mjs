@@ -90,7 +90,8 @@ function rights (P) {
   for (const r of csv(P.text('p18-stage3-rulings.csv'))) if (r.host) rulings[r.host.trim()] = { ruling: text(r.ruling, 60), reason: text(r.reason, 400), terms_url_read: text(r.terms_url_read, 300), date_read: text(r.date_read, 20) }
   for (const r of csv(P.text('p18-batch1-robots.csv'))) if (r.host) robots[r.host.trim()] = { robots_http: text(r.robots_http, 10), result: text(r.stage_1_result, 120), terms: text(r.startups_record_of_terms, 300) }
   const prose = P.list('').filter(p => p.endsWith('.md')).map(p => P.ref(p))
-  return { rulings_ref: P.ref('p18-stage3-rulings.csv'), robots_ref: P.ref('p18-batch1-robots.csv'), rulings, robots, prose }
+  // cl-6.rights d77e0f4 (sources-that-stay-1.md and its addenda) governs use; it is prose, so it is named, never parsed
+  return { rulings_ref: P.ref('p18-stage3-rulings.csv'), robots_ref: P.ref('p18-batch1-robots.csv'), governing_ref: P.ref('sources-that-stay-1.md'), rulings, robots, prose }
 }
 
 function editor (P, regions, R) {
@@ -115,11 +116,13 @@ function editor (P, regions, R) {
       const mine = items.filter(x => x.source === s.host).sort((a, b) => String(b.date).localeCompare(String(a.date)))
       const kinds = {}, topics = {}
       for (const x of mine) { kinds[x.date_kind] = (kinds[x.date_kind] || 0) + 1; for (const t of x.topics || []) if (TOPICS.includes(t)) topics[t] = (topics[t] || 0) + 1 }
-      const sid = slug(`${id}-${s.host}`)
+      // our source id is the Editor's own stable id (sources-we-read.json, from Editor 209aa2f)
+      const sid = (r || n).id
+      need(/^[a-z0-9][a-z0-9-]{0,100}$/.test(sid || ''), `source ${k} has no usable Editor id`)
       ids.push(sid)
       sources.push({
         id: sid, town: id, region: regionOf(T.region), name: text(s.name, 120), type: text(s.type, 40), host: s.host, home: url(s.home),
-        editor_id: r && r.id ? text(r.id, 120) : null, side: r ? 'read' : 'not', route: r ? text(r.route, 80) : null, note: r ? text(r.note, 300) : null, why: n ? text(n.why, 400) : null,
+        editor_id: sid, side: r ? 'read' : 'not', route: r ? text(r.route, 80) : null, note: r ? text(r.note, 300) : null, why: n ? text(n.why, 400) : null,
         rights_editor: text((r || n).rights, 300), status: text(s.status, 40), reason: text(s.reason, 300), method: text(s.method, 60),
         feeds: (s.feeds || []).map(url), sitemaps: (s.sitemaps || []).map(url),
         robots: { disallow_count: int(s.robots?.disallow_count), disallows_all: s.robots ? !!s.robots.disallows_all : null, blocks_all_for: (s.robots?.blocks_all_for || []).map(x => text(x, 40)) },
@@ -183,12 +186,13 @@ export function prep (pins, regions, built) {
     regions: regions.map(r => ({ id: r.id, name: r.name })),
     collection: collection(pins.collection, regions),
     reader: reader(pins.reader, regions),
-    rights: { rulings_ref: R.rulings_ref, robots_ref: R.robots_ref, prose: R.prose, hosts_ruled: Object.keys(R.rulings).length },
+    rights: { rulings_ref: R.rulings_ref, robots_ref: R.robots_ref, governing_ref: R.governing_ref, prose: R.prose, hosts_ruled: Object.keys(R.rulings).length },
     editor: editor(pins.editor, regions, R),
     vaults: V,
     map: { status: 'pending' }
   }
   // per-source join by the Editor's own read-side id only; an id not on the read side at our pinned Editor commit is dropped
+  need(new Set(model.editor.sources.map(s => s.id)).size === model.editor.sources.length, 'Editor ids are not unique')
   for (const s of model.editor.sources) s.vaults = s.side === 'read' && s.editor_id ? V.entries.filter(v => v.source_ids.includes(s.editor_id)).map(v => v.id) : []
   return model
 }

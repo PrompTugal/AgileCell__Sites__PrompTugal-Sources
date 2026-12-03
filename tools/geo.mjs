@@ -117,7 +117,8 @@ export function boundaries (P, rows, WOF) {
   const features = munis.map((f, fi) => {
     const rs = out[fi].sort((a, b) => area(b) - area(a)).filter((r, i) => i === 0 || area(r) >= MIN_RING_AREA)
     const d = rs.map(r => 'M' + r.map(([x, y], i) => i ? `${x - r[i - 1][0]} ${y - r[i - 1][1]}` : `${x} ${y}`).join('l') + 'z').join('')
-    const name = (f.properties.names.find(n => n.language === 'pt') || f.properties.names[0] || {}).name || null
+    // the local name as copied from OpenStreetMap (source README section 6: language un, kind common), else its official name
+    const nm = f.properties.names, name = (nm.find(n => n.language === 'un' && n.name_kind === 'common') || nm.find(n => n.language === 'un' && n.name_kind === 'official') || {}).name || null
     const rp = proj(groupOf(f), ...f.properties.rep_point.coordinates)
     // code_dicofre only from the route B join (never by name); null when the route is off or this outline failed its checks
     const j = J ? J.result[fi] : null

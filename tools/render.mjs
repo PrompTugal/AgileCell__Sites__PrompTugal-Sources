@@ -133,8 +133,9 @@ function source (M, s) {
   const body = `<p class="crumb"><a href="../index.html">All regions</a> / <a href="../editor/${s.town}.html">${esc(t.name)}</a></p>
 <h1>${esc(s.name)}</h1><p class="sub"><span class="side side-${s.side}">${SIDE[s.side]}</span> ${or(s.type)} · <code>${esc(s.host)}</code> · status ${or(s.status)} · probed ${or(s.probed_at)}</p>
 ${s.side === 'read' ? `<p>Route: ${or(s.route)}${s.note ? `. ${esc(s.note)}` : ''}</p>` : `<p>Why not: ${or(s.why)}</p>`}${s.reason ? `<p>Reason given: ${esc(s.reason)}</p>` : ''}
-<section><h2>Rights</h2><dl><dt>Editor's rights note</dt><dd>${or(s.rights_editor)}</dd><dt>Terms as read</dt><dd>${or(s.terms)}</dd>
-<dt>Register ruling</dt><dd>${R ? `<b>${esc(R.ruling)}</b>: ${or(R.reason)}; terms read ${or(R.date_read)} at ${R.terms_url_read ? `<code>${esc(R.terms_url_read)}</code>` : or(null)}` : '<span class="none">no ruling for this host in the register table</span>'}</dd>
+<section><h2>Rights</h2><p>Use is governed by cl-6.rights' register: ${esc(M.rights.governing_ref)} (ruling d77e0f4 and its addenda). Where the Editor's notes below differ from the register, the register governs.</p>
+<dl><dt>Register ruling (table)</dt><dd>${R ? `<b>${esc(R.ruling)}</b>: ${or(R.reason)}; terms read ${or(R.date_read)} at ${R.terms_url_read ? `<code>${esc(R.terms_url_read)}</code>` : or(null)}` : '<span class="none">no ruling for this host in the register table</span>'}</dd>
+<dt>Editor's rights note (written before d77e0f4)</dt><dd>${or(s.rights_editor)}</dd><dt>Terms as the Editor read them</dt><dd>${or(s.terms)}</dd>
 ${s.robots_register ? `<dt>Register robots check</dt><dd>HTTP ${or(s.robots_register.robots_http)}, ${or(s.robots_register.result)}</dd>` : ''}</dl></section>
 <section><h2>Stored copies</h2>${(() => { const V = M.vaults, list = s.vaults.map(id => V.entries.find(v => v.id === id))
   if (!list.length) return `<p class="none">No vault listed${V.status === 'no registry' ? ' (the vault registry is not published yet)' : ''}.</p>`
