@@ -1,0 +1,12 @@
+{
+  "about": "Labels only: the seven scout areas as cl-6.collection names them (sources/municipalities.json, field region) and the region names the Editor and the scouts write for the same area.",
+  "regions": [
+    { "id": "norte", "name": "Norte", "aliases": ["Norte"] },
+    { "id": "centro", "name": "Centro", "aliases": ["Centro"] },
+    { "id": "lvt", "name": "Lisboa e Vale do Tejo", "aliases": ["Lisboa e Vale do Tejo", "LVT"] },
+    { "id": "alentejo", "name": "Alentejo", "aliases": ["Alentejo"] },
+    { "id": "algarve", "name": "Algarve", "aliases": ["Algarve"] },
+    { "id": "madeira", "name": "Madeira", "aliases": ["Madeira", "Região Autónoma da Madeira"] },
+    { "id": "acores", "name": "Açores", "aliases": ["Açores", "Região Autónoma dos Açores"] }
+  ]
+}

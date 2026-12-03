@@ -1,0 +1,43 @@
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mute:#66645e;--line:#e2dfd7;--card:#fff;--link:#0b5c8a;
+--s0:#d9d6cf;--s1:#f2c14e;--s2:#7bb0d8;--s3:#8a6fc9;--s4:#2e9d6a;--w-items:#2e9d6a;--w-no:#d9d6cf;--w-before:#f1efe9;--w-none:#e8b4a8}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#eceae4;--mute:#a19e95;--line:#33322f;--card:#1c1c1a;--link:#7cc0ec;
+--s0:#4a4842;--s1:#b8902f;--s2:#4f86b0;--s3:#7a62b5;--s4:#2c8a5e;--w-items:#2c8a5e;--w-no:#4a4842;--w-before:#262624;--w-none:#8a4f43}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--link)}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;padding:.75rem 16px;border-bottom:1px solid var(--line)}
+.top .home{font-weight:700;text-decoration:none;color:var(--fg)}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem .75rem;font-size:.9rem}
+main,footer{max-width:72rem;margin:0 auto;padding:0 16px}
+h1{font-size:1.75rem;margin:1.25rem 0 .5rem}h2{font-size:1.25rem;margin:2rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}h3{font-size:1rem;margin:1.25rem 0 .25rem}
+.lead{font-size:1.1rem;color:var(--mute);max-width:46rem}
+.crumb,.ref,.sub,figcaption{color:var(--mute);font-size:.875rem}
+.none{color:var(--mute);font-style:italic}
+code{font:.8125rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.sha{font-size:.6875rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.75rem;overflow:auto;font-size:.8125rem}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.875rem}
+th,td{text-align:left;vertical-align:top;padding:.4rem .6rem;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--card);font-weight:600}
+tr:last-child td{border-bottom:0}
+table.log td:nth-child(2),table.log td:nth-child(3){min-width:16rem}
+.st{display:inline-block;padding:0 .45rem;border-radius:999px;font-size:.75rem;white-space:nowrap;background:var(--s0)}
+.st-candidates{background:var(--s1);color:#1d1d1b}.st-read{background:var(--s2);color:#0b0b0a}.st-ruled{background:var(--s3);color:#fff}.st-in-use{background:var(--s4);color:#fff}
+.tag{font-size:.6875rem;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;white-space:nowrap}
+.counts,.facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.facts b{display:block;font-size:1.25rem}
+.map{margin:0 0 1rem;max-width:30rem}.map svg{width:100%;height:auto}
+.mapbox{fill:var(--card);stroke:var(--line);stroke-dasharray:4 4}.maptxt{fill:var(--fg);font-size:14px;font-weight:600}.mapsub{fill:var(--mute);font-size:10px}
+details>summary{cursor:pointer;margin:.5rem 0}
+.side{display:inline-block;padding:0 .45rem;border-radius:4px;font-size:.75rem}.side-read{background:var(--s4);color:#fff}.side-not{background:var(--s0)}
+dl{display:grid;grid-template-columns:minmax(8rem,12rem) 1fr;gap:.25rem 1rem}dt{color:var(--mute)}dd{margin:0}
+@media (max-width:40rem){dl{grid-template-columns:1fr}dd{margin-bottom:.5rem}}
+.addr{padding-left:1.1rem}
+.weeks{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:2px}
+.weeks li{width:1.5rem;height:1.5rem;border-radius:3px;font-size:.5625rem;display:flex;align-items:center;justify-content:center;color:var(--mute)}
+.w-items{background:var(--w-items)}.weeks .w-items{color:#fff}.w-no_items{background:var(--w-no)}.w-before_coverage{background:var(--w-before)}.w-no_source{background:var(--w-none)}
+.legend{list-style:none;padding:0;font-size:.8125rem;color:var(--mute)}.legend li{display:flex;gap:.4rem;align-items:center;background:none}
+.legend span{display:inline-block;width:.8rem;height:.8rem;border-radius:2px}
+.legend .w-items span{background:var(--w-items)}.legend .w-no_items span{background:var(--w-no)}.legend .w-before_coverage span{background:var(--w-before);border:1px solid var(--line)}.legend .w-no_source span{background:var(--w-none)}
+footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;border-top:1px solid var(--line);font-size:.8125rem;color:var(--mute)}

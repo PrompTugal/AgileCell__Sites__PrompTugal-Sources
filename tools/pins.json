@@ -1,0 +1,25 @@
+{
+  "about": "The inputs of the sources site, each read by git at the named commit. Change a commit here to move the site forward; nothing else is fetched.",
+  "pins": {
+    "editor": {
+      "repo": "PrompTugal/PrompTugal__Agent__Editor",
+      "commit": "462770d26ff0405491087d4fe4572b2fbef9c289",
+      "base": "site/factory/dinis-cruz/account-f/lets"
+    },
+    "reader": {
+      "repo": "PrompTugal/PrompTugal__Agent__Reader",
+      "commit": "2ef5d5021112892cbb8c16b1e789daefbf51face",
+      "base": "lets/scouts"
+    },
+    "rights": {
+      "repo": "PrompTugal/PrompTugal__Agent__Rights",
+      "commit": "74e0901bf86d3281d98da8f963c8bd07e40bca55",
+      "base": "site/factory/dinis-cruz/account-f/register"
+    },
+    "collection": {
+      "repo": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+      "commit": "3ce55a7c3277598eab8329991bec5ef74c476d37",
+      "base": "sources"
+    }
+  }
+}
