@@ -31,6 +31,8 @@ export function validate (siteDir) {
     const rel = path.relative(siteDir, f), size = fs.statSync(f).size, s = fs.readFileSync(f, 'utf8')
     if (size >= MAX) fail(rel, `${size} bytes, over 2 MB`)
     if (!rel.startsWith('keys/')) for (const [re, what] of SECRET_TEXT) if (re.test(s)) fail(rel, `looks like ${what}`)
+    // no session or scheduled-task id anywhere we publish, except the key files that must name their session (cl-6.security, 3 Dec)
+    if (!rel.startsWith('keys/') && /session_01|trig_/.test(s)) fail(rel, 'a session or scheduled-task id')
     // no private, loopback, link-local or unspecified address anywhere we publish (cl-6.security, 3 Dec 12:14Z)
     for (const m of s.matchAll(/\b(?:https?|ftp):\/\/(\[[0-9a-fA-F:.]+\]|[^\s"'<>\/:?#]+)/g)) if (privateHost(m[1])) { fail(rel, 'private address ' + m[1]); break }
     if (rel.endsWith('.html')) {
