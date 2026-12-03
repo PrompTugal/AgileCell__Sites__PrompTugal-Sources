@@ -10,7 +10,7 @@ import path from 'node:path'
 const MAX = 2 * 1024 * 1024
 const LOG_FIELDS = ['url', 'final_url', 'status', 'at', 'bytes', 'sha256', 'purpose', 'result']
 // keys that would carry content, titles, request metadata beyond the log fields, or secrets
-const FORBIDDEN_KEYS = /^(title|title_held|headline|body|raw|content|html|text_raw|summary_raw|headers|request_headers|response_headers|user_agent|useragent|cookie|cookies|ip|ip_address|token|access_token|read_key|vault_key|append_token|sealed|sealed_payload|password|secret|private_key)$/i
+const FORBIDDEN_KEYS = /^(title|title_held|headline|body|raw|content|html|text_raw|summary_raw|headers|request_headers|response_headers|user_agent|useragent|cookie|cookies|ip|ip_address|token|access_token|read_key|public_read_key|vault_key|append_token|sealed|sealed_payload|password|secret|private_key)$/i
 const SECRET_TEXT = [
   [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, 'a private key block'],
   [/\b(ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}/, 'a GitHub token'], [/\bgithub_pat_[A-Za-z0-9_]{30,}/, 'a GitHub token'],
@@ -59,6 +59,11 @@ export function validate (siteDir) {
     if (k !== 'date,date_kind,id,source_type,tech,topics') fail('data/model.json', `sample of ${s.id} has fields ${k}`)
   }
   const I = JSON.parse(fs.readFileSync(path.join(siteDir, 'build/inputs.json'), 'utf8'))
+  // a vault read key only from cl-6.vault's pinned, signed registry, for an entry that is both read-only and redistributable
+  const vin = I.inputs.find(i => i.name === 'vaults')
+  for (const v of M.vaults?.entries || []) if (v.vault_read_key && !(vin && vin.signed_by === 'cl-6.vault@PrompTugal.dinis' && v.read_only === true && v.redistributable === true)) fail('data/model.json', `vault ${v.id} shows a read key without a signed registry entry that is read-only and redistributable`)
+  const keys = new Set((M.vaults?.entries || []).map(v => v.vault_read_key).filter(Boolean))
+  for (const f of files.filter(f => f.endsWith('.html'))) for (const m of fs.readFileSync(f, 'utf8').matchAll(/public read key <code>([^<]*)<\/code>/g)) if (!keys.has(m[1])) fail(path.relative(siteDir, f), 'a read key not from the registry')
   for (const i of I.inputs) {
     if (!/^[0-9a-f]{40}$/.test(i.commit)) fail('build/inputs.json', `${i.repo} not pinned to a 40-hex commit`)
     else if (i.kind === 'third_party' ? !/^third_party: /.test(i.trust || '') || Object.keys(i.files).length !== 1 : !i.signed_by || !i.signers_pin) fail('build/inputs.json', `${i.repo} is neither a signed input nor a single-file third_party pin`)

@@ -15,7 +15,7 @@ const PINS = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/pins.json'), 'utf
 const REGIONS = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/regions.json'), 'utf8')).regions
 const built = new Date().toISOString().slice(0, 16) + 'Z'
 
-const pins = Object.fromEntries(Object.entries(PINS).map(([k, p]) => [k, openPin(k, p, CACHE)]))
+const pins = Object.fromEntries(Object.entries(PINS).map(([k, p]) => [k, openPin(k, p, CACHE)]).filter(([, p]) => p))
 const model = prep(pins, REGIONS, built)
 // the map: outlines from the ruled OSM-derived file, kept in their own ODbL file beside the ODbL text, never in model.json
 const BP = pins.boundaries.pin

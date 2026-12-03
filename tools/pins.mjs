@@ -17,8 +17,24 @@ const SIGNERS_PIN = '.github/ci/signers-pin.json'
 const git = (args, cwd) => execFileSync('git', args, { cwd, maxBuffer: 512 << 20, stdio: ['ignore', 'pipe', 'pipe'] })
 const sha256 = buf => crypto.createHash('sha256').update(buf).digest('hex')
 
+// fingerprint as the cells write it: first 16 hex of sha256 of the public key's DER (SubjectPublicKeyInfo)
+export function keyFingerprint (ssh) {
+  const blob = Buffer.from(ssh.split(' ')[1], 'base64'), parts = []
+  for (let i = 0; i < blob.length;) { const n = blob.readUInt32BE(i); parts.push(blob.subarray(i + 4, i + 4 + n)); i += 4 + n }
+  const type = parts[0].toString()
+  const der = type === 'ecdsa-sha2-nistp256' ? Buffer.concat([Buffer.from('3059301306072a8648ce3d020106082a8648ce3d030107034200', 'hex'), parts[2]])
+    : type === 'ssh-ed25519' ? Buffer.concat([Buffer.from('302a300506032b6570032100', 'hex'), parts[1]]) : null
+  if (!der) throw new Error('pins: unsupported key type ' + type)
+  return sha256(der).slice(0, 16)
+}
+
 function checkSigned (name, pin, dir) {
-  const S = pin.signer || {}
+  const S = { ...(pin.signer || {}) }
+  if (!S.ssh && S.fingerprint) {   // key taken from the signer's own key file at the pinned commit, accepted only if it has the pinned fingerprint
+    const k = JSON.parse(git(['show', `${pin.commit}:site/keys/${String(S.agent).split('@')[0]}.json`], dir).toString('utf8'))
+    S.ssh = String(k.ssh || k.ssh_public_key || '').split(' ').slice(0, 2).join(' ')
+    if (keyFingerprint(S.ssh) !== S.fingerprint) throw new Error(`pins: ${name} key for ${S.agent} has fingerprint ${keyFingerprint(S.ssh)}, pinned ${S.fingerprint}`)
+  }
   if (!/^[^\s@]+@[^\s@]+$/.test(S.agent || '') || !/^(ssh-ed25519|ecdsa-sha2-nistp256) [A-Za-z0-9+/=]+$/.test(S.ssh || '')) throw new Error(`pins: ${name} needs signer.agent and signer.ssh`)
   const allowed = path.join(dir, '.allowed_signers')
   fs.writeFileSync(allowed, `${S.agent} namespaces="git" ${S.ssh}\n`)
@@ -36,6 +52,7 @@ function checkSigned (name, pin, dir) {
 }
 
 export function openPin (name, pin, cacheDir) {
+  if (pin.optional && !pin.commit) return null   // an optional input not yet pinned: the site says so, never guesses
   if (!REPO.test(pin.repo) || !COMMIT.test(pin.commit)) throw new Error(`pins: ${name} needs owner/repo and a 40-hex commit`)
   const third = pin.kind === 'third_party'
   if (third && (!pin.file || !SHA.test(pin.sha256 || ''))) throw new Error(`pins: ${name} is third_party and needs file and sha256`)

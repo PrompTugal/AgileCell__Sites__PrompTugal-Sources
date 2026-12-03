@@ -153,8 +153,21 @@ function editor (P, regions, R) {
   }
 }
 
+// cl-6.vault's public registry (optional). Only entries marked both read_only and redistributable are shown; a read key only from those.
+function vaults (P) {
+  if (!P) return { status: 'no registry', ref: null, entries: [] }
+  const V = P.json(P.pin.file)
+  need(Array.isArray(V.vaults), 'vault registry needs an array "vaults"')
+  const entries = V.vaults.filter(v => v.read_only === true && v.redistributable === true).map(v => ({
+    id: text(v.id, 80), name: text(v.name, 120), purpose: text(v.purpose, 300), owner_agent: text(v.owner_agent, 80),
+    source_hosts: (v.source_hosts || []).map(h => text(h, 120)), size_bytes: int(v.size_bytes), last_checked: text(v.last_checked, 30), health: text(v.health, 40),
+    read_only: true, redistributable: true, vault_read_key: typeof v.public_read_key === 'string' && v.public_read_key ? text(v.public_read_key, 200) : null
+  }))
+  return { status: 'pinned', ref: P.ref(P.pin.file), entries }
+}
+
 export function prep (pins, regions, built) {
-  const R = rights(pins.rights)
+  const R = rights(pins.rights), V = vaults(pins.vaults)
   const model = {
     built,
     regions: regions.map(r => ({ id: r.id, name: r.name })),
@@ -162,7 +175,9 @@ export function prep (pins, regions, built) {
     reader: reader(pins.reader, regions),
     rights: { rulings_ref: R.rulings_ref, robots_ref: R.robots_ref, prose: R.prose, hosts_ruled: Object.keys(R.rulings).length },
     editor: editor(pins.editor, regions, R),
+    vaults: V,
     map: { status: 'pending' }
   }
+  for (const s of model.editor.sources) s.vaults = V.entries.filter(v => v.source_hosts.includes(s.host)).map(v => v.id)
   return model
 }

@@ -64,6 +64,19 @@
       "sha256": "05ba154a27eeb81940385d278f8b7cd6f37729df050a3a9803113f686fbd40d4",
       "read": "2026-12-03",
       "title": "ODC Open Database License (ODbL) 1.0, full text (GitHub detects this file as ODbL-1.0)"
+    },
+    "vaults": {
+      "repo": "PrompTugal/PrompTugal__News__Newsroom",
+      "commit": null,
+      "base": "site/vaults",
+      "file": "vaults.json",
+      "optional": true,
+      "signer": {
+        "agent": "cl-6.vault@PrompTugal.dinis",
+        "ssh": null,
+        "fingerprint": "c05f6fbce5f803eb"
+      },
+      "note": "cl-6.vault's public registry. Not committed yet: while commit is null the site says 'no vault listed' on every source. When pinned, signer.ssh is taken from site/keys/cl-6.vault.json at that commit and must match the fingerprint."
     }
   }
 }

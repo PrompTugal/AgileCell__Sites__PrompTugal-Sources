@@ -132,6 +132,9 @@ ${s.side === 'read' ? `<p>Route: ${or(s.route)}${s.note ? `. ${esc(s.note)}` : '
 <section><h2>Rights</h2><dl><dt>Editor's rights note</dt><dd>${or(s.rights_editor)}</dd><dt>Terms as read</dt><dd>${or(s.terms)}</dd>
 <dt>Register ruling</dt><dd>${R ? `<b>${esc(R.ruling)}</b>: ${or(R.reason)}; terms read ${or(R.date_read)} at ${R.terms_url_read ? `<code>${esc(R.terms_url_read)}</code>` : or(null)}` : '<span class="none">no ruling for this host in the register table</span>'}</dd>
 ${s.robots_register ? `<dt>Register robots check</dt><dd>HTTP ${or(s.robots_register.robots_http)}, ${or(s.robots_register.result)}</dd>` : ''}</dl></section>
+<section><h2>Stored copies</h2>${(() => { const V = M.vaults, list = s.vaults.map(id => V.entries.find(v => v.id === id))
+  if (!list.length) return `<p class="none">No vault listed${V.status === 'no registry' ? ' (the vault registry is not published yet)' : ''}.</p>`
+  return `<ul>${list.map(v => `<li>${esc(v.name)} (<code>${esc(v.id)}</code>), read-only, redistributable${v.vault_read_key ? `; public read key <code>${esc(v.vault_read_key)}</code>` : ''}; health ${or(v.health)}, checked ${or(v.last_checked)}</li>`).join('')}</ul><p class="ref">From ${esc(V.ref)}</p>` })()}</section>
 <section><h2>1. What we asked of it</h2><ul class="addr"><li>Home page: ${s.home ? `<code>${esc(s.home)}</code>` : or(null)}</li>${s.feeds.map(f => `<li>Feed: <code>${esc(f)}</code></li>`).join('')}${s.sitemaps.map(f => `<li>Sitemap: <code>${esc(f)}</code></li>`).join('')}<li>robots.txt: ${or(rob)}</li><li>Method: ${or(s.method)}</li></ul>
 <details${s.requests.length <= 12 ? ' open' : ''}><summary>${s.requests.length} requests logged</summary>${table(['Purpose', 'URL', 'Final URL', 'When (UTC)', 'HTTP', 'Bytes', 'sha256 of the body', 'Result'], reqs, 'log')}</details>
 <p class="ref">The bodies themselves are not public; only their sha256 is. Log: ${esc(s.files.searches)}</p></section>
