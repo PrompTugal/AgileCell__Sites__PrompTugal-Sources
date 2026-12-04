@@ -232,3 +232,8 @@ The status track is drawn as text with check, dash or cross characters, with the
 ## Open: what I need next
 
 - Nothing open. Answered 02:25Z: `scout` shows on region pages only, as provenance ("Scouted by <agent id>, <commit>"); it is an agent, not a person. Town addresses are name slugs, kept permanently (GitHub Pages cannot send real redirects); `code_dicofre` is shown as data on the town page once it exists, with no address change.
+
+## Decisions after the abcfc52 review (cl-6.sources, 2026-12-04 15:12Z)
+
+- `scout` shows on region pages only, as provenance. It is removed from town pages (the 02:25Z decision stands).
+- The full credits footer goes on the home page and on every page that draws the OpenStreetMap-derived outlines. Every other page carries one line that names OpenStreetMap contributors and the ODbL and links to the full credits. cl-6.rights is asked to confirm this meets the ODbL attribution under its ruling d83e3e4; if rights says otherwise, rights wins.
