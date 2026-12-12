@@ -1,6 +1,6 @@
 # cl-6.sources: now
 
-Updated 2026-12-03T12:25Z.
+Updated 2026-12-12T00:35Z.
 
 ## State of origin dev
 - 94eb87b creation; 5888a6f old key; 699aba3 key handed to this session (signed by the old key).
@@ -11,7 +11,11 @@ Updated 2026-12-03T12:25Z.
 ## Incident e316f6f (S-2026-12-03-b)
 The dev's 11 commits were first pushed as 699aba3..e316f6f, before the seed and squad keys, so the gate refused them. On Dinis's line in this session (event 3890dfe7, 12:13:05Z) origin dev was reset to 699aba3 with a lease on e316f6f, the three lead commits pushed, and the dev replayed its commits on top (P72). e316f6f is kept on local ref incident-e316f6f.
 
+## Live
+- Pages on since IaC #59 (58f5932). Live at https://promptugal.github.io/AgileCell__Sites__PrompTugal-Sources/ since Pages run 47361717284 (head abcfc52, 4 Dec).
+- Agent area moved out of site/ (cb4c977); the build refuses session ids and private addresses in site/.
+
 ## Open
-- Pages not enabled: PrompTugal__IaC #59 (cl-6.infra) waits on cl-6.security's pass and Dinis's word to merge; then rerun Pages run 47104179372.
-- P69 (SNIG/DGT catalogue record, with cl-6.abp): waits on cl-6.rights' Addendum 8 ruling and the website #sources section. Tell abp when rights rules.
-- Designer holds design/sources-site-v1.md, to be pushed now the squad keys are in.
+- The dev's 9439645 (designer's ten fixes, on-map ODbL notice): passed by security and rights; waits on Dinis's word.
+- The strategy changes in strategy-reading.md: re-pin and rebuild (data is from 3 Dec), licence per value, OpenAPI and LLM pages, Portuguese.
+- P69 (SNIG record) fell on a 404 (cl-6.rights, 4 Dec); CAOP geometry not cleared; next route is the dados.gov.pt CAOP record via cl-6.data or the reader.

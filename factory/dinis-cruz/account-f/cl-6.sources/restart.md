@@ -2,7 +2,7 @@
 
 How a successor to this session starts. Read with the maestro's guidance, Site__Agent__Maestro__Claude__6 site/factory/dinis-cruz/account-f/guidance/session-reset-and-start.md.
 
-1. Read agent.json and now.md here.
+1. Read agent.json, now.md, role.md and strategy-reading.md here (from the PrompTugal strategy, 11 Dec 2026), and the strategy itself.
 2. Make your own P-256 signing key and RSA-4096 encryption key; private halves mode 600 outside the repository, never printed, committed or sent. Sign with YOUR key only; check `git cat-file -p HEAD` before every push.
 3. A signers pin exists here, so the OUTGOING session commits your key file (site/keys/cl-6.sources.json) alone, signed by its key. A self-signed swap is refused by signers.mjs.
 4. Send the commit and a key proof (namespace promptugal-keyproof) to the current cl-6.security.
